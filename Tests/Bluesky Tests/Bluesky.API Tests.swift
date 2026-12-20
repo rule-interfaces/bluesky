@@ -117,7 +117,7 @@ extension Bluesky.API.Test.Unit {
 extension Bluesky.API.Test.Integration {
     static let session = Bluesky.Atproto.Server.Session.invented
 
-    @Test
+    @Test(.timeLimit(.minutes(1)))
     func `the root built over the served fake opens a session, sends a video in parts and posts it once`() async throws {
         let bluesky = Bluesky.API(sending: Bluesky.API.served(.holding(Self.session, password: "secret", part: 2)))
 
@@ -147,7 +147,7 @@ extension Bluesky.API.Test.Integration {
         }
     }
 
-    @Test
+    @Test(.timeLimit(.minutes(1)))
     func `a refusal without JSON keeps its status, and a part that does not fit the plan is refused`() async throws {
         let gateway = Bluesky.API(sending: { _ in HTTP.Router.Response(status: .badGateway, headers: [], content: Array("down".utf8).map(Byte.init(bitPattern:))) })
         await #expect(throws: Bluesky.Failure.refused(Bluesky.Error(), .badGateway)) {
@@ -164,7 +164,7 @@ extension Bluesky.API.Test.Integration {
         }
     }
 
-    @Test
+    @Test(.timeLimit(.minutes(1)))
     func `a call sent through the answer equals the implementation called directly`() async {
         let bluesky = Bluesky.API.holding(Self.session, password: "secret")
         let server = Interface.Path<Bluesky.API, Bluesky.API>.root.appending(Bluesky.API.Structure.server.self)
@@ -175,7 +175,7 @@ extension Bluesky.API.Test.Integration {
         #expect(await Bluesky.API.Laws.answers(Bluesky.Atproto.Repo.API.Find.self, .init(.init(repo: Self.session.did, key: key)), at: repo, as: bluesky))
     }
 
-    @Test
+    @Test(.timeLimit(.minutes(1)))
     func `the recording double of the root records each call as the root's call`() async throws {
         let recording = Interface.Recording<Bluesky.API.Call>()
         let bluesky = Bluesky.API(answering: Interface.Recorded(Bluesky.API.holding(Self.session, password: "secret"), in: recording))

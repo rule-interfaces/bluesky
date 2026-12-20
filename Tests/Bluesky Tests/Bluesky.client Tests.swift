@@ -20,7 +20,7 @@
     }
 
     extension Bluesky.Atproto.Server.Session.Test.Integration {
-        @Test
+        @Test(.timeLimit(.minutes(1)))
         func `a session opens at the entry, the account's calls go to its own server with the access token, and the video's to the service with its token`() async throws {
             let asked = Mutex<[HTTP.Router.Request]>([])
             let fake = Bluesky.API.served(.holding(.invented, password: "secret"))
