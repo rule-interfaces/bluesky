@@ -140,7 +140,7 @@ extension Bluesky.API.Test.Integration {
             try await bluesky.repo.find(.init(repo: Self.session.did, key: key))
         }
         let record = try await bluesky.repo.create(.init(repo: Self.session.did, key: key, record: post))
-        #expect(record.uri == "at://did:plc:invented/app.bsky.feed.post/\(key)")
+        #expect(record.uri == Bluesky.Atproto.URI("at://did:plc:invented/app.bsky.feed.post/\(key)"))
         #expect(try await bluesky.repo.find(.init(repo: Self.session.did, key: key)) == record)
         await #expect(throws: Bluesky.Failure.refused(.invalid("Record already exists"), .badRequest)) {
             try await bluesky.repo.create(.init(repo: Self.session.did, key: key, record: post))
