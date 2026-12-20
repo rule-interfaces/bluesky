@@ -1,5 +1,5 @@
-public import IETF_RFC_3986
 import Coder_Macros
+public import IETF_RFC_3986
 public import JSON
 public import JSON_Macros
 

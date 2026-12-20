@@ -65,10 +65,10 @@ let package = Package(
             name: "Bluesky HTTP Client",
             dependencies: [
                 .target(name: "Bluesky"),
-                .product(name: "HTTP", package: "http"),
-                .product(name: "HTTP Client", package: "http-client"),
-                .product(name: "HTTP Client Interface", package: "http-client"),
-                .product(name: "IETF RFC 9110", package: "ietf-rfc-9110"),
+                .product(name: "HTTP", package: "http", condition: .when(traits: ["HTTPClient"])),
+                .product(name: "HTTP Client", package: "http-client", condition: .when(traits: ["HTTPClient"])),
+                .product(name: "HTTP Client Interface", package: "http-client", condition: .when(traits: ["HTTPClient"])),
+                .product(name: "IETF RFC 9110", package: "ietf-rfc-9110", condition: .when(traits: ["HTTPClient"])),
             ]
         ),
         .target(
