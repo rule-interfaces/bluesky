@@ -11,7 +11,7 @@ extension Bluesky.Atproto.Server.API {
                 return session
             },
             token: { input throws(Bluesky.Failure) in
-                Bluesky.Atproto.Server.Token(token: "service " + input.request.audience.description + " " + (input.request.method ?? ""))
+                Bluesky.Atproto.Server.Token(token: "service." + input.request.audience.description + "." + (input.request.method ?? ""))
             }
         )
     }
