@@ -1,5 +1,4 @@
 public import Bluesky
-import IETF_RFC_9110
 
 extension Bluesky.App.Video.API {
     public static func holding(of did: Bluesky.Atproto.DID, part: Cardinal = 5_242_880) -> Self {

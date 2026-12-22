@@ -1,5 +1,4 @@
 import Bluesky
-import IETF_RFC_9110
 
 extension Bluesky.Atproto.Repo {
     actor Memory {

@@ -1,5 +1,4 @@
 public import Bluesky
-import IETF_RFC_9110
 
 extension Bluesky.Atproto.Server.API {
     public static func holding(_ session: Bluesky.Atproto.Server.Session, password: String) -> Self {
