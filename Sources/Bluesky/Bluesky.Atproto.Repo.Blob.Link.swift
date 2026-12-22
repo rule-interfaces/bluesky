@@ -4,7 +4,7 @@ public import JSON_Macros
 
 extension Bluesky.Atproto.Repo.Blob {
     @Coded
-    @frozen public struct Link: JSON.Coded, Hashable, Sendable {
+    @frozen public struct Link: JSON.Coded, Hashable {
         @Named("$link")
         public var link: Bluesky.Atproto.CID
 

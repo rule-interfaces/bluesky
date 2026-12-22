@@ -1,7 +1,7 @@
 public import JSON
 
 extension Bluesky.App.Richtext.Facet {
-    @frozen public enum Feature: Hashable, Sendable {
+    @frozen public enum Feature: Hashable {
         case link(String)
         case mention(Bluesky.Atproto.DID)
         case tag(String)

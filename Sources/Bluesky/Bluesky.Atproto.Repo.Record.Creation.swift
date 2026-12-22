@@ -4,7 +4,7 @@ public import JSON_Macros
 
 extension Bluesky.Atproto.Repo.Record {
     @Coded(nulls: .omitted)
-    @frozen public struct Creation: JSON.Coded, Hashable, Sendable {
+    @frozen public struct Creation: JSON.Coded, Hashable {
         public var repo: Bluesky.Atproto.DID
         public var collection: String
         @Named("rkey")

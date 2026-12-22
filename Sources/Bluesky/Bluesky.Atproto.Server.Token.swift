@@ -4,7 +4,7 @@ public import JSON_Macros
 
 extension Bluesky.Atproto.Server {
     @Coded
-    @frozen public struct Token: JSON.Coded, Hashable, Sendable {
+    @frozen public struct Token: JSON.Coded, Hashable {
         public var token: String
 
         public init(token: String) {

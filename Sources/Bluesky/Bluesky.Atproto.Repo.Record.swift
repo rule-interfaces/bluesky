@@ -4,7 +4,7 @@ public import JSON_Macros
 
 extension Bluesky.Atproto.Repo {
     @Coded
-    @frozen public struct Record: JSON.Coded, Hashable, Sendable {
+    @frozen public struct Record: JSON.Coded, Hashable {
         public var uri: Bluesky.Atproto.URI
         public var cid: Bluesky.Atproto.CID
 

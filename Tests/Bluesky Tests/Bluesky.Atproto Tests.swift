@@ -1,4 +1,5 @@
 import Bluesky
+import HTTP_Router
 import JSON
 import Testing
 
@@ -78,5 +79,33 @@ extension Bluesky.Atproto.Test.Unit {
         #expect(String(decoding: bytes, as: UTF8.self) == #"{"service":[]}"#)
         #expect(try coder.parse(##"{"service":[{"id":"#other","serviceEndpoint":"https://other.example"},1]}"##) == .init(server: nil))
         #expect(throws: JSON.Error.self) { try coder.parse("[]") }
+    }
+
+    @Test
+    func `a CID and an AT URI are the text they are written as`() {
+        let cid: Bluesky.Atproto.CID = "bafkreiinvented"
+        #expect(cid.description == "bafkreiinvented")
+        #expect(Bluesky.Atproto.CID("bafkreiinvented") == cid)
+        let uri: Bluesky.Atproto.URI = "at://did:plc:invented/app.bsky.feed.post/3jzfcijpj2z2a"
+        #expect(uri.description == "at://did:plc:invented/app.bsky.feed.post/3jzfcijpj2z2a")
+        #expect(Bluesky.Atproto.URI(uri.description) == uri)
+    }
+
+    @Test
+    func `a blob links to the CID it is made with`() {
+        #expect(Bluesky.Atproto.Repo.Blob(link: "bafkreiinvented", type: "video/mp4", size: 4).link == "bafkreiinvented")
+    }
+
+    @Test
+    func `the video service is its own web DID, at its own origin`() {
+        #expect(Bluesky.App.Video.audience.rawValue == "did:web:video.bsky.app")
+        #expect(Bluesky.App.Video.origin.value == "https://video.bsky.app")
+    }
+
+    @Test
+    func `a request that did not reach the server or whose answer is unreadable says which`() {
+        struct Offline: Swift.Error {}
+        #expect(Bluesky.Failure.unreachable(Offline()) == .unreachable)
+        #expect(Bluesky.Failure.unreadable(.malformed) == .unreadable)
     }
 }

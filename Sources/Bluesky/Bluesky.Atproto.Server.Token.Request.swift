@@ -4,7 +4,7 @@ public import Form_Macros
 
 extension Bluesky.Atproto.Server.Token {
     @Form
-    @frozen public struct Request: Form.Coded, Hashable, Sendable {
+    @frozen public struct Request: Form.Coded, Hashable {
         @Named("aud")
         public var audience: Bluesky.Atproto.DID
         @Named("exp")

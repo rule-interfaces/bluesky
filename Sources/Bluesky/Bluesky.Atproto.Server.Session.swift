@@ -5,7 +5,7 @@ public import JSON_Macros
 
 extension Bluesky.Atproto.Server {
     @Coded(nulls: .omitted)
-    @frozen public struct Session: JSON.Coded, Hashable, Sendable {
+    @frozen public struct Session: JSON.Coded, Hashable {
         public var did: Bluesky.Atproto.DID
         public var handle: String
         @Named("accessJwt")
@@ -47,7 +47,7 @@ extension Bluesky.Atproto.Server.Session {
 
     public var audience: Bluesky.Atproto.DID? {
         var host =
-            if let server, !server.isEmpty { Self.trimmed(server) } else { Bluesky.Atproto.Server.entry.value[...] }
+            if let server, !server.isEmpty { Self.trimmed(server) } else { Substring(Bluesky.Atproto.Server.entry.value) }
         for scheme in ["https://", "http://"] where host.hasPrefix(scheme) {
             host = host.dropFirst(scheme.count)
         }
@@ -57,7 +57,7 @@ extension Bluesky.Atproto.Server.Session {
 
 extension Bluesky.Atproto.Server.Session {
     private static func trimmed(_ server: String) -> Substring {
-        var trimmed = server[...]
+        var trimmed = Substring(server)
         while trimmed.hasSuffix("/") { trimmed = trimmed.dropLast() }
         return trimmed
     }

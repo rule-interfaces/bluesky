@@ -4,7 +4,7 @@ public import JSON_Macros
 
 extension Bluesky.App.Richtext {
     @Coded
-    @frozen public struct Facet: JSON.Coded, Hashable, Sendable {
+    @frozen public struct Facet: JSON.Coded, Hashable {
         public var index: Index
         public var features: [Feature]
     }

@@ -6,7 +6,7 @@ public import IETF_RFC_9110
 import JSON
 
 extension Bluesky.Failure {
-    @frozen public struct Refusal: Sendable {
+    @frozen public struct Refusal {
         public init() {}
     }
 }
@@ -50,3 +50,6 @@ extension Bluesky.Failure.Refusal: Coding {
         buffer.content = text.map(Byte.init(bitPattern:))
     }
 }
+
+extension Bluesky.Failure.Refusal: Swift.Equatable {}
+extension Bluesky.Failure.Refusal: Swift.Hashable {}

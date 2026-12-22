@@ -1,7 +1,7 @@
 public import JSON
 
 extension Bluesky.Atproto.Server.Session {
-    @frozen public struct Document: Hashable, Sendable {
+    @frozen public struct Document: Hashable {
         public var server: String?
 
         public init(server: String?) {

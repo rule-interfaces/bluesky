@@ -1,7 +1,7 @@
 public import JSON
 
 extension Bluesky.App.Richtext.Facet.Feature {
-    @frozen public struct Coder: Sendable {
+    @frozen public struct Coder {
         public init() {}
     }
 }
@@ -80,3 +80,6 @@ extension Bluesky.App.Richtext.Facet.Feature.Coder {
         return text
     }
 }
+
+extension Bluesky.App.Richtext.Facet.Feature.Coder: Swift.Equatable {}
+extension Bluesky.App.Richtext.Facet.Feature.Coder: Swift.Hashable {}

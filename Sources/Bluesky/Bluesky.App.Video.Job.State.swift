@@ -1,7 +1,7 @@
 public import JSON
 
 extension Bluesky.App.Video.Job {
-    @frozen public struct State: RawRepresentable, Hashable, Sendable {
+    @frozen public struct State: RawRepresentable, Hashable {
         public let rawValue: String
 
         public init(rawValue: String) {

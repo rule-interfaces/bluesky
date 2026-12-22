@@ -4,7 +4,7 @@ public import Form_Macros
 
 extension Bluesky.App.Video.Job {
     @Form
-    @frozen public struct Lookup: Form.Coded, Hashable, Sendable {
+    @frozen public struct Lookup: Form.Coded, Hashable {
         @Named("jobId")
         public var id: String
 

@@ -4,7 +4,7 @@ public import JSON_Macros
 
 extension Bluesky.App.Embed {
     @Coded(nulls: .omitted)
-    @frozen public struct Video: JSON.Coded, Hashable, Sendable {
+    @frozen public struct Video: JSON.Coded, Hashable {
         @Named("$type")
         @Absent("app.bsky.embed.video")
         public var kind: String

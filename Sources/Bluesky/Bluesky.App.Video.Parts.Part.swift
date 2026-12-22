@@ -4,7 +4,7 @@ public import Form_Macros
 
 extension Bluesky.App.Video.Parts {
     @Form
-    @frozen public struct Part: Form.Coded, Hashable, Sendable {
+    @frozen public struct Part: Form.Coded, Hashable {
         @Named("jobId")
         public var id: String
         @Named("partNumber")

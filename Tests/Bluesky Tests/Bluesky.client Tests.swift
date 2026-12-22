@@ -35,6 +35,7 @@
             let token = try await account.server.token(.init(audience: audience, method: Bluesky.App.Video.bound))
             let service = Bluesky.API(over: try Bluesky.client(video: token, over: network))
             _ = try await service.video.limits()
+            _ = try await Bluesky.API(over: Bluesky.client(video: network)).video.limits()
 
             let requests = asked.withLock { $0 }
             #expect(
@@ -42,9 +43,10 @@
                     "https://bsky.social/xrpc/com.atproto.server.createSession",
                     "https://pds.example/xrpc/com.atproto.server.getServiceAuth?aud=did:web:pds.example&lxm=com.atproto.repo.uploadBlob",
                     "https://video.bsky.app/xrpc/app.bsky.video.getUploadLimits",
+                    "https://video.bsky.app/xrpc/app.bsky.video.getUploadLimits",
                 ]
             )
-            #expect(requests.map { $0.headers[.authorization].first?.text } == [nil, "Bearer access", "Bearer \(token.token)"])
+            #expect(requests.map { $0.headers[.authorization].first?.text } == [nil, "Bearer access", "Bearer \(token.token)", nil])
         }
     }
 #endif

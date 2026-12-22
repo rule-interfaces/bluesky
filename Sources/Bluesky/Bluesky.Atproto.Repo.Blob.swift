@@ -4,7 +4,7 @@ public import JSON_Macros
 
 extension Bluesky.Atproto.Repo {
     @Coded
-    @frozen public struct Blob: JSON.Coded, Hashable, Sendable {
+    @frozen public struct Blob: JSON.Coded, Hashable {
         @Named("$type")
         @Absent("blob")
         public var kind: String

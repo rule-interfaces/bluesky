@@ -4,7 +4,7 @@ public import Form_Macros
 
 extension Bluesky.Atproto.Repo.Record {
     @Form
-    @frozen public struct Lookup: Form.Coded, Hashable, Sendable {
+    @frozen public struct Lookup: Form.Coded, Hashable {
         public var repo: Bluesky.Atproto.DID
         public var collection: String
         @Named("rkey")

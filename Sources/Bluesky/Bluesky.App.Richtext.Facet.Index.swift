@@ -4,7 +4,7 @@ public import JSON_Macros
 
 extension Bluesky.App.Richtext.Facet {
     @Coded
-    @frozen public struct Index: JSON.Coded, Hashable, Sendable {
+    @frozen public struct Index: JSON.Coded, Hashable {
         @Named("byteStart")
         public var start: Cardinal
         @Named("byteEnd")

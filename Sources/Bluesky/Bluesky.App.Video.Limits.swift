@@ -4,7 +4,7 @@ public import JSON_Macros
 
 extension Bluesky.App.Video {
     @Coded(nulls: .omitted)
-    @frozen public struct Limits: JSON.Coded, Hashable, Sendable {
+    @frozen public struct Limits: JSON.Coded, Hashable {
         @Named("canUpload")
         public var allowed: Bool
         @Named("remainingDailyVideos")

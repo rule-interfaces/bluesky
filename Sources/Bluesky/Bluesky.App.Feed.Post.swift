@@ -4,7 +4,7 @@ public import JSON_Macros
 
 extension Bluesky.App.Feed {
     @Coded(nulls: .omitted)
-    @frozen public struct Post: JSON.Coded, Hashable, Sendable {
+    @frozen public struct Post: JSON.Coded, Hashable {
         @Named("$type")
         @Absent("app.bsky.feed.post")
         public var kind: String

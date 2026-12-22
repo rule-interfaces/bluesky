@@ -2,7 +2,7 @@ public import Form
 public import JSON
 
 extension Bluesky.Atproto {
-    @frozen public struct TID: RawRepresentable, Hashable, Sendable {
+    @frozen public struct TID: RawRepresentable, Hashable {
         public let rawValue: String
 
         public init?(rawValue: String) {
@@ -22,12 +22,6 @@ extension Bluesky.Atproto {
                 return 13
             }
         }
-    }
-}
-
-extension Bluesky.Atproto.TID {
-    public init(unchecked rawValue: String) {
-        self.rawValue = rawValue
     }
 }
 

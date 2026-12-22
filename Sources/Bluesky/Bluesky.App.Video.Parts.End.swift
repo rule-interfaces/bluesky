@@ -4,7 +4,7 @@ public import JSON_Macros
 
 extension Bluesky.App.Video.Parts {
     @Coded
-    @frozen public struct End: JSON.Coded, Hashable, Sendable {
+    @frozen public struct End: JSON.Coded, Hashable {
         @Named("jobId")
         public var id: String
 

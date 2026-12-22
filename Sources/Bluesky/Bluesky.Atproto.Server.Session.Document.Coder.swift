@@ -1,7 +1,7 @@
 public import JSON
 
 extension Bluesky.Atproto.Server.Session.Document {
-    @frozen public struct Coder: Sendable {
+    @frozen public struct Coder {
         public init() {}
     }
 }
@@ -81,3 +81,6 @@ extension Bluesky.Atproto.Server.Session.Document.Coder {
         }
     }
 }
+
+extension Bluesky.Atproto.Server.Session.Document.Coder: Swift.Equatable {}
+extension Bluesky.Atproto.Server.Session.Document.Coder: Swift.Hashable {}

@@ -4,7 +4,7 @@ public import JSON_Macros
 
 extension Bluesky.App.Video.Parts {
     @Coded(nulls: .omitted)
-    @frozen public struct Start: JSON.Coded, Hashable, Sendable {
+    @frozen public struct Start: JSON.Coded, Hashable {
         @Named("sizeBytes")
         public var size: Cardinal
         @Named("mimeType")

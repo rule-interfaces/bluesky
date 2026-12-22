@@ -2,7 +2,7 @@ public import Form
 public import JSON
 
 extension Bluesky.Atproto {
-    @frozen public struct URI: RawRepresentable, Hashable, Sendable {
+    @frozen public struct URI: RawRepresentable, Hashable {
         public let rawValue: String
 
         public init(rawValue: String) {
