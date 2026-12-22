@@ -44,6 +44,9 @@ extension Bluesky.App.Richtext.Facet.Feature.Coder: JSON.Coding {
             case .mention(let did): (.mention, "did", did.description)
             case .tag(let tag): (.tag, "tag", tag)
             }
+        if buffer.isEmpty {
+            buffer.reserveCapacity(#"{"$type":"","":""}"#.utf8.count + kind.rawValue.utf8.count + key.utf8.count + text.utf8.count)
+        }
         buffer.append(contentsOf: #"{"$type":"#.utf8)
         try JSON.String().serialize(kind.rawValue, into: &buffer)
         buffer.append(UInt8(ascii: ","))

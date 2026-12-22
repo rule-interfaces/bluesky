@@ -13,7 +13,17 @@ extension Bluesky.Atproto {
 
 extension Bluesky.Atproto.URI {
     public init(did: Bluesky.Atproto.DID, collection: String, key: Bluesky.Atproto.TID) {
-        self.init(rawValue: "at://\(did)/\(collection)/\(key)")
+        let repository = did.description
+        let record = key.description
+        var value = ""
+        value.reserveCapacity("at:////".utf8.count + repository.utf8.count + collection.utf8.count + record.utf8.count)
+        value += "at://"
+        value += repository
+        value += "/"
+        value += collection
+        value += "/"
+        value += record
+        self.init(rawValue: value)
     }
 }
 

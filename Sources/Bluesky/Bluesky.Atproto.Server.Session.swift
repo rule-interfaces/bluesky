@@ -41,16 +41,24 @@ extension Bluesky.Atproto.Server.Session {
 
 extension Bluesky.Atproto.Server.Session {
     public var origin: IETF.RFC.`3986`.URI {
-        guard var server, !server.isEmpty else { return Bluesky.Atproto.Server.entry }
-        while server.hasSuffix("/") { server.removeLast() }
-        return IETF.RFC.`3986`.URI(unchecked: server)
+        guard let server, !server.isEmpty else { return Bluesky.Atproto.Server.entry }
+        return IETF.RFC.`3986`.URI(unchecked: String(Self.trimmed(server)))
     }
 
     public var audience: Bluesky.Atproto.DID? {
-        var host = origin.value
+        var host =
+            if let server, !server.isEmpty { Self.trimmed(server) } else { Bluesky.Atproto.Server.entry.value[...] }
         for scheme in ["https://", "http://"] where host.hasPrefix(scheme) {
-            host.removeFirst(scheme.count)
+            host = host.dropFirst(scheme.count)
         }
         return Bluesky.Atproto.DID("did:web:" + host)
+    }
+}
+
+extension Bluesky.Atproto.Server.Session {
+    private static func trimmed(_ server: String) -> Substring {
+        var trimmed = server[...]
+        while trimmed.hasSuffix("/") { trimmed = trimmed.dropLast() }
+        return trimmed
     }
 }

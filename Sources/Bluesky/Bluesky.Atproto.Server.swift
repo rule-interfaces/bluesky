@@ -4,5 +4,5 @@ extension Bluesky.Atproto {
 }
 
 extension Bluesky.Atproto.Server {
-    public static var entry: IETF.RFC.`3986`.URI { IETF.RFC.`3986`.URI(unchecked: "https://bsky.social") }
+    public static let entry = IETF.RFC.`3986`.URI(unchecked: "https://bsky.social")
 }
