@@ -1,0 +1,121 @@
+{
+  "namespace": "Bluesky",
+  "module": "Bluesky API",
+  "root": "/xrpc",
+  "spelling": {
+    "separator": "."
+  },
+  "oneModule": true,
+  "records": [
+    "app.bsky.feed.post"
+  ],
+  "corrections": {
+    "paths": {
+      "/xrpc/app.bsky.video.uploadVideo": {
+        "post": {
+          "parameters": [
+            {
+              "name": "did",
+              "in": "query",
+              "required": true,
+              "schema": {
+                "format": "did",
+                "type": "string"
+              }
+            },
+            {
+              "name": "name",
+              "in": "query",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/xrpc/com.atproto.repo.uploadBlob": {
+        "post": {
+          "responses": {
+            "200": {
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "properties": {
+                      "blob": {
+                        "$ref": "#/components/schemas/blob",
+                        "type": null,
+                        "properties": null,
+                        "required": null,
+                        "description": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "components": {
+      "schemas": {
+        "blob": {
+          "type": "object",
+          "properties": {
+            "$type": {
+              "type": "string",
+              "const": "blob"
+            },
+            "ref": {
+              "type": "object",
+              "properties": {
+                "$link": {
+                  "type": "string",
+                  "format": "cid"
+                }
+              },
+              "required": [
+                "$link"
+              ]
+            },
+            "mimeType": {
+              "type": "string"
+            },
+            "size": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "$type",
+            "ref",
+            "mimeType",
+            "size"
+          ]
+        },
+        "app.bsky.video.defs.jobStatus": {
+          "properties": {
+            "blob": {
+              "$ref": "#/components/schemas/blob",
+              "type": null,
+              "properties": null,
+              "required": null,
+              "description": null
+            }
+          }
+        },
+        "app.bsky.embed.video": {
+          "properties": {
+            "video": {
+              "$ref": "#/components/schemas/blob",
+              "type": null,
+              "properties": null,
+              "required": null,
+              "description": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

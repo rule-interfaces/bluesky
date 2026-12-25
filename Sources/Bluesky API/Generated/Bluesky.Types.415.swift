@@ -1,0 +1,13 @@
+public import JSON
+public import JSON_Macros
+
+extension Bluesky {
+    @Coded(keys: .snake, nulls: .omitted)
+    public struct AppBskyNotificationGetGroupedNotificationsGeneratorLikeItem: Hashable, Sendable, JSON.Coded {
+        public var actor: String
+
+        public init(actor: String) {
+            self.actor = actor
+        }
+    }
+}
