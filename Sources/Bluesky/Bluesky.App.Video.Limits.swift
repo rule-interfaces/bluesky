@@ -1,26 +1,20 @@
 import Coder_Macros
 public import JSON
 public import JSON_Macros
+import Product_Macro
 
 extension Bluesky.App.Video {
     @Coded(nulls: .omitted)
+    @Memberwise
     @frozen public struct Limits: JSON.Coded, Hashable {
         @Named("canUpload")
         public var allowed: Bool
         @Named("remainingDailyVideos")
-        public var videos: Cardinal?
+        public var videos: Cardinal? = nil
         @Named("remainingDailyBytes")
-        public var bytes: Cardinal?
+        public var bytes: Cardinal? = nil
         public var message: String?
         public var error: String?
-
-        public init(allowed: Bool, videos: Cardinal? = nil, bytes: Cardinal? = nil, message: String? = nil, error: String? = nil) {
-            self.allowed = allowed
-            self.videos = videos
-            self.bytes = bytes
-            self.message = message
-            self.error = error
-        }
     }
 }
 
