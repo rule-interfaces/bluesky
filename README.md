@@ -60,519 +60,583 @@ Module `Tagged` here has the same name as the one of pointfreeco/swift-tagged; t
 - watchOS 27
 - visionOS 27
 
+## Interface
+
+### Bluesky_API
+
+- `Bluesky.API` (typealias)
+- `Bluesky.Path` (struct)
+- `Bluesky.Path.App` (struct)
+- `Bluesky.Path.App.Bsky` (struct)
+- `Bluesky.Path.App.Bsky.Actor` (struct)
+- `Bluesky.Path.App.Bsky.Ageassurance` (struct)
+- `Bluesky.Path.App.Bsky.Bookmark` (struct)
+- `Bluesky.Path.App.Bsky.Contact` (struct)
+- `Bluesky.Path.App.Bsky.Draft` (struct)
+- `Bluesky.Path.App.Bsky.Embed` (struct)
+- `Bluesky.Path.App.Bsky.Feed` (struct)
+- `Bluesky.Path.App.Bsky.Graph` (struct)
+- `Bluesky.Path.App.Bsky.Labeler` (struct)
+- `Bluesky.Path.App.Bsky.Notification` (struct)
+- `Bluesky.Path.App.Bsky.Unspecced` (struct)
+- `Bluesky.Path.App.Bsky.Video` (struct)
+- `Bluesky.Path.Chat` (struct)
+- `Bluesky.Path.Chat.Bsky` (struct)
+- `Bluesky.Path.Chat.Bsky.Actor` (struct)
+- `Bluesky.Path.Chat.Bsky.Convo` (struct)
+- `Bluesky.Path.Chat.Bsky.Group` (struct)
+- `Bluesky.Path.Chat.Bsky.Moderation` (struct)
+- `Bluesky.Path.Chat.Bsky.Notification` (struct)
+- `Bluesky.Path.Com` (struct)
+- `Bluesky.Path.Com.Atproto` (struct)
+- `Bluesky.Path.Com.Atproto.Admin` (struct)
+- `Bluesky.Path.Com.Atproto.Identity` (struct)
+- `Bluesky.Path.Com.Atproto.Label` (struct)
+- `Bluesky.Path.Com.Atproto.Lexicon` (struct)
+- `Bluesky.Path.Com.Atproto.Managedspace` (struct)
+- `Bluesky.Path.Com.Atproto.Memberspace` (struct)
+- `Bluesky.Path.Com.Atproto.Moderation` (struct)
+- `Bluesky.Path.Com.Atproto.Repo` (struct)
+- `Bluesky.Path.Com.Atproto.Server` (struct)
+- `Bluesky.Path.Com.Atproto.Space` (struct)
+- `Bluesky.Path.Com.Atproto.Sync` (struct)
+- `Bluesky.Path.Com.Atproto.Temp` (struct)
+- `Bluesky.Path.Tools` (struct)
+- `Bluesky.Path.Tools.Ozone` (struct)
+- `Bluesky.Path.Tools.Ozone.Communication` (struct)
+- `Bluesky.Path.Tools.Ozone.Hosting` (struct)
+- `Bluesky.Path.Tools.Ozone.Inbox` (struct)
+- `Bluesky.Path.Tools.Ozone.Moderation` (struct)
+- `Bluesky.Path.Tools.Ozone.Queue` (struct)
+- `Bluesky.Path.Tools.Ozone.Report` (struct)
+- `Bluesky.Path.Tools.Ozone.Safelink` (struct)
+- `Bluesky.Path.Tools.Ozone.Server` (struct)
+- `Bluesky.Path.Tools.Ozone.Set` (struct)
+- `Bluesky.Path.Tools.Ozone.Setting` (struct)
+- `Bluesky.Path.Tools.Ozone.Signature` (struct)
+- `Bluesky.Path.Tools.Ozone.Team` (struct)
+- `Bluesky.Path.Tools.Ozone.Verification` (struct)
+- `BlueskyContracts` (enum)
+- `BlueskyContracts.API` (struct)
+- `BlueskyContracts.API.App` (typealias)
+- `BlueskyContracts.API.Chat` (typealias)
+- `BlueskyContracts.API.Com` (typealias)
+- `BlueskyContracts.API.Interface` (protocol)
+- `BlueskyContracts.API.Tools` (typealias)
+
 ## Operations
 
-### `Bluesky.API.App.Bsky.Actor`
-
-- `getPreferences()`: `GET /`
-- `getProfile(_:)`: `GET /`
-- `getProfiles(_:)`: `GET /`
-- `getSuggestions(_:)`: `GET /`
-- `putPreferences(_:)`: `POST /`
-- `searchActors(_:)`: `GET /`
-- `searchActorsTypeahead(_:)`: `GET /`
-
-### `Bluesky.API.App.Bsky.Ageassurance`
-
-- `begin(_:)`: `POST /`
-- `getConfig()`: `GET /`
-- `getState(_:)`: `GET /`
-
-### `Bluesky.API.App.Bsky.Bookmark`
-
-- `createBookmark(_:)`: `POST /`
-- `deleteBookmark(_:)`: `POST /`
-- `getBookmarks(_:)`: `GET /`
-
-### `Bluesky.API.App.Bsky.Contact`
-
-- `dismissMatch(_:)`: `POST /`
-- `getMatches(_:)`: `GET /`
-- `getSyncStatus()`: `GET /`
-- `importContacts(_:)`: `POST /`
-- `removeData(_:)`: `POST /`
-- `sendNotification(_:)`: `POST /`
-- `startPhoneVerification(_:)`: `POST /`
-- `verifyPhone(_:)`: `POST /`
-
-### `Bluesky.API.App.Bsky.Draft`
-
-- `createDraft(_:)`: `POST /`
-- `deleteDraft(_:)`: `POST /`
-- `getDrafts(_:)`: `GET /`
-- `updateDraft(_:)`: `POST /`
-
-### `Bluesky.API.App.Bsky.EmbedValue`
-
-- `getEmbedExternalView(_:)`: `GET /`
-
-### `Bluesky.API.App.Bsky.Feed`
-
-- `describeFeedGenerator()`: `GET /`
-- `getActorFeeds(_:)`: `GET /`
-- `getActorLikes(_:)`: `GET /`
-- `getAuthorFeed(_:)`: `GET /`
-- `getFeed(_:)`: `GET /`
-- `getFeedGenerator(_:)`: `GET /`
-- `getFeedGenerators(_:)`: `GET /`
-- `getFeedSkeleton(_:)`: `GET /`
-- `getLikes(_:)`: `GET /`
-- `getListFeed(_:)`: `GET /`
-- `getPostThread(_:)`: `GET /`
-- `getPostVersions(_:)`: `GET /`
-- `getPosts(_:)`: `GET /`
-- `getQuotes(_:)`: `GET /`
-- `getRepostedBy(_:)`: `GET /`
-- `getSuggestedFeeds(_:)`: `GET /`
-- `getTimeline(_:)`: `GET /`
-- `searchPosts(_:)`: `GET /`
-- `searchPostsV2(_:)`: `GET /`
-- `searchTopics(_:)`: `GET /`
-- `sendInteractions(_:)`: `POST /`
-
-### `Bluesky.API.App.Bsky.Graph`
-
-- `getActorStarterPacks(_:)`: `GET /`
-- `getBlocks(_:)`: `GET /`
-- `getFollowers(_:)`: `GET /`
-- `getFollows(_:)`: `GET /`
-- `getKnownFollowers(_:)`: `GET /`
-- `getList(_:)`: `GET /`
-- `getListBlocks(_:)`: `GET /`
-- `getListMutes(_:)`: `GET /`
-- `getLists(_:)`: `GET /`
-- `getListsWithMembership(_:)`: `GET /`
-- `getMutes(_:)`: `GET /`
-- `getRelationships(_:)`: `GET /`
-- `getStarterPack(_:)`: `GET /`
-- `getStarterPacks(_:)`: `GET /`
-- `getStarterPacksWithMembership(_:)`: `GET /`
-- `getSuggestedFollowsByActor(_:)`: `GET /`
-- `muteActor(_:)`: `POST /`
-- `muteActorList(_:)`: `POST /`
-- `muteThread(_:)`: `POST /`
-- `searchStarterPacks(_:)`: `GET /`
-- `searchStarterPacksV2(_:)`: `GET /`
-- `unmuteActor(_:)`: `POST /`
-- `unmuteActorList(_:)`: `POST /`
-- `unmuteThread(_:)`: `POST /`
-
-### `Bluesky.API.App.Bsky.Labeler`
-
-- `getServices(_:)`: `GET /`
-
-### `Bluesky.API.App.Bsky.Notification`
-
-- `getGroupedNotifications(_:)`: `GET /`
-- `getPreferences()`: `GET /`
-- `getUnreadCount(_:)`: `GET /`
-- `listActivitySubscriptions(_:)`: `GET /`
-- `listNotifications(_:)`: `GET /`
-- `putActivitySubscription(_:)`: `POST /`
-- `putPreferences(_:)`: `POST /`
-- `putPreferencesV2(_:)`: `POST /`
-- `registerPush(_:)`: `POST /`
-- `unregisterPush(_:)`: `POST /`
-- `updateSeen(_:)`: `POST /`
-
-### `Bluesky.API.App.Bsky.Unspecced`
-
-- `getAgeAssuranceState()`: `GET /`
-- `getAtmosphereActivityRecommendations(_:)`: `GET /`
-- `getAtmosphereApps(_:)`: `GET /`
-- `getAtmosphereExploreArticleRecommendations(_:)`: `GET /`
-- `getAtmosphereExploreGalleryRecommendations(_:)`: `GET /`
-- `getAtmosphereExplorePublicationRecommendations(_:)`: `GET /`
-- `getAtmosphereExploreTab(_:)`: `GET /`
-- `getAtmosphereRecommendations(_:)`: `GET /`
-- `getAtmosphereRecommendedActivity(_:)`: `GET /`
-- `getAtmosphereRecordView(_:)`: `GET /`
-- `getAtmosphereRecordViews(_:)`: `POST /`
-- `getAtmosphereTimelineV2(_:)`: `GET /`
-- `getConfig()`: `GET /`
-- `getOnboardingSuggestedStarterPacks(_:)`: `GET /`
-- `getOnboardingSuggestedStarterPacksSkeleton(_:)`: `GET /`
-- `getOnboardingSuggestedUsersSkeleton(_:)`: `GET /`
-- `getPopularFeedGenerators(_:)`: `GET /`
-- `getPostThreadOtherV2(_:)`: `GET /`
-- `getPostThreadV2(_:)`: `GET /`
-- `getSuggestedFeeds(_:)`: `GET /`
-- `getSuggestedFeedsSkeleton(_:)`: `GET /`
-- `getSuggestedOnboardingUsers(_:)`: `GET /`
-- `getSuggestedStarterPacks(_:)`: `GET /`
-- `getSuggestedStarterPacksSkeleton(_:)`: `GET /`
-- `getSuggestedUsers(_:)`: `GET /`
-- `getSuggestedUsersForDiscover(_:)`: `GET /`
-- `getSuggestedUsersForDiscoverSkeleton(_:)`: `GET /`
-- `getSuggestedUsersForExplore(_:)`: `GET /`
-- `getSuggestedUsersForExploreSkeleton(_:)`: `GET /`
-- `getSuggestedUsersForSeeMore(_:)`: `GET /`
-- `getSuggestedUsersForSeeMoreSkeleton(_:)`: `GET /`
-- `getSuggestedUsersSkeleton(_:)`: `GET /`
-- `getSuggestionsSkeleton(_:)`: `GET /`
-- `getTaggedSuggestions()`: `GET /`
-- `getTrendingTopics(_:)`: `GET /`
-- `getTrends(_:)`: `GET /`
-- `getTrendsSkeleton(_:)`: `GET /`
-- `initAgeAssurance(_:)`: `POST /`
-- `searchActorsSkeleton(_:)`: `GET /`
-- `searchPostsSkeleton(_:)`: `GET /`
-- `searchStarterPacksSkeleton(_:)`: `GET /`
-
-### `Bluesky.API.App.Bsky.Video`
-
-- `abortUpload(_:)`: `POST /`
-- `finishUpload(_:)`: `POST /`
-- `getJobStatus(_:)`: `GET /`
-- `getUploadLimits()`: `GET /`
-- `getUploadStatus(_:)`: `GET /`
-- `startUpload(_:)`: `POST /`
-- `uploadPart(_:_:)`: `POST /`
-- `uploadVideo(_:_:)`: `POST /`
-
-### `Bluesky.API.Chat.Bsky.Actor`
-
-- `deleteAccount()`: `POST /`
-- `exportAccountData()`: `GET /`
-- `getStatus()`: `GET /`
-
-### `Bluesky.API.Chat.Bsky.Convo`
-
-- `acceptConvo(_:)`: `POST /`
-- `addReaction(_:)`: `POST /`
-- `deleteMessageForSelf(_:)`: `POST /`
-- `getConvo(_:)`: `GET /`
-- `getConvoAvailability(_:)`: `GET /`
-- `getConvoForMembers(_:)`: `GET /`
-- `getConvoMembers(_:)`: `GET /`
-- `getLog(_:)`: `GET /`
-- `getMessages(_:)`: `GET /`
-- `getUnreadCounts(_:)`: `GET /`
-- `leaveConvo(_:)`: `POST /`
-- `listConvoRequests(_:)`: `GET /`
-- `listConvos(_:)`: `GET /`
-- `lockConvo(_:)`: `POST /`
-- `muteConvo(_:)`: `POST /`
-- `removeReaction(_:)`: `POST /`
-- `sendMessage(_:)`: `POST /`
-- `sendMessageBatch(_:)`: `POST /`
-- `unlockConvo(_:)`: `POST /`
-- `unmuteConvo(_:)`: `POST /`
-- `updateAllRead(_:)`: `POST /`
-- `updateRead(_:)`: `POST /`
-
-### `Bluesky.API.Chat.Bsky.Group`
-
-- `addMembers(_:)`: `POST /`
-- `approveJoinRequest(_:)`: `POST /`
-- `createGroup(_:)`: `POST /`
-- `createJoinLink(_:)`: `POST /`
-- `disableJoinLink(_:)`: `POST /`
-- `editGroup(_:)`: `POST /`
-- `editJoinLink(_:)`: `POST /`
-- `enableJoinLink(_:)`: `POST /`
-- `getJoinLinkPreviews(_:)`: `GET /`
-- `listJoinRequests(_:)`: `GET /`
-- `listMutualGroups(_:)`: `GET /`
-- `rejectJoinRequest(_:)`: `POST /`
-- `removeMembers(_:)`: `POST /`
-- `requestJoin(_:)`: `POST /`
-- `updateJoinRequestsRead(_:)`: `POST /`
-- `withdrawJoinRequest(_:)`: `POST /`
-
-### `Bluesky.API.Chat.Bsky.Moderation`
-
-- `getActorMetadata(_:)`: `GET /`
-- `getConvo(_:)`: `GET /`
-- `getConvoMembers(_:)`: `GET /`
-- `getConvos(_:)`: `GET /`
-- `getMessageContext(_:)`: `GET /`
-- `updateActorAccess(_:)`: `POST /`
-
-### `Bluesky.API.Chat.Bsky.Notification`
-
-- `getPreferences()`: `GET /`
-- `putPreferences(_:)`: `POST /`
-
-### `Bluesky.API.Com.Atproto.Admin`
-
-- `deleteAccount(_:)`: `POST /`
-- `disableAccountInvites(_:)`: `POST /`
-- `disableInviteCodes(_:)`: `POST /`
-- `enableAccountInvites(_:)`: `POST /`
-- `getAccountInfo(_:)`: `GET /`
-- `getAccountInfos(_:)`: `GET /`
-- `getInviteCodes(_:)`: `GET /`
-- `getSubjectStatus(_:)`: `GET /`
-- `searchAccounts(_:)`: `GET /`
-- `sendEmail(_:)`: `POST /`
-- `updateAccountEmail(_:)`: `POST /`
-- `updateAccountHandle(_:)`: `POST /`
-- `updateAccountPassword(_:)`: `POST /`
-- `updateAccountSigningKey(_:)`: `POST /`
-- `updateSubjectStatus(_:)`: `POST /`
-
-### `Bluesky.API.Com.Atproto.Identity`
-
-- `getRecommendedDidCredentials()`: `GET /`
-- `refreshIdentity(_:)`: `POST /`
-- `requestPlcOperationSignature()`: `POST /`
-- `resolveDid(_:)`: `GET /`
-- `resolveHandle(_:)`: `GET /`
-- `resolveIdentity(_:)`: `GET /`
-- `signPlcOperation(_:)`: `POST /`
-- `submitPlcOperation(_:)`: `POST /`
-- `updateHandle(_:)`: `POST /`
-
-### `Bluesky.API.Com.Atproto.Label`
-
-- `queryLabels(_:)`: `GET /`
-
-### `Bluesky.API.Com.Atproto.Lexicon`
-
-- `resolveLexicon(_:)`: `GET /`
-
-### `Bluesky.API.Com.Atproto.Managedspace`
-
-- `checkAccess(_:)`: `GET /`
-
-### `Bluesky.API.Com.Atproto.Memberspace`
-
-- `listMembers(_:)`: `GET /`
-- `putMembers(_:)`: `POST /`
-- `removeMembers(_:)`: `POST /`
-
-### `Bluesky.API.Com.Atproto.Moderation`
-
-- `createReport(_:)`: `POST /`
-
-### `Bluesky.API.Com.Atproto.Repo`
-
-- `applyWrites(_:)`: `POST /`
-- `createRecord(_:)`: `POST /`
-- `deleteRecord(_:)`: `POST /`
-- `describeRepo(_:)`: `GET /`
-- `getRecord(_:)`: `GET /`
-- `importRepo(_:)`: `POST /`
-- `listMissingBlobs(_:)`: `GET /`
-- `listRecords(_:)`: `GET /`
-- `putRecord(_:)`: `POST /`
-- `uploadBlob(_:)`: `POST /`
-
-### `Bluesky.API.Com.Atproto.Server`
-
-- `activateAccount()`: `POST /`
-- `checkAccountStatus()`: `GET /`
-- `confirmEmail(_:)`: `POST /`
-- `createAccount(_:)`: `POST /`
-- `createAppPassword(_:)`: `POST /`
-- `createInviteCode(_:)`: `POST /`
-- `createInviteCodes(_:)`: `POST /`
-- `createSession(_:)`: `POST /`
-- `deactivateAccount(_:)`: `POST /`
-- `deleteAccount(_:)`: `POST /`
-- `deleteSession()`: `POST /`
-- `describeServer()`: `GET /`
-- `getAccountInviteCodes(_:)`: `GET /`
-- `getServiceAuth(_:)`: `GET /`
-- `getSession()`: `GET /`
-- `listAppPasswords()`: `GET /`
-- `refreshSession()`: `POST /`
-- `requestAccountDelete()`: `POST /`
-- `requestEmailConfirmation()`: `POST /`
-- `requestEmailUpdate()`: `POST /`
-- `requestPasswordReset(_:)`: `POST /`
-- `reserveKemKey(_:)`: `POST /`
-- `reserveSigningKey(_:)`: `POST /`
-- `resetPassword(_:)`: `POST /`
-- `revokeAppPassword(_:)`: `POST /`
-- `updateEmail(_:)`: `POST /`
-
-### `Bluesky.API.Com.Atproto.Space`
-
-- `applyWrites(_:)`: `POST /`
-- `authorizeSpaceSync(_:)`: `POST /`
-- `clearRecords(_:)`: `POST /`
-- `confirmRegistration(_:)`: `POST /`
-- `createRecord(_:)`: `POST /`
-- `createSpace(_:)`: `POST /`
-- `deleteRecord(_:)`: `POST /`
-- `deleteSpace(_:)`: `POST /`
-- `exportSpaceMeta(_:)`: `GET /`
-- `getBlob(_:)`: `GET /`
-- `getDelegationToken(_:)`: `GET /`
-- `getLatestCommit(_:)`: `GET /`
-- `getRecord(_:)`: `GET /`
-- `getRepo(_:)`: `GET /`
-- `getSpace(_:)`: `GET /`
-- `importRepo(_:)`: `POST /`
-- `importSpaceMeta(_:)`: `POST /`
-- `listBlobs(_:)`: `GET /`
-- `listRecords(_:)`: `GET /`
-- `listRepoOps(_:)`: `GET /`
-- `listSpaces(_:)`: `GET /`
-- `listWriters(_:)`: `GET /`
-- `notifyCredentialsRevoked(_:)`: `POST /`
-- `notifyRepoUpdate(_:)`: `POST /`
-- `notifySpaceUpdate(_:)`: `POST /`
-- `putRecord(_:)`: `POST /`
-- `removeWriter(_:)`: `POST /`
-- `updateSpace(_:)`: `POST /`
-
-### `Bluesky.API.Com.Atproto.Sync`
-
-- `getBlob(_:)`: `GET /`
-- `getBlocks(_:)`: `GET /`
-- `getCheckout(_:)`: `GET /`
-- `getHead(_:)`: `GET /`
-- `getHostStatus(_:)`: `GET /`
-- `getLatestCommit(_:)`: `GET /`
-- `getRecord(_:)`: `GET /`
-- `getRepo(_:)`: `GET /`
-- `getRepoStatus(_:)`: `GET /`
-- `listBlobs(_:)`: `GET /`
-- `listHosts(_:)`: `GET /`
-- `listRepos(_:)`: `GET /`
-- `listReposByCollection(_:)`: `GET /`
-- `notifyOfUpdate(_:)`: `POST /`
-- `requestCrawl(_:)`: `POST /`
-
-### `Bluesky.API.Com.Atproto.Temp`
-
-- `addReservedHandle(_:)`: `POST /`
-- `checkHandleAvailability(_:)`: `GET /`
-- `checkSignupQueue()`: `GET /`
-- `dereferenceScope(_:)`: `GET /`
-- `fetchLabels(_:)`: `GET /`
-- `requestPhoneVerification(_:)`: `POST /`
-- `revokeAccountCredentials(_:)`: `POST /`
-
-### `Bluesky.API.Tools.Ozone.Communication`
-
-- `createTemplate(_:)`: `POST /`
-- `deleteTemplate(_:)`: `POST /`
-- `listTemplates()`: `GET /`
-- `updateTemplate(_:)`: `POST /`
-
-### `Bluesky.API.Tools.Ozone.Hosting`
-
-- `getAccountHistory(_:)`: `GET /`
-
-### `Bluesky.API.Tools.Ozone.Inbox`
-
-- `ackPushNotifications(_:)`: `POST /`
-- `appealActionedSubject(_:)`: `POST /`
-- `claimPushNotifications(_:)`: `POST /`
-- `getAccountStatus(_:)`: `GET /`
-- `getActionedSubject(_:)`: `GET /`
-- `getNotificationPreferences(_:)`: `GET /`
-- `getPushPreference(_:)`: `GET /`
-- `getReport(_:)`: `GET /`
-- `getUnreadCount(_:)`: `GET /`
-- `listActionedSubjects(_:)`: `GET /`
-- `listNotifications(_:)`: `GET /`
-- `listReports(_:)`: `GET /`
-- `putNotificationPreferences(_:)`: `POST /`
-- `updateSeen(_:)`: `POST /`
-
-### `Bluesky.API.Tools.Ozone.Moderation`
-
-- `cancelScheduledActions(_:)`: `POST /`
-- `emitEvent(_:)`: `POST /`
-- `emitEvents(_:)`: `POST /`
-- `getAccountPreferences(_:)`: `GET /`
-- `getAccountTimeline(_:)`: `GET /`
-- `getEvent(_:)`: `GET /`
-- `getRecord(_:)`: `GET /`
-- `getRecords(_:)`: `GET /`
-- `getRepo(_:)`: `GET /`
-- `getReporterStats(_:)`: `GET /`
-- `getRepos(_:)`: `GET /`
-- `getSubjects(_:)`: `GET /`
-- `listScheduledActions(_:)`: `POST /`
-- `queryEvents(_:)`: `GET /`
-- `queryStatuses(_:)`: `GET /`
-- `scheduleAction(_:)`: `POST /`
-- `searchRepos(_:)`: `GET /`
-
-### `Bluesky.API.Tools.Ozone.Queue`
-
-- `assignModerator(_:)`: `POST /`
-- `createQueue(_:)`: `POST /`
-- `deleteQueue(_:)`: `POST /`
-- `getAssignments(_:)`: `GET /`
-- `listQueues(_:)`: `GET /`
-- `routeReports(_:)`: `POST /`
-- `unassignModerator(_:)`: `POST /`
-- `updateQueue(_:)`: `POST /`
-
-### `Bluesky.API.Tools.Ozone.Report`
-
-- `assignModerator(_:)`: `POST /`
-- `closeReports(_:)`: `POST /`
-- `createActivity(_:)`: `POST /`
-- `getAssignments(_:)`: `GET /`
-- `getHistoricalStats(_:)`: `GET /`
-- `getLatestReport()`: `GET /`
-- `getLiveStats(_:)`: `GET /`
-- `getReport(_:)`: `GET /`
-- `getStatGroupDetails(_:)`: `GET /`
-- `listActivities(_:)`: `GET /`
-- `queryActivities(_:)`: `GET /`
-- `queryModeratorActivity(_:)`: `GET /`
-- `queryReports(_:)`: `GET /`
-- `reassignQueue(_:)`: `POST /`
-- `refreshStats(_:)`: `POST /`
-- `unassignModerator(_:)`: `POST /`
-
-### `Bluesky.API.Tools.Ozone.Safelink`
-
-- `addRule(_:)`: `POST /`
-- `queryEvents(_:)`: `POST /`
-- `queryRules(_:)`: `POST /`
-- `removeRule(_:)`: `POST /`
-- `syncSource(_:)`: `POST /`
-- `updateRule(_:)`: `POST /`
-
-### `Bluesky.API.Tools.Ozone.Server`
-
-- `getCapabilities()`: `GET /`
-- `getConfig()`: `GET /`
-
-### `Bluesky.API.Tools.Ozone.Set`
-
-- `addValues(_:)`: `POST /`
-- `deleteSet(_:)`: `POST /`
-- `deleteValues(_:)`: `POST /`
-- `getValues(_:)`: `GET /`
-- `querySets(_:)`: `GET /`
-- `upsertSet(_:)`: `POST /`
-
-### `Bluesky.API.Tools.Ozone.Setting`
-
-- `listOptions(_:)`: `GET /`
-- `removeOptions(_:)`: `POST /`
-- `upsertOption(_:)`: `POST /`
-
-### `Bluesky.API.Tools.Ozone.Signature`
-
-- `findCorrelation(_:)`: `GET /`
-- `findRelatedAccounts(_:)`: `GET /`
-- `searchAccounts(_:)`: `GET /`
-
-### `Bluesky.API.Tools.Ozone.Team`
-
-- `addMember(_:)`: `POST /`
-- `deleteMember(_:)`: `POST /`
-- `listMembers(_:)`: `GET /`
-- `listOnlineMembers(_:)`: `GET /`
-- `updateMember(_:)`: `POST /`
-
-### `Bluesky.API.Tools.Ozone.Verification`
-
-- `grantVerifications(_:)`: `POST /`
-- `listVerifications(_:)`: `GET /`
-- `revokeVerifications(_:)`: `POST /`
+### `BlueskyContracts1.App.Bsky.Actor`
+
+- `getPreferences()`: `GET /xrpc/app.bsky.actor.getPreferences`
+- `getProfile(_:)`: `GET /xrpc/app.bsky.actor.getProfile`
+- `getProfiles(_:)`: `GET /xrpc/app.bsky.actor.getProfiles`
+- `getSuggestions(_:)`: `GET /xrpc/app.bsky.actor.getSuggestions`
+- `putPreferences(_:)`: `POST /xrpc/app.bsky.actor.putPreferences`
+- `searchActors(_:)`: `GET /xrpc/app.bsky.actor.searchActors`
+- `searchActorsTypeahead(_:)`: `GET /xrpc/app.bsky.actor.searchActorsTypeahead`
+
+### `BlueskyContracts1.App.Bsky.Ageassurance`
+
+- `begin(_:)`: `POST /xrpc/app.bsky.ageassurance.begin`
+- `getConfig()`: `GET /xrpc/app.bsky.ageassurance.getConfig`
+- `getState(_:)`: `GET /xrpc/app.bsky.ageassurance.getState`
+
+### `BlueskyContracts1.App.Bsky.Bookmark`
+
+- `createBookmark(_:)`: `POST /xrpc/app.bsky.bookmark.createBookmark`
+- `deleteBookmark(_:)`: `POST /xrpc/app.bsky.bookmark.deleteBookmark`
+- `getBookmarks(_:)`: `GET /xrpc/app.bsky.bookmark.getBookmarks`
+
+### `BlueskyContracts1.App.Bsky.Contact`
+
+- `dismissMatch(_:)`: `POST /xrpc/app.bsky.contact.dismissMatch`
+- `getMatches(_:)`: `GET /xrpc/app.bsky.contact.getMatches`
+- `getSyncStatus()`: `GET /xrpc/app.bsky.contact.getSyncStatus`
+- `importContacts(_:)`: `POST /xrpc/app.bsky.contact.importContacts`
+- `removeData(_:)`: `POST /xrpc/app.bsky.contact.removeData`
+- `sendNotification(_:)`: `POST /xrpc/app.bsky.contact.sendNotification`
+- `startPhoneVerification(_:)`: `POST /xrpc/app.bsky.contact.startPhoneVerification`
+- `verifyPhone(_:)`: `POST /xrpc/app.bsky.contact.verifyPhone`
+
+### `BlueskyContracts1.App.Bsky.Draft`
+
+- `createDraft(_:)`: `POST /xrpc/app.bsky.draft.createDraft`
+- `deleteDraft(_:)`: `POST /xrpc/app.bsky.draft.deleteDraft`
+- `getDrafts(_:)`: `GET /xrpc/app.bsky.draft.getDrafts`
+- `updateDraft(_:)`: `POST /xrpc/app.bsky.draft.updateDraft`
+
+### `BlueskyContracts1.App.Bsky.EmbedValue`
+
+- `getEmbedExternalView(_:)`: `GET /xrpc/app.bsky.embed.getEmbedExternalView`
+
+### `BlueskyContracts1.App.Bsky.Feed`
+
+- `describeFeedGenerator()`: `GET /xrpc/app.bsky.feed.describeFeedGenerator`
+- `getActorFeeds(_:)`: `GET /xrpc/app.bsky.feed.getActorFeeds`
+- `getActorLikes(_:)`: `GET /xrpc/app.bsky.feed.getActorLikes`
+- `getAuthorFeed(_:)`: `GET /xrpc/app.bsky.feed.getAuthorFeed`
+- `getFeed(_:)`: `GET /xrpc/app.bsky.feed.getFeed`
+- `getFeedGenerator(_:)`: `GET /xrpc/app.bsky.feed.getFeedGenerator`
+- `getFeedGenerators(_:)`: `GET /xrpc/app.bsky.feed.getFeedGenerators`
+- `getFeedSkeleton(_:)`: `GET /xrpc/app.bsky.feed.getFeedSkeleton`
+- `getLikes(_:)`: `GET /xrpc/app.bsky.feed.getLikes`
+- `getListFeed(_:)`: `GET /xrpc/app.bsky.feed.getListFeed`
+- `getPostThread(_:)`: `GET /xrpc/app.bsky.feed.getPostThread`
+- `getPostVersions(_:)`: `GET /xrpc/app.bsky.feed.getPostVersions`
+- `getPosts(_:)`: `GET /xrpc/app.bsky.feed.getPosts`
+- `getQuotes(_:)`: `GET /xrpc/app.bsky.feed.getQuotes`
+- `getRepostedBy(_:)`: `GET /xrpc/app.bsky.feed.getRepostedBy`
+- `getSuggestedFeeds(_:)`: `GET /xrpc/app.bsky.feed.getSuggestedFeeds`
+- `getTimeline(_:)`: `GET /xrpc/app.bsky.feed.getTimeline`
+- `searchPosts(_:)`: `GET /xrpc/app.bsky.feed.searchPosts`
+- `searchPostsV2(_:)`: `GET /xrpc/app.bsky.feed.searchPostsV2`
+- `searchTopics(_:)`: `GET /xrpc/app.bsky.feed.searchTopics`
+- `sendInteractions(_:)`: `POST /xrpc/app.bsky.feed.sendInteractions`
+
+### `BlueskyContracts1.App.Bsky.Graph`
+
+- `getActorStarterPacks(_:)`: `GET /xrpc/app.bsky.graph.getActorStarterPacks`
+- `getBlocks(_:)`: `GET /xrpc/app.bsky.graph.getBlocks`
+- `getFollowers(_:)`: `GET /xrpc/app.bsky.graph.getFollowers`
+- `getFollows(_:)`: `GET /xrpc/app.bsky.graph.getFollows`
+- `getKnownFollowers(_:)`: `GET /xrpc/app.bsky.graph.getKnownFollowers`
+- `getList(_:)`: `GET /xrpc/app.bsky.graph.getList`
+- `getListBlocks(_:)`: `GET /xrpc/app.bsky.graph.getListBlocks`
+- `getListMutes(_:)`: `GET /xrpc/app.bsky.graph.getListMutes`
+- `getLists(_:)`: `GET /xrpc/app.bsky.graph.getLists`
+- `getListsWithMembership(_:)`: `GET /xrpc/app.bsky.graph.getListsWithMembership`
+- `getMutes(_:)`: `GET /xrpc/app.bsky.graph.getMutes`
+- `getRelationships(_:)`: `GET /xrpc/app.bsky.graph.getRelationships`
+- `getStarterPack(_:)`: `GET /xrpc/app.bsky.graph.getStarterPack`
+- `getStarterPacks(_:)`: `GET /xrpc/app.bsky.graph.getStarterPacks`
+- `getStarterPacksWithMembership(_:)`: `GET /xrpc/app.bsky.graph.getStarterPacksWithMembership`
+- `getSuggestedFollowsByActor(_:)`: `GET /xrpc/app.bsky.graph.getSuggestedFollowsByActor`
+- `muteActor(_:)`: `POST /xrpc/app.bsky.graph.muteActor`
+- `muteActorList(_:)`: `POST /xrpc/app.bsky.graph.muteActorList`
+- `muteThread(_:)`: `POST /xrpc/app.bsky.graph.muteThread`
+- `searchStarterPacks(_:)`: `GET /xrpc/app.bsky.graph.searchStarterPacks`
+- `searchStarterPacksV2(_:)`: `GET /xrpc/app.bsky.graph.searchStarterPacksV2`
+- `unmuteActor(_:)`: `POST /xrpc/app.bsky.graph.unmuteActor`
+- `unmuteActorList(_:)`: `POST /xrpc/app.bsky.graph.unmuteActorList`
+- `unmuteThread(_:)`: `POST /xrpc/app.bsky.graph.unmuteThread`
+
+### `BlueskyContracts1.App.Bsky.Labeler`
+
+- `getServices(_:)`: `GET /xrpc/app.bsky.labeler.getServices`
+
+### `BlueskyContracts1.App.Bsky.Notification`
+
+- `getGroupedNotifications(_:)`: `GET /xrpc/app.bsky.notification.getGroupedNotifications`
+- `getPreferences()`: `GET /xrpc/app.bsky.notification.getPreferences`
+- `getUnreadCount(_:)`: `GET /xrpc/app.bsky.notification.getUnreadCount`
+- `listActivitySubscriptions(_:)`: `GET /xrpc/app.bsky.notification.listActivitySubscriptions`
+- `listNotifications(_:)`: `GET /xrpc/app.bsky.notification.listNotifications`
+- `putActivitySubscription(_:)`: `POST /xrpc/app.bsky.notification.putActivitySubscription`
+- `putPreferences(_:)`: `POST /xrpc/app.bsky.notification.putPreferences`
+- `putPreferencesV2(_:)`: `POST /xrpc/app.bsky.notification.putPreferencesV2`
+- `registerPush(_:)`: `POST /xrpc/app.bsky.notification.registerPush`
+- `unregisterPush(_:)`: `POST /xrpc/app.bsky.notification.unregisterPush`
+- `updateSeen(_:)`: `POST /xrpc/app.bsky.notification.updateSeen`
+
+### `BlueskyContracts1.App.Bsky.Unspecced`
+
+- `getAgeAssuranceState()`: `GET /xrpc/app.bsky.unspecced.getAgeAssuranceState`
+- `getAtmosphereActivityRecommendations(_:)`: `GET /xrpc/app.bsky.unspecced.getAtmosphereActivityRecommendations`
+- `getAtmosphereApps(_:)`: `GET /xrpc/app.bsky.unspecced.getAtmosphereApps`
+- `getAtmosphereExploreArticleRecommendations(_:)`: `GET /xrpc/app.bsky.unspecced.getAtmosphereExploreArticleRecommendations`
+- `getAtmosphereExploreGalleryRecommendations(_:)`: `GET /xrpc/app.bsky.unspecced.getAtmosphereExploreGalleryRecommendations`
+- `getAtmosphereExplorePublicationRecommendations(_:)`: `GET /xrpc/app.bsky.unspecced.getAtmosphereExplorePublicationRecommendations`
+- `getAtmosphereExploreTab(_:)`: `GET /xrpc/app.bsky.unspecced.getAtmosphereExploreTab`
+- `getAtmosphereRecommendations(_:)`: `GET /xrpc/app.bsky.unspecced.getAtmosphereRecommendations`
+- `getAtmosphereRecommendedActivity(_:)`: `GET /xrpc/app.bsky.unspecced.getAtmosphereRecommendedActivity`
+- `getAtmosphereRecordView(_:)`: `GET /xrpc/app.bsky.unspecced.getAtmosphereRecordView`
+- `getAtmosphereRecordViews(_:)`: `POST /xrpc/app.bsky.unspecced.getAtmosphereRecordViews`
+- `getAtmosphereTimelineV2(_:)`: `GET /xrpc/app.bsky.unspecced.getAtmosphereTimelineV2`
+- `getConfig()`: `GET /xrpc/app.bsky.unspecced.getConfig`
+- `getOnboardingSuggestedStarterPacks(_:)`: `GET /xrpc/app.bsky.unspecced.getOnboardingSuggestedStarterPacks`
+- `getOnboardingSuggestedStarterPacksSkeleton(_:)`: `GET /xrpc/app.bsky.unspecced.getOnboardingSuggestedStarterPacksSkeleton`
+- `getOnboardingSuggestedUsersSkeleton(_:)`: `GET /xrpc/app.bsky.unspecced.getOnboardingSuggestedUsersSkeleton`
+- `getPopularFeedGenerators(_:)`: `GET /xrpc/app.bsky.unspecced.getPopularFeedGenerators`
+- `getPostThreadOtherV2(_:)`: `GET /xrpc/app.bsky.unspecced.getPostThreadOtherV2`
+- `getPostThreadV2(_:)`: `GET /xrpc/app.bsky.unspecced.getPostThreadV2`
+- `getSuggestedFeeds(_:)`: `GET /xrpc/app.bsky.unspecced.getSuggestedFeeds`
+- `getSuggestedFeedsSkeleton(_:)`: `GET /xrpc/app.bsky.unspecced.getSuggestedFeedsSkeleton`
+- `getSuggestedOnboardingUsers(_:)`: `GET /xrpc/app.bsky.unspecced.getSuggestedOnboardingUsers`
+- `getSuggestedStarterPacks(_:)`: `GET /xrpc/app.bsky.unspecced.getSuggestedStarterPacks`
+- `getSuggestedStarterPacksSkeleton(_:)`: `GET /xrpc/app.bsky.unspecced.getSuggestedStarterPacksSkeleton`
+- `getSuggestedUsers(_:)`: `GET /xrpc/app.bsky.unspecced.getSuggestedUsers`
+- `getSuggestedUsersForDiscover(_:)`: `GET /xrpc/app.bsky.unspecced.getSuggestedUsersForDiscover`
+- `getSuggestedUsersForDiscoverSkeleton(_:)`: `GET /xrpc/app.bsky.unspecced.getSuggestedUsersForDiscoverSkeleton`
+- `getSuggestedUsersForExplore(_:)`: `GET /xrpc/app.bsky.unspecced.getSuggestedUsersForExplore`
+- `getSuggestedUsersForExploreSkeleton(_:)`: `GET /xrpc/app.bsky.unspecced.getSuggestedUsersForExploreSkeleton`
+- `getSuggestedUsersForSeeMore(_:)`: `GET /xrpc/app.bsky.unspecced.getSuggestedUsersForSeeMore`
+- `getSuggestedUsersForSeeMoreSkeleton(_:)`: `GET /xrpc/app.bsky.unspecced.getSuggestedUsersForSeeMoreSkeleton`
+- `getSuggestedUsersSkeleton(_:)`: `GET /xrpc/app.bsky.unspecced.getSuggestedUsersSkeleton`
+- `getSuggestionsSkeleton(_:)`: `GET /xrpc/app.bsky.unspecced.getSuggestionsSkeleton`
+- `getTaggedSuggestions()`: `GET /xrpc/app.bsky.unspecced.getTaggedSuggestions`
+- `getTrendingTopics(_:)`: `GET /xrpc/app.bsky.unspecced.getTrendingTopics`
+- `getTrends(_:)`: `GET /xrpc/app.bsky.unspecced.getTrends`
+- `getTrendsSkeleton(_:)`: `GET /xrpc/app.bsky.unspecced.getTrendsSkeleton`
+- `initAgeAssurance(_:)`: `POST /xrpc/app.bsky.unspecced.initAgeAssurance`
+- `searchActorsSkeleton(_:)`: `GET /xrpc/app.bsky.unspecced.searchActorsSkeleton`
+- `searchPostsSkeleton(_:)`: `GET /xrpc/app.bsky.unspecced.searchPostsSkeleton`
+- `searchStarterPacksSkeleton(_:)`: `GET /xrpc/app.bsky.unspecced.searchStarterPacksSkeleton`
+
+### `BlueskyContracts1.App.Bsky.Video`
+
+- `abortUpload(_:)`: `POST /xrpc/app.bsky.video.abortUpload`
+- `finishUpload(_:)`: `POST /xrpc/app.bsky.video.finishUpload`
+- `getJobStatus(_:)`: `GET /xrpc/app.bsky.video.getJobStatus`
+- `getUploadLimits()`: `GET /xrpc/app.bsky.video.getUploadLimits`
+- `getUploadStatus(_:)`: `GET /xrpc/app.bsky.video.getUploadStatus`
+- `startUpload(_:)`: `POST /xrpc/app.bsky.video.startUpload`
+- `uploadPart(_:_:)`: `POST /xrpc/app.bsky.video.uploadPart`
+- `uploadVideo(_:_:)`: `POST /xrpc/app.bsky.video.uploadVideo`
+
+### `BlueskyContracts2.Chat.Bsky.Actor`
+
+- `deleteAccount()`: `POST /xrpc/chat.bsky.actor.deleteAccount`
+- `exportAccountData()`: `GET /xrpc/chat.bsky.actor.exportAccountData`
+- `getStatus()`: `GET /xrpc/chat.bsky.actor.getStatus`
+
+### `BlueskyContracts2.Chat.Bsky.Convo`
+
+- `acceptConvo(_:)`: `POST /xrpc/chat.bsky.convo.acceptConvo`
+- `addReaction(_:)`: `POST /xrpc/chat.bsky.convo.addReaction`
+- `deleteMessageForSelf(_:)`: `POST /xrpc/chat.bsky.convo.deleteMessageForSelf`
+- `getConvo(_:)`: `GET /xrpc/chat.bsky.convo.getConvo`
+- `getConvoAvailability(_:)`: `GET /xrpc/chat.bsky.convo.getConvoAvailability`
+- `getConvoForMembers(_:)`: `GET /xrpc/chat.bsky.convo.getConvoForMembers`
+- `getConvoMembers(_:)`: `GET /xrpc/chat.bsky.convo.getConvoMembers`
+- `getLog(_:)`: `GET /xrpc/chat.bsky.convo.getLog`
+- `getMessages(_:)`: `GET /xrpc/chat.bsky.convo.getMessages`
+- `getUnreadCounts(_:)`: `GET /xrpc/chat.bsky.convo.getUnreadCounts`
+- `leaveConvo(_:)`: `POST /xrpc/chat.bsky.convo.leaveConvo`
+- `listConvoRequests(_:)`: `GET /xrpc/chat.bsky.convo.listConvoRequests`
+- `listConvos(_:)`: `GET /xrpc/chat.bsky.convo.listConvos`
+- `lockConvo(_:)`: `POST /xrpc/chat.bsky.convo.lockConvo`
+- `muteConvo(_:)`: `POST /xrpc/chat.bsky.convo.muteConvo`
+- `removeReaction(_:)`: `POST /xrpc/chat.bsky.convo.removeReaction`
+- `sendMessage(_:)`: `POST /xrpc/chat.bsky.convo.sendMessage`
+- `sendMessageBatch(_:)`: `POST /xrpc/chat.bsky.convo.sendMessageBatch`
+- `unlockConvo(_:)`: `POST /xrpc/chat.bsky.convo.unlockConvo`
+- `unmuteConvo(_:)`: `POST /xrpc/chat.bsky.convo.unmuteConvo`
+- `updateAllRead(_:)`: `POST /xrpc/chat.bsky.convo.updateAllRead`
+- `updateRead(_:)`: `POST /xrpc/chat.bsky.convo.updateRead`
+
+### `BlueskyContracts2.Chat.Bsky.Group`
+
+- `addMembers(_:)`: `POST /xrpc/chat.bsky.group.addMembers`
+- `approveJoinRequest(_:)`: `POST /xrpc/chat.bsky.group.approveJoinRequest`
+- `createGroup(_:)`: `POST /xrpc/chat.bsky.group.createGroup`
+- `createJoinLink(_:)`: `POST /xrpc/chat.bsky.group.createJoinLink`
+- `disableJoinLink(_:)`: `POST /xrpc/chat.bsky.group.disableJoinLink`
+- `editGroup(_:)`: `POST /xrpc/chat.bsky.group.editGroup`
+- `editJoinLink(_:)`: `POST /xrpc/chat.bsky.group.editJoinLink`
+- `enableJoinLink(_:)`: `POST /xrpc/chat.bsky.group.enableJoinLink`
+- `getJoinLinkPreviews(_:)`: `GET /xrpc/chat.bsky.group.getJoinLinkPreviews`
+- `listJoinRequests(_:)`: `GET /xrpc/chat.bsky.group.listJoinRequests`
+- `listMutualGroups(_:)`: `GET /xrpc/chat.bsky.group.listMutualGroups`
+- `rejectJoinRequest(_:)`: `POST /xrpc/chat.bsky.group.rejectJoinRequest`
+- `removeMembers(_:)`: `POST /xrpc/chat.bsky.group.removeMembers`
+- `requestJoin(_:)`: `POST /xrpc/chat.bsky.group.requestJoin`
+- `updateJoinRequestsRead(_:)`: `POST /xrpc/chat.bsky.group.updateJoinRequestsRead`
+- `withdrawJoinRequest(_:)`: `POST /xrpc/chat.bsky.group.withdrawJoinRequest`
+
+### `BlueskyContracts2.Chat.Bsky.Moderation`
+
+- `getActorMetadata(_:)`: `GET /xrpc/chat.bsky.moderation.getActorMetadata`
+- `getConvo(_:)`: `GET /xrpc/chat.bsky.moderation.getConvo`
+- `getConvoMembers(_:)`: `GET /xrpc/chat.bsky.moderation.getConvoMembers`
+- `getConvos(_:)`: `GET /xrpc/chat.bsky.moderation.getConvos`
+- `getMessageContext(_:)`: `GET /xrpc/chat.bsky.moderation.getMessageContext`
+- `updateActorAccess(_:)`: `POST /xrpc/chat.bsky.moderation.updateActorAccess`
+
+### `BlueskyContracts2.Chat.Bsky.Notification`
+
+- `getPreferences()`: `GET /xrpc/chat.bsky.notification.getPreferences`
+- `putPreferences(_:)`: `POST /xrpc/chat.bsky.notification.putPreferences`
+
+### `BlueskyContracts2.Com.Atproto.Admin`
+
+- `deleteAccount(_:)`: `POST /xrpc/com.atproto.admin.deleteAccount`
+- `disableAccountInvites(_:)`: `POST /xrpc/com.atproto.admin.disableAccountInvites`
+- `disableInviteCodes(_:)`: `POST /xrpc/com.atproto.admin.disableInviteCodes`
+- `enableAccountInvites(_:)`: `POST /xrpc/com.atproto.admin.enableAccountInvites`
+- `getAccountInfo(_:)`: `GET /xrpc/com.atproto.admin.getAccountInfo`
+- `getAccountInfos(_:)`: `GET /xrpc/com.atproto.admin.getAccountInfos`
+- `getInviteCodes(_:)`: `GET /xrpc/com.atproto.admin.getInviteCodes`
+- `getSubjectStatus(_:)`: `GET /xrpc/com.atproto.admin.getSubjectStatus`
+- `searchAccounts(_:)`: `GET /xrpc/com.atproto.admin.searchAccounts`
+- `sendEmail(_:)`: `POST /xrpc/com.atproto.admin.sendEmail`
+- `updateAccountEmail(_:)`: `POST /xrpc/com.atproto.admin.updateAccountEmail`
+- `updateAccountHandle(_:)`: `POST /xrpc/com.atproto.admin.updateAccountHandle`
+- `updateAccountPassword(_:)`: `POST /xrpc/com.atproto.admin.updateAccountPassword`
+- `updateAccountSigningKey(_:)`: `POST /xrpc/com.atproto.admin.updateAccountSigningKey`
+- `updateSubjectStatus(_:)`: `POST /xrpc/com.atproto.admin.updateSubjectStatus`
+
+### `BlueskyContracts2.Com.Atproto.Identity`
+
+- `getRecommendedDidCredentials()`: `GET /xrpc/com.atproto.identity.getRecommendedDidCredentials`
+- `refreshIdentity(_:)`: `POST /xrpc/com.atproto.identity.refreshIdentity`
+- `requestPlcOperationSignature()`: `POST /xrpc/com.atproto.identity.requestPlcOperationSignature`
+- `resolveDid(_:)`: `GET /xrpc/com.atproto.identity.resolveDid`
+- `resolveHandle(_:)`: `GET /xrpc/com.atproto.identity.resolveHandle`
+- `resolveIdentity(_:)`: `GET /xrpc/com.atproto.identity.resolveIdentity`
+- `signPlcOperation(_:)`: `POST /xrpc/com.atproto.identity.signPlcOperation`
+- `submitPlcOperation(_:)`: `POST /xrpc/com.atproto.identity.submitPlcOperation`
+- `updateHandle(_:)`: `POST /xrpc/com.atproto.identity.updateHandle`
+
+### `BlueskyContracts2.Com.Atproto.Label`
+
+- `queryLabels(_:)`: `GET /xrpc/com.atproto.label.queryLabels`
+
+### `BlueskyContracts2.Com.Atproto.Lexicon`
+
+- `resolveLexicon(_:)`: `GET /xrpc/com.atproto.lexicon.resolveLexicon`
+
+### `BlueskyContracts2.Com.Atproto.Managedspace`
+
+- `checkAccess(_:)`: `GET /xrpc/com.atproto.managedspace.checkAccess`
+
+### `BlueskyContracts2.Com.Atproto.Memberspace`
+
+- `listMembers(_:)`: `GET /xrpc/com.atproto.memberspace.listMembers`
+- `putMembers(_:)`: `POST /xrpc/com.atproto.memberspace.putMembers`
+- `removeMembers(_:)`: `POST /xrpc/com.atproto.memberspace.removeMembers`
+
+### `BlueskyContracts2.Com.Atproto.Moderation`
+
+- `createReport(_:)`: `POST /xrpc/com.atproto.moderation.createReport`
+
+### `BlueskyContracts2.Com.Atproto.Repo`
+
+- `applyWrites(_:)`: `POST /xrpc/com.atproto.repo.applyWrites`
+- `createRecord(_:)`: `POST /xrpc/com.atproto.repo.createRecord`
+- `deleteRecord(_:)`: `POST /xrpc/com.atproto.repo.deleteRecord`
+- `describeRepo(_:)`: `GET /xrpc/com.atproto.repo.describeRepo`
+- `getRecord(_:)`: `GET /xrpc/com.atproto.repo.getRecord`
+- `importRepo(_:)`: `POST /xrpc/com.atproto.repo.importRepo`
+- `listMissingBlobs(_:)`: `GET /xrpc/com.atproto.repo.listMissingBlobs`
+- `listRecords(_:)`: `GET /xrpc/com.atproto.repo.listRecords`
+- `putRecord(_:)`: `POST /xrpc/com.atproto.repo.putRecord`
+- `uploadBlob(_:)`: `POST /xrpc/com.atproto.repo.uploadBlob`
+
+### `BlueskyContracts2.Com.Atproto.Server`
+
+- `activateAccount()`: `POST /xrpc/com.atproto.server.activateAccount`
+- `checkAccountStatus()`: `GET /xrpc/com.atproto.server.checkAccountStatus`
+- `confirmEmail(_:)`: `POST /xrpc/com.atproto.server.confirmEmail`
+- `createAccount(_:)`: `POST /xrpc/com.atproto.server.createAccount`
+- `createAppPassword(_:)`: `POST /xrpc/com.atproto.server.createAppPassword`
+- `createInviteCode(_:)`: `POST /xrpc/com.atproto.server.createInviteCode`
+- `createInviteCodes(_:)`: `POST /xrpc/com.atproto.server.createInviteCodes`
+- `createSession(_:)`: `POST /xrpc/com.atproto.server.createSession`
+- `deactivateAccount(_:)`: `POST /xrpc/com.atproto.server.deactivateAccount`
+- `deleteAccount(_:)`: `POST /xrpc/com.atproto.server.deleteAccount`
+- `deleteSession()`: `POST /xrpc/com.atproto.server.deleteSession`
+- `describeServer()`: `GET /xrpc/com.atproto.server.describeServer`
+- `getAccountInviteCodes(_:)`: `GET /xrpc/com.atproto.server.getAccountInviteCodes`
+- `getServiceAuth(_:)`: `GET /xrpc/com.atproto.server.getServiceAuth`
+- `getSession()`: `GET /xrpc/com.atproto.server.getSession`
+- `listAppPasswords()`: `GET /xrpc/com.atproto.server.listAppPasswords`
+- `refreshSession()`: `POST /xrpc/com.atproto.server.refreshSession`
+- `requestAccountDelete()`: `POST /xrpc/com.atproto.server.requestAccountDelete`
+- `requestEmailConfirmation()`: `POST /xrpc/com.atproto.server.requestEmailConfirmation`
+- `requestEmailUpdate()`: `POST /xrpc/com.atproto.server.requestEmailUpdate`
+- `requestPasswordReset(_:)`: `POST /xrpc/com.atproto.server.requestPasswordReset`
+- `reserveKemKey(_:)`: `POST /xrpc/com.atproto.server.reserveKemKey`
+- `reserveSigningKey(_:)`: `POST /xrpc/com.atproto.server.reserveSigningKey`
+- `resetPassword(_:)`: `POST /xrpc/com.atproto.server.resetPassword`
+- `revokeAppPassword(_:)`: `POST /xrpc/com.atproto.server.revokeAppPassword`
+- `updateEmail(_:)`: `POST /xrpc/com.atproto.server.updateEmail`
+
+### `BlueskyContracts2.Com.Atproto.Space`
+
+- `applyWrites(_:)`: `POST /xrpc/com.atproto.space.applyWrites`
+- `authorizeSpaceSync(_:)`: `POST /xrpc/com.atproto.space.authorizeSpaceSync`
+- `clearRecords(_:)`: `POST /xrpc/com.atproto.space.clearRecords`
+- `confirmRegistration(_:)`: `POST /xrpc/com.atproto.space.confirmRegistration`
+- `createRecord(_:)`: `POST /xrpc/com.atproto.space.createRecord`
+- `createSpace(_:)`: `POST /xrpc/com.atproto.space.createSpace`
+- `deleteRecord(_:)`: `POST /xrpc/com.atproto.space.deleteRecord`
+- `deleteSpace(_:)`: `POST /xrpc/com.atproto.space.deleteSpace`
+- `exportSpaceMeta(_:)`: `GET /xrpc/com.atproto.space.exportSpaceMeta`
+- `getBlob(_:)`: `GET /xrpc/com.atproto.space.getBlob`
+- `getDelegationToken(_:)`: `GET /xrpc/com.atproto.space.getDelegationToken`
+- `getLatestCommit(_:)`: `GET /xrpc/com.atproto.space.getLatestCommit`
+- `getRecord(_:)`: `GET /xrpc/com.atproto.space.getRecord`
+- `getRepo(_:)`: `GET /xrpc/com.atproto.space.getRepo`
+- `getSpace(_:)`: `GET /xrpc/com.atproto.space.getSpace`
+- `importRepo(_:)`: `POST /xrpc/com.atproto.space.importRepo`
+- `importSpaceMeta(_:)`: `POST /xrpc/com.atproto.space.importSpaceMeta`
+- `listBlobs(_:)`: `GET /xrpc/com.atproto.space.listBlobs`
+- `listRecords(_:)`: `GET /xrpc/com.atproto.space.listRecords`
+- `listRepoOps(_:)`: `GET /xrpc/com.atproto.space.listRepoOps`
+- `listSpaces(_:)`: `GET /xrpc/com.atproto.space.listSpaces`
+- `listWriters(_:)`: `GET /xrpc/com.atproto.space.listWriters`
+- `notifyCredentialsRevoked(_:)`: `POST /xrpc/com.atproto.space.notifyCredentialsRevoked`
+- `notifyRepoUpdate(_:)`: `POST /xrpc/com.atproto.space.notifyRepoUpdate`
+- `notifySpaceUpdate(_:)`: `POST /xrpc/com.atproto.space.notifySpaceUpdate`
+- `putRecord(_:)`: `POST /xrpc/com.atproto.space.putRecord`
+- `removeWriter(_:)`: `POST /xrpc/com.atproto.space.removeWriter`
+- `updateSpace(_:)`: `POST /xrpc/com.atproto.space.updateSpace`
+
+### `BlueskyContracts2.Com.Atproto.Sync`
+
+- `getBlob(_:)`: `GET /xrpc/com.atproto.sync.getBlob`
+- `getBlocks(_:)`: `GET /xrpc/com.atproto.sync.getBlocks`
+- `getCheckout(_:)`: `GET /xrpc/com.atproto.sync.getCheckout`
+- `getHead(_:)`: `GET /xrpc/com.atproto.sync.getHead`
+- `getHostStatus(_:)`: `GET /xrpc/com.atproto.sync.getHostStatus`
+- `getLatestCommit(_:)`: `GET /xrpc/com.atproto.sync.getLatestCommit`
+- `getRecord(_:)`: `GET /xrpc/com.atproto.sync.getRecord`
+- `getRepo(_:)`: `GET /xrpc/com.atproto.sync.getRepo`
+- `getRepoStatus(_:)`: `GET /xrpc/com.atproto.sync.getRepoStatus`
+- `listBlobs(_:)`: `GET /xrpc/com.atproto.sync.listBlobs`
+- `listHosts(_:)`: `GET /xrpc/com.atproto.sync.listHosts`
+- `listRepos(_:)`: `GET /xrpc/com.atproto.sync.listRepos`
+- `listReposByCollection(_:)`: `GET /xrpc/com.atproto.sync.listReposByCollection`
+- `notifyOfUpdate(_:)`: `POST /xrpc/com.atproto.sync.notifyOfUpdate`
+- `requestCrawl(_:)`: `POST /xrpc/com.atproto.sync.requestCrawl`
+
+### `BlueskyContracts2.Com.Atproto.Temp`
+
+- `addReservedHandle(_:)`: `POST /xrpc/com.atproto.temp.addReservedHandle`
+- `checkHandleAvailability(_:)`: `GET /xrpc/com.atproto.temp.checkHandleAvailability`
+- `checkSignupQueue()`: `GET /xrpc/com.atproto.temp.checkSignupQueue`
+- `dereferenceScope(_:)`: `GET /xrpc/com.atproto.temp.dereferenceScope`
+- `fetchLabels(_:)`: `GET /xrpc/com.atproto.temp.fetchLabels`
+- `requestPhoneVerification(_:)`: `POST /xrpc/com.atproto.temp.requestPhoneVerification`
+- `revokeAccountCredentials(_:)`: `POST /xrpc/com.atproto.temp.revokeAccountCredentials`
+
+### `BlueskyContracts3.Tools.Ozone.Communication`
+
+- `createTemplate(_:)`: `POST /xrpc/tools.ozone.communication.createTemplate`
+- `deleteTemplate(_:)`: `POST /xrpc/tools.ozone.communication.deleteTemplate`
+- `listTemplates()`: `GET /xrpc/tools.ozone.communication.listTemplates`
+- `updateTemplate(_:)`: `POST /xrpc/tools.ozone.communication.updateTemplate`
+
+### `BlueskyContracts3.Tools.Ozone.Hosting`
+
+- `getAccountHistory(_:)`: `GET /xrpc/tools.ozone.hosting.getAccountHistory`
+
+### `BlueskyContracts3.Tools.Ozone.Inbox`
+
+- `ackPushNotifications(_:)`: `POST /xrpc/tools.ozone.inbox.ackPushNotifications`
+- `appealActionedSubject(_:)`: `POST /xrpc/tools.ozone.inbox.appealActionedSubject`
+- `claimPushNotifications(_:)`: `POST /xrpc/tools.ozone.inbox.claimPushNotifications`
+- `getAccountStatus(_:)`: `GET /xrpc/tools.ozone.inbox.getAccountStatus`
+- `getActionedSubject(_:)`: `GET /xrpc/tools.ozone.inbox.getActionedSubject`
+- `getNotificationPreferences(_:)`: `GET /xrpc/tools.ozone.inbox.getNotificationPreferences`
+- `getPushPreference(_:)`: `GET /xrpc/tools.ozone.inbox.getPushPreference`
+- `getReport(_:)`: `GET /xrpc/tools.ozone.inbox.getReport`
+- `getUnreadCount(_:)`: `GET /xrpc/tools.ozone.inbox.getUnreadCount`
+- `listActionedSubjects(_:)`: `GET /xrpc/tools.ozone.inbox.listActionedSubjects`
+- `listNotifications(_:)`: `GET /xrpc/tools.ozone.inbox.listNotifications`
+- `listReports(_:)`: `GET /xrpc/tools.ozone.inbox.listReports`
+- `putNotificationPreferences(_:)`: `POST /xrpc/tools.ozone.inbox.putNotificationPreferences`
+- `updateSeen(_:)`: `POST /xrpc/tools.ozone.inbox.updateSeen`
+
+### `BlueskyContracts3.Tools.Ozone.Moderation`
+
+- `cancelScheduledActions(_:)`: `POST /xrpc/tools.ozone.moderation.cancelScheduledActions`
+- `emitEvent(_:)`: `POST /xrpc/tools.ozone.moderation.emitEvent`
+- `emitEvents(_:)`: `POST /xrpc/tools.ozone.moderation.emitEvents`
+- `getAccountPreferences(_:)`: `GET /xrpc/tools.ozone.moderation.getAccountPreferences`
+- `getAccountTimeline(_:)`: `GET /xrpc/tools.ozone.moderation.getAccountTimeline`
+- `getEvent(_:)`: `GET /xrpc/tools.ozone.moderation.getEvent`
+- `getRecord(_:)`: `GET /xrpc/tools.ozone.moderation.getRecord`
+- `getRecords(_:)`: `GET /xrpc/tools.ozone.moderation.getRecords`
+- `getRepo(_:)`: `GET /xrpc/tools.ozone.moderation.getRepo`
+- `getReporterStats(_:)`: `GET /xrpc/tools.ozone.moderation.getReporterStats`
+- `getRepos(_:)`: `GET /xrpc/tools.ozone.moderation.getRepos`
+- `getSubjects(_:)`: `GET /xrpc/tools.ozone.moderation.getSubjects`
+- `listScheduledActions(_:)`: `POST /xrpc/tools.ozone.moderation.listScheduledActions`
+- `queryEvents(_:)`: `GET /xrpc/tools.ozone.moderation.queryEvents`
+- `queryStatuses(_:)`: `GET /xrpc/tools.ozone.moderation.queryStatuses`
+- `scheduleAction(_:)`: `POST /xrpc/tools.ozone.moderation.scheduleAction`
+- `searchRepos(_:)`: `GET /xrpc/tools.ozone.moderation.searchRepos`
+
+### `BlueskyContracts3.Tools.Ozone.Queue`
+
+- `assignModerator(_:)`: `POST /xrpc/tools.ozone.queue.assignModerator`
+- `createQueue(_:)`: `POST /xrpc/tools.ozone.queue.createQueue`
+- `deleteQueue(_:)`: `POST /xrpc/tools.ozone.queue.deleteQueue`
+- `getAssignments(_:)`: `GET /xrpc/tools.ozone.queue.getAssignments`
+- `listQueues(_:)`: `GET /xrpc/tools.ozone.queue.listQueues`
+- `routeReports(_:)`: `POST /xrpc/tools.ozone.queue.routeReports`
+- `unassignModerator(_:)`: `POST /xrpc/tools.ozone.queue.unassignModerator`
+- `updateQueue(_:)`: `POST /xrpc/tools.ozone.queue.updateQueue`
+
+### `BlueskyContracts3.Tools.Ozone.Report`
+
+- `assignModerator(_:)`: `POST /xrpc/tools.ozone.report.assignModerator`
+- `closeReports(_:)`: `POST /xrpc/tools.ozone.report.closeReports`
+- `createActivity(_:)`: `POST /xrpc/tools.ozone.report.createActivity`
+- `getAssignments(_:)`: `GET /xrpc/tools.ozone.report.getAssignments`
+- `getHistoricalStats(_:)`: `GET /xrpc/tools.ozone.report.getHistoricalStats`
+- `getLatestReport()`: `GET /xrpc/tools.ozone.report.getLatestReport`
+- `getLiveStats(_:)`: `GET /xrpc/tools.ozone.report.getLiveStats`
+- `getReport(_:)`: `GET /xrpc/tools.ozone.report.getReport`
+- `getStatGroupDetails(_:)`: `GET /xrpc/tools.ozone.report.getStatGroupDetails`
+- `listActivities(_:)`: `GET /xrpc/tools.ozone.report.listActivities`
+- `queryActivities(_:)`: `GET /xrpc/tools.ozone.report.queryActivities`
+- `queryModeratorActivity(_:)`: `GET /xrpc/tools.ozone.report.queryModeratorActivity`
+- `queryReports(_:)`: `GET /xrpc/tools.ozone.report.queryReports`
+- `reassignQueue(_:)`: `POST /xrpc/tools.ozone.report.reassignQueue`
+- `refreshStats(_:)`: `POST /xrpc/tools.ozone.report.refreshStats`
+- `unassignModerator(_:)`: `POST /xrpc/tools.ozone.report.unassignModerator`
+
+### `BlueskyContracts3.Tools.Ozone.Safelink`
+
+- `addRule(_:)`: `POST /xrpc/tools.ozone.safelink.addRule`
+- `queryEvents(_:)`: `POST /xrpc/tools.ozone.safelink.queryEvents`
+- `queryRules(_:)`: `POST /xrpc/tools.ozone.safelink.queryRules`
+- `removeRule(_:)`: `POST /xrpc/tools.ozone.safelink.removeRule`
+- `syncSource(_:)`: `POST /xrpc/tools.ozone.safelink.syncSource`
+- `updateRule(_:)`: `POST /xrpc/tools.ozone.safelink.updateRule`
+
+### `BlueskyContracts3.Tools.Ozone.Server`
+
+- `getCapabilities()`: `GET /xrpc/tools.ozone.server.getCapabilities`
+- `getConfig()`: `GET /xrpc/tools.ozone.server.getConfig`
+
+### `BlueskyContracts3.Tools.Ozone.Set`
+
+- `addValues(_:)`: `POST /xrpc/tools.ozone.set.addValues`
+- `deleteSet(_:)`: `POST /xrpc/tools.ozone.set.deleteSet`
+- `deleteValues(_:)`: `POST /xrpc/tools.ozone.set.deleteValues`
+- `getValues(_:)`: `GET /xrpc/tools.ozone.set.getValues`
+- `querySets(_:)`: `GET /xrpc/tools.ozone.set.querySets`
+- `upsertSet(_:)`: `POST /xrpc/tools.ozone.set.upsertSet`
+
+### `BlueskyContracts3.Tools.Ozone.Setting`
+
+- `listOptions(_:)`: `GET /xrpc/tools.ozone.setting.listOptions`
+- `removeOptions(_:)`: `POST /xrpc/tools.ozone.setting.removeOptions`
+- `upsertOption(_:)`: `POST /xrpc/tools.ozone.setting.upsertOption`
+
+### `BlueskyContracts3.Tools.Ozone.Signature`
+
+- `findCorrelation(_:)`: `GET /xrpc/tools.ozone.signature.findCorrelation`
+- `findRelatedAccounts(_:)`: `GET /xrpc/tools.ozone.signature.findRelatedAccounts`
+- `searchAccounts(_:)`: `GET /xrpc/tools.ozone.signature.searchAccounts`
+
+### `BlueskyContracts3.Tools.Ozone.Team`
+
+- `addMember(_:)`: `POST /xrpc/tools.ozone.team.addMember`
+- `deleteMember(_:)`: `POST /xrpc/tools.ozone.team.deleteMember`
+- `listMembers(_:)`: `GET /xrpc/tools.ozone.team.listMembers`
+- `listOnlineMembers(_:)`: `GET /xrpc/tools.ozone.team.listOnlineMembers`
+- `updateMember(_:)`: `POST /xrpc/tools.ozone.team.updateMember`
+
+### `BlueskyContracts3.Tools.Ozone.Verification`
+
+- `grantVerifications(_:)`: `POST /xrpc/tools.ozone.verification.grantVerifications`
+- `listVerifications(_:)`: `GET /xrpc/tools.ozone.verification.listVerifications`
+- `revokeVerifications(_:)`: `POST /xrpc/tools.ozone.verification.revokeVerifications`
 
 ## Laws
 
