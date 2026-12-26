@@ -1,112 +1,95 @@
-public import Form
-public import Form_Macros
-public import HTTP
-import HTTP_Router_Form
-public import HTTP_Router_Interface
-public import HTTP_Router_JSON
-import IETF_RFC_9110
-public import Interface
-public import JSON
-public import JSON_Macros
+public import Bluesky
+public import Bluesky_API_Contracts_2
+public import Bluesky_AT_Protocol
+public import Bluesky_Types
+public import Bluesky_Types_1
+public import Coder
+public import W3C_DID
 
-extension Bluesky.API.Com.Atproto {
-    @Interface(inputConformances: ["Swift.Hashable", "Swift.Sendable"])
-    public struct Memberspace: Memberspace.Interface, Sendable {
-        public protocol Interface {
-            func listMembers(_ query: Bluesky.API.Com.Atproto.Memberspace.Request.ListMembersQuery) async throws(Bluesky.Failure) -> Bluesky.API.Com.Atproto.Memberspace.Reply.ListMembers
-            func putMembers(_ request: Bluesky.API.Com.Atproto.Memberspace.Request.PutMembers) async throws(Bluesky.Failure)
-            func removeMembers(_ request: Bluesky.API.Com.Atproto.Memberspace.Request.RemoveMembers) async throws(Bluesky.Failure)
-        }
+extension Bluesky.Path.Com.Atproto {
+    public struct Admin: Sendable {
+        package let contract: BlueskyContracts.API
     }
 }
 
-extension Bluesky.API.Com.Atproto.Memberspace: HTTP.Interface {}
+extension Bluesky.Path.Com.Atproto {
+    public var admin: Bluesky.Path.Com.Atproto.Admin { .init(contract: contract) }
+}
 
-extension Bluesky.API.Com.Atproto.Memberspace.ListMembers: HTTP.Operation {
-    @HTTP.Route<Input>.Builder
-    public static var route: HTTP.Route<Input> {
-        .get
-        "xrpc/com.atproto.memberspace.listMembers"
-        HTTP.Query.form(Bluesky.API.Com.Atproto.Memberspace.Request.ListMembersQuery.self)
+extension Bluesky.Path.Com.Atproto.Admin {
+    public func deleteAccount(did: Coder::Coder.Text<W3C.DID>) async throws(Bluesky.Failure) {
+        try await self.contract.com.atproto.admin.deleteAccount(BlueskyContracts2.Com.Atproto.Admin.Request.DeleteAccount(did: did))
     }
-}
 
-extension Bluesky.API.Com.Atproto.Memberspace.PutMembers: HTTP.Acknowledged {
-    @HTTP.Route<Input>.Builder
-    public static var route: HTTP.Route<Input> {
-        .post
-        "xrpc/com.atproto.memberspace.putMembers"
-        HTTP.Body.json(Bluesky.API.Com.Atproto.Memberspace.Request.PutMembers.self)
+    public func disableAccountInvites(account: Coder::Coder.Text<W3C.DID>, note: String? = nil) async throws(Bluesky.Failure) {
+        try await self.contract.com.atproto.admin.disableAccountInvites(BlueskyContracts2.Com.Atproto.Admin.Request.DisableAccountInvites(account: account, note: note))
     }
-}
 
-extension Bluesky.API.Com.Atproto.Memberspace.RemoveMembers: HTTP.Acknowledged {
-    @HTTP.Route<Input>.Builder
-    public static var route: HTTP.Route<Input> {
-        .post
-        "xrpc/com.atproto.memberspace.removeMembers"
-        HTTP.Body.json(Bluesky.API.Com.Atproto.Memberspace.Request.RemoveMembers.self)
+    public func disableInviteCodes(codes: [String]? = nil, accounts: [String]? = nil) async throws(Bluesky.Failure) {
+        try await self.contract.com.atproto.admin.disableInviteCodes(BlueskyContracts2.Com.Atproto.Admin.Request.DisableInviteCodes(codes: codes, accounts: accounts))
     }
-}
 
-extension Bluesky.API.Com.Atproto.Memberspace {
-    public enum Request {}
-}
-
-extension Bluesky.API.Com.Atproto.Memberspace.Request {
-    @Form(keys: .snake, arrays: .repeated)
-    public struct ListMembersQuery: Hashable, Sendable, Form.Coded {
-        public var space: String
-        public var limit: Int64?
-        public var cursor: String?
-
-        public init(space: String, limit: Int64? = nil, cursor: String? = nil) {
-            self.space = space
-            self.limit = limit
-            self.cursor = cursor
-        }
+    public func enableAccountInvites(account: Coder::Coder.Text<W3C.DID>, note: String? = nil) async throws(Bluesky.Failure) {
+        try await self.contract.com.atproto.admin.enableAccountInvites(BlueskyContracts2.Com.Atproto.Admin.Request.EnableAccountInvites(account: account, note: note))
     }
-}
 
-extension Bluesky.API.Com.Atproto.Memberspace.Request {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct PutMembers: Hashable, Sendable, JSON.Coded {
-        public var space: String
-        public var members: [Bluesky.ComAtprotoMemberspaceDefsMember]
-
-        public init(space: String, members: [Bluesky.ComAtprotoMemberspaceDefsMember]) {
-            self.space = space
-            self.members = members
-        }
+    public func getAccountInfo(did: Coder::Coder.Text<W3C.DID>) async throws(Bluesky.Failure) -> Bluesky.ComAtprotoAdminDefsAccountView {
+        try await self.contract.com.atproto.admin.getAccountInfo(BlueskyContracts2.Com.Atproto.Admin.Request.GetAccountInfoQuery(did: did))
     }
-}
 
-extension Bluesky.API.Com.Atproto.Memberspace.Request {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct RemoveMembers: Hashable, Sendable, JSON.Coded {
-        public var space: String
-        public var dids: [String]
-
-        public init(space: String, dids: [String]) {
-            self.space = space
-            self.dids = dids
-        }
+    public func getAccountInfos(dids: [Coder::Coder.Text<W3C.DID>]) async throws(Bluesky.Failure) -> BlueskyContracts2.Com.Atproto.Admin.Reply.GetAccountInfos {
+        try await self.contract.com.atproto.admin.getAccountInfos(BlueskyContracts2.Com.Atproto.Admin.Request.GetAccountInfosQuery(dids: dids))
     }
-}
 
-extension Bluesky.API.Com.Atproto.Memberspace {
-    public enum Reply {}
-}
+    public func getInviteCodes(sort: String? = nil, limit: Int64? = nil, cursor: String? = nil) async throws(Bluesky.Failure) -> BlueskyContracts2.Com.Atproto.Admin.Reply.GetInviteCodes {
+        try await self.contract.com.atproto.admin.getInviteCodes(BlueskyContracts2.Com.Atproto.Admin.Request.GetInviteCodesQuery(sort: sort, limit: limit, cursor: cursor))
+    }
 
-extension Bluesky.API.Com.Atproto.Memberspace.Reply {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct ListMembers: Hashable, Sendable, JSON.Coded {
-        public var members: [Bluesky.ComAtprotoMemberspaceDefsMember]
-        public var cursor: String?
+    public func getSubjectStatus(
+        did: Coder::Coder.Text<W3C.DID>? = nil,
+        uri: Coder::Coder.Text<Bluesky.ATProtocol.URI>? = nil,
+        blob: Coder::Coder.Text<Bluesky.ATProtocol.CID>? = nil
+    ) async throws(Bluesky.Failure) -> BlueskyContracts2.Com.Atproto.Admin.Reply.GetSubjectStatus {
+        try await self.contract.com.atproto.admin.getSubjectStatus(BlueskyContracts2.Com.Atproto.Admin.Request.GetSubjectStatusQuery(did: did, uri: uri, blob: blob))
+    }
 
-        public init(members: [Bluesky.ComAtprotoMemberspaceDefsMember], cursor: String? = nil) {
-            self.members = members
-            self.cursor = cursor
-        }
+    public func searchAccounts(email: String? = nil, cursor: String? = nil, limit: Int64? = nil) async throws(Bluesky.Failure) -> BlueskyContracts2.Com.Atproto.Admin.Reply.SearchAccounts {
+        try await self.contract.com.atproto.admin.searchAccounts(BlueskyContracts2.Com.Atproto.Admin.Request.SearchAccountsQuery(email: email, cursor: cursor, limit: limit))
+    }
+
+    public func sendEmail(
+        recipientDid: Coder::Coder.Text<W3C.DID>,
+        content: String,
+        senderDid: Coder::Coder.Text<W3C.DID>,
+        subject: String? = nil,
+        comment: String? = nil
+    ) async throws(Bluesky.Failure) -> BlueskyContracts2.Com.Atproto.Admin.Reply.SendEmail {
+        try await self.contract.com.atproto.admin.sendEmail(
+            BlueskyContracts2.Com.Atproto.Admin.Request.SendEmail(recipientDid: recipientDid, content: content, senderDid: senderDid, subject: subject, comment: comment)
+        )
+    }
+
+    public func updateAccountEmail(account: Coder::Coder.Text<Bluesky.ATProtocol.Identifier>, email: String) async throws(Bluesky.Failure) {
+        try await self.contract.com.atproto.admin.updateAccountEmail(BlueskyContracts2.Com.Atproto.Admin.Request.UpdateAccountEmail(account: account, email: email))
+    }
+
+    public func updateAccountHandle(did: Coder::Coder.Text<W3C.DID>, handle: Coder::Coder.Text<Bluesky.ATProtocol.Handle>) async throws(Bluesky.Failure) {
+        try await self.contract.com.atproto.admin.updateAccountHandle(BlueskyContracts2.Com.Atproto.Admin.Request.UpdateAccountHandle(did: did, handle: handle))
+    }
+
+    public func updateAccountPassword(did: Coder::Coder.Text<W3C.DID>, password: String) async throws(Bluesky.Failure) {
+        try await self.contract.com.atproto.admin.updateAccountPassword(BlueskyContracts2.Com.Atproto.Admin.Request.UpdateAccountPassword(did: did, password: password))
+    }
+
+    public func updateAccountSigningKey(did: Coder::Coder.Text<W3C.DID>, signingKey: Coder::Coder.Text<W3C.DID>) async throws(Bluesky.Failure) {
+        try await self.contract.com.atproto.admin.updateAccountSigningKey(BlueskyContracts2.Com.Atproto.Admin.Request.UpdateAccountSigningKey(did: did, signingKey: signingKey))
+    }
+
+    public func updateSubjectStatus(
+        subject: BlueskyContracts2.Com.Atproto.Admin.Request.UpdateSubjectStatus.Subject,
+        takedown: Bluesky.ComAtprotoAdminDefsStatusAttr? = nil,
+        deactivated: Bluesky.ComAtprotoAdminDefsStatusAttr? = nil
+    ) async throws(Bluesky.Failure) -> BlueskyContracts2.Com.Atproto.Admin.Reply.UpdateSubjectStatus {
+        try await self.contract.com.atproto.admin.updateSubjectStatus(BlueskyContracts2.Com.Atproto.Admin.Request.UpdateSubjectStatus(subject: subject, takedown: takedown, deactivated: deactivated))
     }
 }

@@ -387,6 +387,2705 @@
     "POST /xrpc/tools.ozone.verification.grantVerifications": "tools.ozone.verification.grantVerifications",
     "POST /xrpc/tools.ozone.verification.revokeVerifications": "tools.ozone.verification.revokeVerifications"
   },
+  "cases": {
+    "Bluesky.API.App.Bsky.Actor.Reply.GetPreferences.Preferences": {
+      "app.bsky.actor.defs.adultContentPref": "appBskyActorDefsAdultContentPref",
+      "app.bsky.actor.defs.bskyAppStatePref": "appBskyActorDefsBskyAppStatePref",
+      "app.bsky.actor.defs.contentLabelPref": "appBskyActorDefsContentLabelPref",
+      "app.bsky.actor.defs.declaredAgePref": "appBskyActorDefsDeclaredAgePref",
+      "app.bsky.actor.defs.feedViewPref": "appBskyActorDefsFeedViewPref",
+      "app.bsky.actor.defs.hiddenPostsPref": "appBskyActorDefsHiddenPostsPref",
+      "app.bsky.actor.defs.interestsPref": "appBskyActorDefsInterestsPref",
+      "app.bsky.actor.defs.labelersPref": "appBskyActorDefsLabelersPref",
+      "app.bsky.actor.defs.liveEventPreferences": "appBskyActorDefsLiveEventPreferences",
+      "app.bsky.actor.defs.mutedWordsPref": "appBskyActorDefsMutedWordsPref",
+      "app.bsky.actor.defs.personalDetailsPref": "appBskyActorDefsPersonalDetailsPref",
+      "app.bsky.actor.defs.postInteractionSettingsPref": "appBskyActorDefsPostInteractionSettingsPref",
+      "app.bsky.actor.defs.savedFeedsPref": "appBskyActorDefsSavedFeedsPref",
+      "app.bsky.actor.defs.savedFeedsPrefV2": "appBskyActorDefsSavedFeedsPrefV2",
+      "app.bsky.actor.defs.threadViewPref": "appBskyActorDefsThreadViewPref",
+      "app.bsky.actor.defs.verificationPrefs": "appBskyActorDefsVerificationPrefs"
+    },
+    "Bluesky.API.App.Bsky.Actor.Request.PutPreferences.Preferences": {
+      "app.bsky.actor.defs.adultContentPref": "appBskyActorDefsAdultContentPref",
+      "app.bsky.actor.defs.bskyAppStatePref": "appBskyActorDefsBskyAppStatePref",
+      "app.bsky.actor.defs.contentLabelPref": "appBskyActorDefsContentLabelPref",
+      "app.bsky.actor.defs.declaredAgePref": "appBskyActorDefsDeclaredAgePref",
+      "app.bsky.actor.defs.feedViewPref": "appBskyActorDefsFeedViewPref",
+      "app.bsky.actor.defs.hiddenPostsPref": "appBskyActorDefsHiddenPostsPref",
+      "app.bsky.actor.defs.interestsPref": "appBskyActorDefsInterestsPref",
+      "app.bsky.actor.defs.labelersPref": "appBskyActorDefsLabelersPref",
+      "app.bsky.actor.defs.liveEventPreferences": "appBskyActorDefsLiveEventPreferences",
+      "app.bsky.actor.defs.mutedWordsPref": "appBskyActorDefsMutedWordsPref",
+      "app.bsky.actor.defs.personalDetailsPref": "appBskyActorDefsPersonalDetailsPref",
+      "app.bsky.actor.defs.postInteractionSettingsPref": "appBskyActorDefsPostInteractionSettingsPref",
+      "app.bsky.actor.defs.savedFeedsPref": "appBskyActorDefsSavedFeedsPref",
+      "app.bsky.actor.defs.savedFeedsPrefV2": "appBskyActorDefsSavedFeedsPrefV2",
+      "app.bsky.actor.defs.threadViewPref": "appBskyActorDefsThreadViewPref",
+      "app.bsky.actor.defs.verificationPrefs": "appBskyActorDefsVerificationPrefs"
+    },
+    "Bluesky.API.App.Bsky.EmbedValue.Reply.GetEmbedExternalView.Data": {
+      "app.bsky.embed.external.viewArticle.member": "appBskyEmbedExternalViewArticleMember",
+      "app.bsky.embed.external.viewArticlePublication.member": "appBskyEmbedExternalViewArticlePublicationMember",
+      "app.bsky.embed.external.viewGallery.member": "appBskyEmbedExternalViewGalleryMember",
+      "app.bsky.embed.external.viewLivestream.member": "appBskyEmbedExternalViewLivestreamMember"
+    },
+    "Bluesky.API.App.Bsky.Feed.Reply.GetPostThread.Thread": {
+      "app.bsky.feed.defs.blockedPost": "appBskyFeedDefsBlockedPost",
+      "app.bsky.feed.defs.notFoundPost": "appBskyFeedDefsNotFoundPost",
+      "app.bsky.feed.defs.threadViewPost": "appBskyFeedDefsThreadViewPost"
+    },
+    "Bluesky.API.App.Bsky.Feed.Reply.SearchPostsV2.DetectedQueryLanguages": {
+      "ar": "ar",
+      "ja": "ja",
+      "ko": "ko",
+      "th": "th",
+      "zh": "zh"
+    },
+    "Bluesky.API.App.Bsky.Graph.Reply.GetRelationships.Relationships": {
+      "app.bsky.graph.defs.notFoundActor": "appBskyGraphDefsNotFoundActor",
+      "app.bsky.graph.defs.relationship": "appBskyGraphDefsRelationship"
+    },
+    "Bluesky.API.App.Bsky.Labeler.Reply.GetServices.Views": {
+      "app.bsky.labeler.defs.labelerView": "appBskyLabelerDefsLabelerView",
+      "app.bsky.labeler.defs.labelerViewDetailed": "appBskyLabelerDefsLabelerViewDetailed"
+    },
+    "Bluesky.API.App.Bsky.Notification.Reply.GetGroupedNotifications.RelatedViews": {
+      "app.bsky.actor.defs.profileViewBasic.member": "appBskyActorDefsProfileViewBasicMember",
+      "app.bsky.feed.defs.blockedPost": "appBskyFeedDefsBlockedPost",
+      "app.bsky.feed.defs.generatorView.member": "appBskyFeedDefsGeneratorViewMember",
+      "app.bsky.feed.defs.notFoundPost": "appBskyFeedDefsNotFoundPost",
+      "app.bsky.feed.defs.postView.member": "appBskyFeedDefsPostViewMember",
+      "app.bsky.graph.defs.starterPackViewBasic.member": "appBskyGraphDefsStarterPackViewBasicMember"
+    },
+    "Bluesky.API.App.Bsky.Notification.Request.RegisterPush.Platform": {
+      "android": "android",
+      "ios": "ios",
+      "web": "web"
+    },
+    "Bluesky.API.App.Bsky.Notification.Request.UnregisterPush.Platform": {
+      "android": "android",
+      "ios": "ios",
+      "web": "web"
+    },
+    "Bluesky.API.App.Bsky.Unspecced.Reply.GetAtmosphereRecordView.View": {
+      "app.bsky.embed.external.viewArticle.member": "appBskyEmbedExternalViewArticleMember",
+      "app.bsky.embed.external.viewArticlePublication.member": "appBskyEmbedExternalViewArticlePublicationMember",
+      "app.bsky.embed.external.viewGallery.member": "appBskyEmbedExternalViewGalleryMember",
+      "app.bsky.embed.external.viewLivestream.member": "appBskyEmbedExternalViewLivestreamMember"
+    },
+    "Bluesky.API.App.Bsky.Unspecced.Reply.GetAtmosphereTimelineV2.Feed": {
+      "app.bsky.unspecced.getAtmosphereTimelineV2.activityActorGroup": "appBskyUnspeccedGetAtmosphereTimelineV2ActivityActorGroup",
+      "app.bsky.unspecced.getAtmosphereTimelineV2.activityItem": "appBskyUnspeccedGetAtmosphereTimelineV2ActivityItem",
+      "app.bsky.unspecced.getAtmosphereTimelineV2.activitySubjectGroup": "appBskyUnspeccedGetAtmosphereTimelineV2ActivitySubjectGroup"
+    },
+    "Bluesky.API.App.Bsky.Video.Reply.AbortUpload.State": {
+      "aborted": "aborted",
+      "completed": "completed",
+      "expired": "expired",
+      "failed": "failed"
+    },
+    "Bluesky.API.App.Bsky.Video.Reply.GetUploadStatus.State": {
+      "aborted": "aborted",
+      "completed": "completed",
+      "created": "created",
+      "expired": "expired",
+      "failed": "failed",
+      "finishing": "finishing"
+    },
+    "Bluesky.API.Chat.Bsky.Convo.Reply.GetLog.Logs": {
+      "chat.bsky.convo.defs.logAcceptConvo": "chatBskyConvoDefsLogAcceptConvo",
+      "chat.bsky.convo.defs.logAddMember": "chatBskyConvoDefsLogAddMember",
+      "chat.bsky.convo.defs.logAddReaction": "chatBskyConvoDefsLogAddReaction",
+      "chat.bsky.convo.defs.logApproveJoinRequest": "chatBskyConvoDefsLogApproveJoinRequest",
+      "chat.bsky.convo.defs.logBeginConvo": "chatBskyConvoDefsLogBeginConvo",
+      "chat.bsky.convo.defs.logCreateJoinLink": "chatBskyConvoDefsLogCreateJoinLink",
+      "chat.bsky.convo.defs.logCreateMessage": "chatBskyConvoDefsLogCreateMessage",
+      "chat.bsky.convo.defs.logDeleteMessage": "chatBskyConvoDefsLogDeleteMessage",
+      "chat.bsky.convo.defs.logDisableJoinLink": "chatBskyConvoDefsLogDisableJoinLink",
+      "chat.bsky.convo.defs.logEditGroup": "chatBskyConvoDefsLogEditGroup",
+      "chat.bsky.convo.defs.logEditJoinLink": "chatBskyConvoDefsLogEditJoinLink",
+      "chat.bsky.convo.defs.logEnableJoinLink": "chatBskyConvoDefsLogEnableJoinLink",
+      "chat.bsky.convo.defs.logIncomingJoinRequest": "chatBskyConvoDefsLogIncomingJoinRequest",
+      "chat.bsky.convo.defs.logLeaveConvo": "chatBskyConvoDefsLogLeaveConvo",
+      "chat.bsky.convo.defs.logLockConvo": "chatBskyConvoDefsLogLockConvo",
+      "chat.bsky.convo.defs.logLockConvoPermanently": "chatBskyConvoDefsLogLockConvoPermanently",
+      "chat.bsky.convo.defs.logMemberJoin": "chatBskyConvoDefsLogMemberJoin",
+      "chat.bsky.convo.defs.logMemberLeave": "chatBskyConvoDefsLogMemberLeave",
+      "chat.bsky.convo.defs.logMuteConvo": "chatBskyConvoDefsLogMuteConvo",
+      "chat.bsky.convo.defs.logOutgoingJoinRequest": "chatBskyConvoDefsLogOutgoingJoinRequest",
+      "chat.bsky.convo.defs.logReadConvo": "chatBskyConvoDefsLogReadConvo",
+      "chat.bsky.convo.defs.logReadJoinRequests": "chatBskyConvoDefsLogReadJoinRequests",
+      "chat.bsky.convo.defs.logReadMessage": "chatBskyConvoDefsLogReadMessage",
+      "chat.bsky.convo.defs.logRejectJoinRequest": "chatBskyConvoDefsLogRejectJoinRequest",
+      "chat.bsky.convo.defs.logRemoveMember": "chatBskyConvoDefsLogRemoveMember",
+      "chat.bsky.convo.defs.logRemoveReaction": "chatBskyConvoDefsLogRemoveReaction",
+      "chat.bsky.convo.defs.logUnlockConvo": "chatBskyConvoDefsLogUnlockConvo",
+      "chat.bsky.convo.defs.logUnmuteConvo": "chatBskyConvoDefsLogUnmuteConvo",
+      "chat.bsky.convo.defs.logWithdrawIncomingJoinRequest": "chatBskyConvoDefsLogWithdrawIncomingJoinRequest",
+      "chat.bsky.convo.defs.logWithdrawOutgoingJoinRequest": "chatBskyConvoDefsLogWithdrawOutgoingJoinRequest"
+    },
+    "Bluesky.API.Chat.Bsky.Convo.Reply.GetMessages.Messages": {
+      "chat.bsky.convo.defs.deletedMessageView.member": "chatBskyConvoDefsDeletedMessageViewMember",
+      "chat.bsky.convo.defs.messageView.member": "chatBskyConvoDefsMessageViewMember",
+      "chat.bsky.convo.defs.systemMessageView.member": "chatBskyConvoDefsSystemMessageViewMember"
+    },
+    "Bluesky.API.Chat.Bsky.Convo.Reply.ListConvoRequests.Requests": {
+      "chat.bsky.convo.defs.convoView.member": "chatBskyConvoDefsConvoViewMember",
+      "chat.bsky.group.defs.joinRequestConvoView": "chatBskyGroupDefsJoinRequestConvoView"
+    },
+    "Bluesky.API.Chat.Bsky.Convo.Request.UpdateAllRead.Status": {
+      "accepted": "accepted",
+      "request": "request"
+    },
+    "Bluesky.API.Chat.Bsky.Group.Reply.GetJoinLinkPreviews.JoinLinkPreviews": {
+      "chat.bsky.group.defs.disabledJoinLinkPreviewView": "chatBskyGroupDefsDisabledJoinLinkPreviewView",
+      "chat.bsky.group.defs.invalidJoinLinkPreviewView": "chatBskyGroupDefsInvalidJoinLinkPreviewView",
+      "chat.bsky.group.defs.joinLinkPreviewView": "chatBskyGroupDefsJoinLinkPreviewView"
+    },
+    "Bluesky.API.Chat.Bsky.Group.Reply.RequestJoin.Status": {
+      "joined": "joined",
+      "pending": "pending"
+    },
+    "Bluesky.API.Chat.Bsky.Group.Request.CreateJoinLink.JoinRule": {
+      "anyone": "anyone",
+      "followedByOwner": "followedByOwner"
+    },
+    "Bluesky.API.Chat.Bsky.Group.Request.EditJoinLink.JoinRule": {
+      "anyone": "anyone",
+      "followedByOwner": "followedByOwner"
+    },
+    "Bluesky.API.Chat.Bsky.Moderation.Reply.GetMessageContext.Messages": {
+      "chat.bsky.convo.defs.messageView.member": "chatBskyConvoDefsMessageViewMember",
+      "chat.bsky.convo.defs.systemMessageView.member": "chatBskyConvoDefsSystemMessageViewMember"
+    },
+    "Bluesky.API.Com.Atproto.Admin.Reply.GetSubjectStatus.Subject": {
+      "com.atproto.admin.defs.repoBlobRef": "comAtprotoAdminDefsRepoBlobRef",
+      "com.atproto.admin.defs.repoRef": "comAtprotoAdminDefsRepoRef",
+      "com.atproto.repo.strongRef.member": "comAtprotoRepoStrongRefMember"
+    },
+    "Bluesky.API.Com.Atproto.Admin.Reply.UpdateSubjectStatus.Subject": {
+      "com.atproto.admin.defs.repoBlobRef": "comAtprotoAdminDefsRepoBlobRef",
+      "com.atproto.admin.defs.repoRef": "comAtprotoAdminDefsRepoRef",
+      "com.atproto.repo.strongRef.member": "comAtprotoRepoStrongRefMember"
+    },
+    "Bluesky.API.Com.Atproto.Admin.Request.UpdateSubjectStatus.Subject": {
+      "com.atproto.admin.defs.repoBlobRef": "comAtprotoAdminDefsRepoBlobRef",
+      "com.atproto.admin.defs.repoRef": "comAtprotoAdminDefsRepoRef",
+      "com.atproto.repo.strongRef.member": "comAtprotoRepoStrongRefMember"
+    },
+    "Bluesky.API.Com.Atproto.Moderation.Reply.CreateReport.ReasonType": {
+      "com.atproto.moderation.defs#reasonAppeal": "comAtprotoModerationDefsReasonAppeal",
+      "com.atproto.moderation.defs#reasonMisleading": "comAtprotoModerationDefsReasonMisleading",
+      "com.atproto.moderation.defs#reasonOther": "comAtprotoModerationDefsReasonOther",
+      "com.atproto.moderation.defs#reasonRude": "comAtprotoModerationDefsReasonRude",
+      "com.atproto.moderation.defs#reasonSexual": "comAtprotoModerationDefsReasonSexual",
+      "com.atproto.moderation.defs#reasonSpam": "comAtprotoModerationDefsReasonSpam",
+      "com.atproto.moderation.defs#reasonViolation": "comAtprotoModerationDefsReasonViolation",
+      "tools.ozone.report.defs#reasonAppeal": "toolsOzoneReportDefsReasonAppeal",
+      "tools.ozone.report.defs#reasonChildSafetyCSAM": "toolsOzoneReportDefsReasonChildSafetyCsam",
+      "tools.ozone.report.defs#reasonChildSafetyGroom": "toolsOzoneReportDefsReasonChildSafetyGroom",
+      "tools.ozone.report.defs#reasonChildSafetyHarassment": "toolsOzoneReportDefsReasonChildSafetyHarassment",
+      "tools.ozone.report.defs#reasonChildSafetyOther": "toolsOzoneReportDefsReasonChildSafetyOther",
+      "tools.ozone.report.defs#reasonChildSafetyPrivacy": "toolsOzoneReportDefsReasonChildSafetyPrivacy",
+      "tools.ozone.report.defs#reasonHarassmentDoxxing": "toolsOzoneReportDefsReasonHarassmentDoxxing",
+      "tools.ozone.report.defs#reasonHarassmentHateSpeech": "toolsOzoneReportDefsReasonHarassmentHateSpeech",
+      "tools.ozone.report.defs#reasonHarassmentOther": "toolsOzoneReportDefsReasonHarassmentOther",
+      "tools.ozone.report.defs#reasonHarassmentTargeted": "toolsOzoneReportDefsReasonHarassmentTargeted",
+      "tools.ozone.report.defs#reasonHarassmentTroll": "toolsOzoneReportDefsReasonHarassmentTroll",
+      "tools.ozone.report.defs#reasonMisleadingBot": "toolsOzoneReportDefsReasonMisleadingBot",
+      "tools.ozone.report.defs#reasonMisleadingElections": "toolsOzoneReportDefsReasonMisleadingElections",
+      "tools.ozone.report.defs#reasonMisleadingImpersonation": "toolsOzoneReportDefsReasonMisleadingImpersonation",
+      "tools.ozone.report.defs#reasonMisleadingOther": "toolsOzoneReportDefsReasonMisleadingOther",
+      "tools.ozone.report.defs#reasonMisleadingScam": "toolsOzoneReportDefsReasonMisleadingScam",
+      "tools.ozone.report.defs#reasonMisleadingSpam": "toolsOzoneReportDefsReasonMisleadingSpam",
+      "tools.ozone.report.defs#reasonOther": "toolsOzoneReportDefsReasonOther",
+      "tools.ozone.report.defs#reasonRuleBanEvasion": "toolsOzoneReportDefsReasonRuleBanEvasion",
+      "tools.ozone.report.defs#reasonRuleOther": "toolsOzoneReportDefsReasonRuleOther",
+      "tools.ozone.report.defs#reasonRuleProhibitedSales": "toolsOzoneReportDefsReasonRuleProhibitedSales",
+      "tools.ozone.report.defs#reasonRuleSiteSecurity": "toolsOzoneReportDefsReasonRuleSiteSecurity",
+      "tools.ozone.report.defs#reasonSelfHarmContent": "toolsOzoneReportDefsReasonSelfHarmContent",
+      "tools.ozone.report.defs#reasonSelfHarmED": "toolsOzoneReportDefsReasonSelfHarmEd",
+      "tools.ozone.report.defs#reasonSelfHarmOther": "toolsOzoneReportDefsReasonSelfHarmOther",
+      "tools.ozone.report.defs#reasonSelfHarmStunts": "toolsOzoneReportDefsReasonSelfHarmStunts",
+      "tools.ozone.report.defs#reasonSelfHarmSubstances": "toolsOzoneReportDefsReasonSelfHarmSubstances",
+      "tools.ozone.report.defs#reasonSexualAbuseContent": "toolsOzoneReportDefsReasonSexualAbuseContent",
+      "tools.ozone.report.defs#reasonSexualAnimal": "toolsOzoneReportDefsReasonSexualAnimal",
+      "tools.ozone.report.defs#reasonSexualDeepfake": "toolsOzoneReportDefsReasonSexualDeepfake",
+      "tools.ozone.report.defs#reasonSexualNCII": "toolsOzoneReportDefsReasonSexualNcii",
+      "tools.ozone.report.defs#reasonSexualOther": "toolsOzoneReportDefsReasonSexualOther",
+      "tools.ozone.report.defs#reasonSexualUnlabeled": "toolsOzoneReportDefsReasonSexualUnlabeled",
+      "tools.ozone.report.defs#reasonViolenceAnimal": "toolsOzoneReportDefsReasonViolenceAnimal",
+      "tools.ozone.report.defs#reasonViolenceExtremistContent": "toolsOzoneReportDefsReasonViolenceExtremistContent",
+      "tools.ozone.report.defs#reasonViolenceGlorification": "toolsOzoneReportDefsReasonViolenceGlorification",
+      "tools.ozone.report.defs#reasonViolenceGraphicContent": "toolsOzoneReportDefsReasonViolenceGraphicContent",
+      "tools.ozone.report.defs#reasonViolenceOther": "toolsOzoneReportDefsReasonViolenceOther",
+      "tools.ozone.report.defs#reasonViolenceThreats": "toolsOzoneReportDefsReasonViolenceThreats",
+      "tools.ozone.report.defs#reasonViolenceTrafficking": "toolsOzoneReportDefsReasonViolenceTrafficking"
+    },
+    "Bluesky.API.Com.Atproto.Moderation.Reply.CreateReport.Subject": {
+      "com.atproto.admin.defs.repoRef": "comAtprotoAdminDefsRepoRef",
+      "com.atproto.repo.strongRef.member": "comAtprotoRepoStrongRefMember"
+    },
+    "Bluesky.API.Com.Atproto.Moderation.Request.CreateReport.ReasonType": {
+      "com.atproto.moderation.defs#reasonAppeal": "comAtprotoModerationDefsReasonAppeal",
+      "com.atproto.moderation.defs#reasonMisleading": "comAtprotoModerationDefsReasonMisleading",
+      "com.atproto.moderation.defs#reasonOther": "comAtprotoModerationDefsReasonOther",
+      "com.atproto.moderation.defs#reasonRude": "comAtprotoModerationDefsReasonRude",
+      "com.atproto.moderation.defs#reasonSexual": "comAtprotoModerationDefsReasonSexual",
+      "com.atproto.moderation.defs#reasonSpam": "comAtprotoModerationDefsReasonSpam",
+      "com.atproto.moderation.defs#reasonViolation": "comAtprotoModerationDefsReasonViolation",
+      "tools.ozone.report.defs#reasonAppeal": "toolsOzoneReportDefsReasonAppeal",
+      "tools.ozone.report.defs#reasonChildSafetyCSAM": "toolsOzoneReportDefsReasonChildSafetyCsam",
+      "tools.ozone.report.defs#reasonChildSafetyGroom": "toolsOzoneReportDefsReasonChildSafetyGroom",
+      "tools.ozone.report.defs#reasonChildSafetyHarassment": "toolsOzoneReportDefsReasonChildSafetyHarassment",
+      "tools.ozone.report.defs#reasonChildSafetyOther": "toolsOzoneReportDefsReasonChildSafetyOther",
+      "tools.ozone.report.defs#reasonChildSafetyPrivacy": "toolsOzoneReportDefsReasonChildSafetyPrivacy",
+      "tools.ozone.report.defs#reasonHarassmentDoxxing": "toolsOzoneReportDefsReasonHarassmentDoxxing",
+      "tools.ozone.report.defs#reasonHarassmentHateSpeech": "toolsOzoneReportDefsReasonHarassmentHateSpeech",
+      "tools.ozone.report.defs#reasonHarassmentOther": "toolsOzoneReportDefsReasonHarassmentOther",
+      "tools.ozone.report.defs#reasonHarassmentTargeted": "toolsOzoneReportDefsReasonHarassmentTargeted",
+      "tools.ozone.report.defs#reasonHarassmentTroll": "toolsOzoneReportDefsReasonHarassmentTroll",
+      "tools.ozone.report.defs#reasonMisleadingBot": "toolsOzoneReportDefsReasonMisleadingBot",
+      "tools.ozone.report.defs#reasonMisleadingElections": "toolsOzoneReportDefsReasonMisleadingElections",
+      "tools.ozone.report.defs#reasonMisleadingImpersonation": "toolsOzoneReportDefsReasonMisleadingImpersonation",
+      "tools.ozone.report.defs#reasonMisleadingOther": "toolsOzoneReportDefsReasonMisleadingOther",
+      "tools.ozone.report.defs#reasonMisleadingScam": "toolsOzoneReportDefsReasonMisleadingScam",
+      "tools.ozone.report.defs#reasonMisleadingSpam": "toolsOzoneReportDefsReasonMisleadingSpam",
+      "tools.ozone.report.defs#reasonOther": "toolsOzoneReportDefsReasonOther",
+      "tools.ozone.report.defs#reasonRuleBanEvasion": "toolsOzoneReportDefsReasonRuleBanEvasion",
+      "tools.ozone.report.defs#reasonRuleOther": "toolsOzoneReportDefsReasonRuleOther",
+      "tools.ozone.report.defs#reasonRuleProhibitedSales": "toolsOzoneReportDefsReasonRuleProhibitedSales",
+      "tools.ozone.report.defs#reasonRuleSiteSecurity": "toolsOzoneReportDefsReasonRuleSiteSecurity",
+      "tools.ozone.report.defs#reasonSelfHarmContent": "toolsOzoneReportDefsReasonSelfHarmContent",
+      "tools.ozone.report.defs#reasonSelfHarmED": "toolsOzoneReportDefsReasonSelfHarmEd",
+      "tools.ozone.report.defs#reasonSelfHarmOther": "toolsOzoneReportDefsReasonSelfHarmOther",
+      "tools.ozone.report.defs#reasonSelfHarmStunts": "toolsOzoneReportDefsReasonSelfHarmStunts",
+      "tools.ozone.report.defs#reasonSelfHarmSubstances": "toolsOzoneReportDefsReasonSelfHarmSubstances",
+      "tools.ozone.report.defs#reasonSexualAbuseContent": "toolsOzoneReportDefsReasonSexualAbuseContent",
+      "tools.ozone.report.defs#reasonSexualAnimal": "toolsOzoneReportDefsReasonSexualAnimal",
+      "tools.ozone.report.defs#reasonSexualDeepfake": "toolsOzoneReportDefsReasonSexualDeepfake",
+      "tools.ozone.report.defs#reasonSexualNCII": "toolsOzoneReportDefsReasonSexualNcii",
+      "tools.ozone.report.defs#reasonSexualOther": "toolsOzoneReportDefsReasonSexualOther",
+      "tools.ozone.report.defs#reasonSexualUnlabeled": "toolsOzoneReportDefsReasonSexualUnlabeled",
+      "tools.ozone.report.defs#reasonViolenceAnimal": "toolsOzoneReportDefsReasonViolenceAnimal",
+      "tools.ozone.report.defs#reasonViolenceExtremistContent": "toolsOzoneReportDefsReasonViolenceExtremistContent",
+      "tools.ozone.report.defs#reasonViolenceGlorification": "toolsOzoneReportDefsReasonViolenceGlorification",
+      "tools.ozone.report.defs#reasonViolenceGraphicContent": "toolsOzoneReportDefsReasonViolenceGraphicContent",
+      "tools.ozone.report.defs#reasonViolenceOther": "toolsOzoneReportDefsReasonViolenceOther",
+      "tools.ozone.report.defs#reasonViolenceThreats": "toolsOzoneReportDefsReasonViolenceThreats",
+      "tools.ozone.report.defs#reasonViolenceTrafficking": "toolsOzoneReportDefsReasonViolenceTrafficking"
+    },
+    "Bluesky.API.Com.Atproto.Moderation.Request.CreateReport.Subject": {
+      "com.atproto.admin.defs.repoRef": "comAtprotoAdminDefsRepoRef",
+      "com.atproto.repo.strongRef.member": "comAtprotoRepoStrongRefMember"
+    },
+    "Bluesky.API.Com.Atproto.Repo.Reply.ApplyWrites.Results": {
+      "com.atproto.repo.applyWrites.createResult": "comAtprotoRepoApplyWritesCreateResult",
+      "com.atproto.repo.applyWrites.deleteResult": "comAtprotoRepoApplyWritesDeleteResult",
+      "com.atproto.repo.applyWrites.updateResult": "comAtprotoRepoApplyWritesUpdateResult"
+    },
+    "Bluesky.API.Com.Atproto.Repo.Reply.CreateRecord.ValidationStatus": {
+      "unknown": "unknown",
+      "valid": "valid"
+    },
+    "Bluesky.API.Com.Atproto.Repo.Reply.PutRecord.ValidationStatus": {
+      "unknown": "unknown",
+      "valid": "valid"
+    },
+    "Bluesky.API.Com.Atproto.Repo.Request.ApplyWrites.Writes": {
+      "com.atproto.repo.applyWrites.create": "comAtprotoRepoApplyWritesCreate",
+      "com.atproto.repo.applyWrites.delete": "comAtprotoRepoApplyWritesDelete",
+      "com.atproto.repo.applyWrites.update": "comAtprotoRepoApplyWritesUpdate"
+    },
+    "Bluesky.API.Com.Atproto.Server.Reply.CreateSession.Status": {
+      "deactivated": "deactivated",
+      "suspended": "suspended",
+      "takendown": "takendown"
+    },
+    "Bluesky.API.Com.Atproto.Server.Reply.GetSession.Status": {
+      "deactivated": "deactivated",
+      "suspended": "suspended",
+      "takendown": "takendown"
+    },
+    "Bluesky.API.Com.Atproto.Server.Reply.RefreshSession.Status": {
+      "deactivated": "deactivated",
+      "suspended": "suspended",
+      "takendown": "takendown"
+    },
+    "Bluesky.API.Com.Atproto.Space.Reply.ApplyWrites.Results": {
+      "com.atproto.space.applyWrites.createResult": "comAtprotoSpaceApplyWritesCreateResult",
+      "com.atproto.space.applyWrites.deleteResult": "comAtprotoSpaceApplyWritesDeleteResult",
+      "com.atproto.space.applyWrites.updateResult": "comAtprotoSpaceApplyWritesUpdateResult"
+    },
+    "Bluesky.API.Com.Atproto.Space.Reply.CreateRecord.ValidationStatus": {
+      "unknown": "unknown",
+      "valid": "valid"
+    },
+    "Bluesky.API.Com.Atproto.Space.Reply.GetSpace.Policy": {
+      "com.atproto.managedspace.policy": "comAtprotoManagedspacePolicy",
+      "com.atproto.memberspace.policy": "comAtprotoMemberspacePolicy",
+      "com.atproto.personalspace.policy": "comAtprotoPersonalspacePolicy"
+    },
+    "Bluesky.API.Com.Atproto.Space.Reply.ListWriters.Repos": {
+      "com.atproto.space.defs.repoRemoved": "comAtprotoSpaceDefsRepoRemoved",
+      "com.atproto.space.defs.repoWrite": "comAtprotoSpaceDefsRepoWrite"
+    },
+    "Bluesky.API.Com.Atproto.Space.Reply.PutRecord.ValidationStatus": {
+      "unknown": "unknown",
+      "valid": "valid"
+    },
+    "Bluesky.API.Com.Atproto.Space.Request.ApplyWrites.Writes": {
+      "com.atproto.space.applyWrites.create": "comAtprotoSpaceApplyWritesCreate",
+      "com.atproto.space.applyWrites.delete": "comAtprotoSpaceApplyWritesDelete",
+      "com.atproto.space.applyWrites.update": "comAtprotoSpaceApplyWritesUpdate"
+    },
+    "Bluesky.API.Com.Atproto.Space.Request.CreateSpace.Policy": {
+      "com.atproto.managedspace.policy": "comAtprotoManagedspacePolicy",
+      "com.atproto.memberspace.policy": "comAtprotoMemberspacePolicy",
+      "com.atproto.personalspace.policy": "comAtprotoPersonalspacePolicy"
+    },
+    "Bluesky.API.Com.Atproto.Space.Request.NotifySpaceUpdate.Update": {
+      "com.atproto.space.defs.repoRemoved": "comAtprotoSpaceDefsRepoRemoved",
+      "com.atproto.space.defs.repoWrite": "comAtprotoSpaceDefsRepoWrite",
+      "com.atproto.space.notifySpaceUpdate.registrationExpired": "comAtprotoSpaceNotifySpaceUpdateRegistrationExpired",
+      "com.atproto.space.notifySpaceUpdate.spaceDeleted": "comAtprotoSpaceNotifySpaceUpdateSpaceDeleted"
+    },
+    "Bluesky.API.Com.Atproto.Space.Request.UpdateSpace.Policy": {
+      "com.atproto.managedspace.policy": "comAtprotoManagedspacePolicy",
+      "com.atproto.memberspace.policy": "comAtprotoMemberspacePolicy",
+      "com.atproto.personalspace.policy": "comAtprotoPersonalspacePolicy"
+    },
+    "Bluesky.API.Com.Atproto.Sync.Reply.GetHostStatus.Status": {
+      "active": "active",
+      "banned": "banned",
+      "idle": "idle",
+      "offline": "offline",
+      "throttled": "throttled"
+    },
+    "Bluesky.API.Com.Atproto.Sync.Reply.GetRepoStatus.Status": {
+      "deactivated": "deactivated",
+      "deleted": "deleted",
+      "desynchronized": "desynchronized",
+      "suspended": "suspended",
+      "takendown": "takendown",
+      "throttled": "throttled"
+    },
+    "Bluesky.API.Com.Atproto.Temp.Reply.CheckHandleAvailability.Result": {
+      "com.atproto.temp.checkHandleAvailability.resultAvailable": "comAtprotoTempCheckHandleAvailabilityResultAvailable",
+      "com.atproto.temp.checkHandleAvailability.resultUnavailable": "comAtprotoTempCheckHandleAvailabilityResultUnavailable"
+    },
+    "Bluesky.API.Tools.Ozone.Inbox.Reply.GetAccountStatus.Standing": {
+      "atRisk": "atRisk",
+      "good": "good",
+      "warning": "warning"
+    },
+    "Bluesky.API.Tools.Ozone.Inbox.Request.AppealActionedSubject.Action": {
+      "tools.ozone.inbox.appealActionedSubject.actionRef": "toolsOzoneInboxAppealActionedSubjectActionRef",
+      "tools.ozone.inbox.appealActionedSubject.labelRef": "toolsOzoneInboxAppealActionedSubjectLabelRef",
+      "tools.ozone.inbox.appealActionedSubject.takedownRef": "toolsOzoneInboxAppealActionedSubjectTakedownRef"
+    },
+    "Bluesky.API.Tools.Ozone.Inbox.Request.AppealActionedSubject.Subject": {
+      "com.atproto.admin.defs.repoRef": "comAtprotoAdminDefsRepoRef",
+      "com.atproto.repo.strongRef.member": "comAtprotoRepoStrongRefMember"
+    },
+    "Bluesky.API.Tools.Ozone.Inbox.Request.GetPushPreferenceQuery.Category": {
+      "account": "account",
+      "labels": "labels",
+      "reports": "reports"
+    },
+    "Bluesky.API.Tools.Ozone.Inbox.Request.ListActionedSubjectsQuery.Filter": {
+      "all": "all",
+      "pending": "pending",
+      "resolved": "resolved",
+      "unread": "unread"
+    },
+    "Bluesky.API.Tools.Ozone.Inbox.Request.ListActionedSubjectsQuery.SortDirection": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Bluesky.API.Tools.Ozone.Inbox.Request.ListActionedSubjectsQuery.SortField": {
+      "createdAt": "createdAt",
+      "updatedAt": "updatedAt"
+    },
+    "Bluesky.API.Tools.Ozone.Inbox.Request.ListReportsQuery.Filter": {
+      "all": "all",
+      "pending": "pending",
+      "resolved": "resolved",
+      "unread": "unread"
+    },
+    "Bluesky.API.Tools.Ozone.Inbox.Request.ListReportsQuery.SortDirection": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Bluesky.API.Tools.Ozone.Inbox.Request.ListReportsQuery.SortField": {
+      "createdAt": "createdAt",
+      "updatedAt": "updatedAt"
+    },
+    "Bluesky.API.Tools.Ozone.Inbox.Request.UpdateSeen.Sections": {
+      "accountStatus": "accountStatus",
+      "reports": "reports",
+      "subjects": "subjects"
+    },
+    "Bluesky.API.Tools.Ozone.Moderation.Reply.GetAccountPreferences.Preferences": {
+      "app.bsky.actor.defs.adultContentPref": "appBskyActorDefsAdultContentPref",
+      "app.bsky.actor.defs.bskyAppStatePref": "appBskyActorDefsBskyAppStatePref",
+      "app.bsky.actor.defs.contentLabelPref": "appBskyActorDefsContentLabelPref",
+      "app.bsky.actor.defs.declaredAgePref": "appBskyActorDefsDeclaredAgePref",
+      "app.bsky.actor.defs.feedViewPref": "appBskyActorDefsFeedViewPref",
+      "app.bsky.actor.defs.hiddenPostsPref": "appBskyActorDefsHiddenPostsPref",
+      "app.bsky.actor.defs.interestsPref": "appBskyActorDefsInterestsPref",
+      "app.bsky.actor.defs.labelersPref": "appBskyActorDefsLabelersPref",
+      "app.bsky.actor.defs.liveEventPreferences": "appBskyActorDefsLiveEventPreferences",
+      "app.bsky.actor.defs.mutedWordsPref": "appBskyActorDefsMutedWordsPref",
+      "app.bsky.actor.defs.personalDetailsPref": "appBskyActorDefsPersonalDetailsPref",
+      "app.bsky.actor.defs.postInteractionSettingsPref": "appBskyActorDefsPostInteractionSettingsPref",
+      "app.bsky.actor.defs.savedFeedsPref": "appBskyActorDefsSavedFeedsPref",
+      "app.bsky.actor.defs.savedFeedsPrefV2": "appBskyActorDefsSavedFeedsPrefV2",
+      "app.bsky.actor.defs.threadViewPref": "appBskyActorDefsThreadViewPref",
+      "app.bsky.actor.defs.verificationPrefs": "appBskyActorDefsVerificationPrefs"
+    },
+    "Bluesky.API.Tools.Ozone.Moderation.Reply.GetRecords.Records": {
+      "tools.ozone.moderation.defs.recordViewDetail.member": "toolsOzoneModerationDefsRecordViewDetailMember",
+      "tools.ozone.moderation.defs.recordViewNotFound": "toolsOzoneModerationDefsRecordViewNotFound"
+    },
+    "Bluesky.API.Tools.Ozone.Moderation.Reply.GetRepos.Repos": {
+      "tools.ozone.moderation.defs.repoViewDetail.member": "toolsOzoneModerationDefsRepoViewDetailMember",
+      "tools.ozone.moderation.defs.repoViewNotFound": "toolsOzoneModerationDefsRepoViewNotFound"
+    },
+    "Bluesky.API.Tools.Ozone.Moderation.Request.EmitEvent.Event": {
+      "tools.ozone.moderation.defs.accountEvent": "toolsOzoneModerationDefsAccountEvent",
+      "tools.ozone.moderation.defs.ageAssuranceEvent": "toolsOzoneModerationDefsAgeAssuranceEvent",
+      "tools.ozone.moderation.defs.ageAssuranceOverrideEvent": "toolsOzoneModerationDefsAgeAssuranceOverrideEvent",
+      "tools.ozone.moderation.defs.ageAssurancePurgeEvent": "toolsOzoneModerationDefsAgeAssurancePurgeEvent",
+      "tools.ozone.moderation.defs.cancelScheduledTakedownEvent": "toolsOzoneModerationDefsCancelScheduledTakedownEvent",
+      "tools.ozone.moderation.defs.identityEvent": "toolsOzoneModerationDefsIdentityEvent",
+      "tools.ozone.moderation.defs.modEventAcknowledge": "toolsOzoneModerationDefsModEventAcknowledge",
+      "tools.ozone.moderation.defs.modEventComment": "toolsOzoneModerationDefsModEventComment",
+      "tools.ozone.moderation.defs.modEventDivert": "toolsOzoneModerationDefsModEventDivert",
+      "tools.ozone.moderation.defs.modEventEmail": "toolsOzoneModerationDefsModEventEmail",
+      "tools.ozone.moderation.defs.modEventEscalate": "toolsOzoneModerationDefsModEventEscalate",
+      "tools.ozone.moderation.defs.modEventLabel": "toolsOzoneModerationDefsModEventLabel",
+      "tools.ozone.moderation.defs.modEventMute": "toolsOzoneModerationDefsModEventMute",
+      "tools.ozone.moderation.defs.modEventMuteReporter": "toolsOzoneModerationDefsModEventMuteReporter",
+      "tools.ozone.moderation.defs.modEventPriorityScore": "toolsOzoneModerationDefsModEventPriorityScore",
+      "tools.ozone.moderation.defs.modEventReport": "toolsOzoneModerationDefsModEventReport",
+      "tools.ozone.moderation.defs.modEventResolveAppeal": "toolsOzoneModerationDefsModEventResolveAppeal",
+      "tools.ozone.moderation.defs.modEventReverseTakedown": "toolsOzoneModerationDefsModEventReverseTakedown",
+      "tools.ozone.moderation.defs.modEventTag": "toolsOzoneModerationDefsModEventTag",
+      "tools.ozone.moderation.defs.modEventTakedown": "toolsOzoneModerationDefsModEventTakedown",
+      "tools.ozone.moderation.defs.modEventUnmute": "toolsOzoneModerationDefsModEventUnmute",
+      "tools.ozone.moderation.defs.modEventUnmuteReporter": "toolsOzoneModerationDefsModEventUnmuteReporter",
+      "tools.ozone.moderation.defs.recordEvent": "toolsOzoneModerationDefsRecordEvent",
+      "tools.ozone.moderation.defs.revokeAccountCredentialsEvent": "toolsOzoneModerationDefsRevokeAccountCredentialsEvent",
+      "tools.ozone.moderation.defs.scheduleTakedownEvent": "toolsOzoneModerationDefsScheduleTakedownEvent"
+    },
+    "Bluesky.API.Tools.Ozone.Moderation.Request.EmitEvent.Subject": {
+      "com.atproto.admin.defs.repoRef": "comAtprotoAdminDefsRepoRef",
+      "com.atproto.repo.strongRef.member": "comAtprotoRepoStrongRefMember"
+    },
+    "Bluesky.API.Tools.Ozone.Moderation.Request.EmitEvents.Event": {
+      "tools.ozone.moderation.defs.modEventAcknowledge": "toolsOzoneModerationDefsModEventAcknowledge",
+      "tools.ozone.moderation.defs.modEventEmail": "toolsOzoneModerationDefsModEventEmail",
+      "tools.ozone.moderation.defs.modEventLabel": "toolsOzoneModerationDefsModEventLabel",
+      "tools.ozone.moderation.defs.modEventReport": "toolsOzoneModerationDefsModEventReport",
+      "tools.ozone.moderation.defs.modEventResolveAppeal": "toolsOzoneModerationDefsModEventResolveAppeal",
+      "tools.ozone.moderation.defs.modEventReverseTakedown": "toolsOzoneModerationDefsModEventReverseTakedown",
+      "tools.ozone.moderation.defs.modEventTag": "toolsOzoneModerationDefsModEventTag",
+      "tools.ozone.moderation.defs.modEventTakedown": "toolsOzoneModerationDefsModEventTakedown",
+      "tools.ozone.moderation.defs.revokeAccountCredentialsEvent": "toolsOzoneModerationDefsRevokeAccountCredentialsEvent"
+    },
+    "Bluesky.API.Tools.Ozone.Moderation.Request.ListScheduledActions.Statuses": {
+      "cancelled": "cancelled",
+      "executed": "executed",
+      "failed": "failed",
+      "pending": "pending"
+    },
+    "Bluesky.API.Tools.Ozone.Moderation.Request.QueryEventsQuery.SortDirection": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Bluesky.API.Tools.Ozone.Moderation.Request.QueryStatusesQuery.SortDirection": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Bluesky.API.Tools.Ozone.Moderation.Request.QueryStatusesQuery.SortField": {
+      "lastReportedAt": "lastReportedAt",
+      "lastReviewedAt": "lastReviewedAt",
+      "priorityScore": "priorityScore",
+      "reportedRecordsCount": "reportedRecordsCount",
+      "takendownRecordsCount": "takendownRecordsCount"
+    },
+    "Bluesky.API.Tools.Ozone.Queue.Request.CreateQueue.SubjectTypes": {
+      "account": "account",
+      "conversation": "conversation",
+      "message": "message",
+      "record": "record"
+    },
+    "Bluesky.API.Tools.Ozone.Report.Request.CreateActivity.Activity": {
+      "tools.ozone.report.defs.assignmentActivity": "toolsOzoneReportDefsAssignmentActivity",
+      "tools.ozone.report.defs.closeActivity": "toolsOzoneReportDefsCloseActivity",
+      "tools.ozone.report.defs.escalationActivity": "toolsOzoneReportDefsEscalationActivity",
+      "tools.ozone.report.defs.noteActivity": "toolsOzoneReportDefsNoteActivity",
+      "tools.ozone.report.defs.queueActivity": "toolsOzoneReportDefsQueueActivity",
+      "tools.ozone.report.defs.reopenActivity": "toolsOzoneReportDefsReopenActivity"
+    },
+    "Bluesky.API.Tools.Ozone.Report.Request.QueryActivitiesQuery.SortDirection": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Bluesky.API.Tools.Ozone.Report.Request.QueryReportsQuery.SortDirection": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Bluesky.API.Tools.Ozone.Report.Request.QueryReportsQuery.SortField": {
+      "createdAt": "createdAt",
+      "updatedAt": "updatedAt"
+    },
+    "Bluesky.API.Tools.Ozone.Safelink.Request.AddRule.Action": {
+      "block": "block",
+      "warn": "warn",
+      "whitelist": "whitelist"
+    },
+    "Bluesky.API.Tools.Ozone.Safelink.Request.AddRule.Pattern": {
+      "domain": "domain",
+      "url": "url"
+    },
+    "Bluesky.API.Tools.Ozone.Safelink.Request.AddRule.Reason": {
+      "csam": "csam",
+      "none": "none",
+      "phishing": "phishing",
+      "spam": "spam"
+    },
+    "Bluesky.API.Tools.Ozone.Safelink.Request.QueryEvents.SortDirection": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Bluesky.API.Tools.Ozone.Safelink.Request.QueryRules.SortDirection": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Bluesky.API.Tools.Ozone.Safelink.Request.RemoveRule.Pattern": {
+      "domain": "domain",
+      "url": "url"
+    },
+    "Bluesky.API.Tools.Ozone.Safelink.Request.UpdateRule.Action": {
+      "block": "block",
+      "warn": "warn",
+      "whitelist": "whitelist"
+    },
+    "Bluesky.API.Tools.Ozone.Safelink.Request.UpdateRule.Pattern": {
+      "domain": "domain",
+      "url": "url"
+    },
+    "Bluesky.API.Tools.Ozone.Safelink.Request.UpdateRule.Reason": {
+      "csam": "csam",
+      "none": "none",
+      "phishing": "phishing",
+      "spam": "spam"
+    },
+    "Bluesky.API.Tools.Ozone.Set.Request.QuerySetsQuery.SortBy": {
+      "createdAt": "createdAt",
+      "name": "name",
+      "updatedAt": "updatedAt"
+    },
+    "Bluesky.API.Tools.Ozone.Set.Request.QuerySetsQuery.SortDirection": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Bluesky.API.Tools.Ozone.Setting.Request.RemoveOptions.Scope": {
+      "instance": "instance",
+      "personal": "personal"
+    },
+    "Bluesky.API.Tools.Ozone.Setting.Request.UpsertOption.ManagerRole": {
+      "tools.ozone.team.defs#roleAdmin": "toolsOzoneTeamDefsRoleAdmin",
+      "tools.ozone.team.defs#roleModerator": "toolsOzoneTeamDefsRoleModerator",
+      "tools.ozone.team.defs#roleTriage": "toolsOzoneTeamDefsRoleTriage",
+      "tools.ozone.team.defs#roleVerifier": "toolsOzoneTeamDefsRoleVerifier"
+    },
+    "Bluesky.API.Tools.Ozone.Setting.Request.UpsertOption.Scope": {
+      "instance": "instance",
+      "personal": "personal"
+    },
+    "Bluesky.API.Tools.Ozone.Team.Request.AddMember.Role": {
+      "tools.ozone.team.defs#roleAdmin": "toolsOzoneTeamDefsRoleAdmin",
+      "tools.ozone.team.defs#roleModerator": "toolsOzoneTeamDefsRoleModerator",
+      "tools.ozone.team.defs#roleTriage": "toolsOzoneTeamDefsRoleTriage",
+      "tools.ozone.team.defs#roleVerifier": "toolsOzoneTeamDefsRoleVerifier"
+    },
+    "Bluesky.API.Tools.Ozone.Team.Request.UpdateMember.Role": {
+      "tools.ozone.team.defs#roleAdmin": "toolsOzoneTeamDefsRoleAdmin",
+      "tools.ozone.team.defs#roleModerator": "toolsOzoneTeamDefsRoleModerator",
+      "tools.ozone.team.defs#roleTriage": "toolsOzoneTeamDefsRoleTriage",
+      "tools.ozone.team.defs#roleVerifier": "toolsOzoneTeamDefsRoleVerifier"
+    },
+    "Bluesky.API.Tools.Ozone.Verification.Request.ListVerificationsQuery.SortDirection": {
+      "asc": "asc",
+      "desc": "desc"
+    },
+    "Bluesky.AppBskyActorDefsAdultContentPref.TypeValue": {
+      "app.bsky.actor.defs#adultContentPref": "appBskyActorDefsAdultContentPref"
+    },
+    "Bluesky.AppBskyActorDefsBskyAppStatePref.TypeValue": {
+      "app.bsky.actor.defs#bskyAppStatePref": "appBskyActorDefsBskyAppStatePref"
+    },
+    "Bluesky.AppBskyActorDefsContentLabelPref.TypeValue": {
+      "app.bsky.actor.defs#contentLabelPref": "appBskyActorDefsContentLabelPref"
+    },
+    "Bluesky.AppBskyActorDefsContentLabelPref.Visibility": {
+      "hide": "hide",
+      "ignore": "ignore",
+      "show": "show",
+      "warn": "warn"
+    },
+    "Bluesky.AppBskyActorDefsDeclaredAgePref.TypeValue": {
+      "app.bsky.actor.defs#declaredAgePref": "appBskyActorDefsDeclaredAgePref"
+    },
+    "Bluesky.AppBskyActorDefsFeedViewPref.TypeValue": {
+      "app.bsky.actor.defs#feedViewPref": "appBskyActorDefsFeedViewPref"
+    },
+    "Bluesky.AppBskyActorDefsHiddenPostsPref.TypeValue": {
+      "app.bsky.actor.defs#hiddenPostsPref": "appBskyActorDefsHiddenPostsPref"
+    },
+    "Bluesky.AppBskyActorDefsInterestsPref.TypeValue": {
+      "app.bsky.actor.defs#interestsPref": "appBskyActorDefsInterestsPref"
+    },
+    "Bluesky.AppBskyActorDefsLabelersPref.TypeValue": {
+      "app.bsky.actor.defs#labelersPref": "appBskyActorDefsLabelersPref"
+    },
+    "Bluesky.AppBskyActorDefsLiveEventPreferences.TypeValue": {
+      "app.bsky.actor.defs#liveEventPreferences": "appBskyActorDefsLiveEventPreferences"
+    },
+    "Bluesky.AppBskyActorDefsMutedWord.ActorTarget": {
+      "all": "all",
+      "exclude-following": "excludeFollowing"
+    },
+    "Bluesky.AppBskyActorDefsMutedWord.Targets": {
+      "content": "content",
+      "tag": "tag"
+    },
+    "Bluesky.AppBskyActorDefsMutedWordsPref.TypeValue": {
+      "app.bsky.actor.defs#mutedWordsPref": "appBskyActorDefsMutedWordsPref"
+    },
+    "Bluesky.AppBskyActorDefsPersonalDetailsPref.TypeValue": {
+      "app.bsky.actor.defs#personalDetailsPref": "appBskyActorDefsPersonalDetailsPref"
+    },
+    "Bluesky.AppBskyActorDefsPostInteractionSettingsPref.ThreadgateAllowRules": {
+      "app.bsky.feed.threadgate.followerRule": "appBskyFeedThreadgateFollowerRule",
+      "app.bsky.feed.threadgate.followingRule": "appBskyFeedThreadgateFollowingRule",
+      "app.bsky.feed.threadgate.listRule": "appBskyFeedThreadgateListRule",
+      "app.bsky.feed.threadgate.mentionRule": "appBskyFeedThreadgateMentionRule"
+    },
+    "Bluesky.AppBskyActorDefsPostInteractionSettingsPref.TypeValue": {
+      "app.bsky.actor.defs#postInteractionSettingsPref": "appBskyActorDefsPostInteractionSettingsPref"
+    },
+    "Bluesky.AppBskyActorDefsProfileAssociatedActivitySubscription.AllowSubscriptions": {
+      "followers": "followers",
+      "mutuals": "mutuals",
+      "none": "none"
+    },
+    "Bluesky.AppBskyActorDefsProfileAssociatedChat.AllowGroupInvites": {
+      "all": "all",
+      "following": "following",
+      "none": "none"
+    },
+    "Bluesky.AppBskyActorDefsProfileAssociatedChat.AllowIncoming": {
+      "all": "all",
+      "following": "following",
+      "none": "none"
+    },
+    "Bluesky.AppBskyActorDefsProfileAssociatedGerm.ShowButtonTo": {
+      "everyone": "everyone",
+      "usersIFollow": "usersIFollow"
+    },
+    "Bluesky.AppBskyActorDefsProfileViewBasicMember.TypeValue": {
+      "app.bsky.actor.defs#profileViewBasic": "appBskyActorDefsProfileViewBasic"
+    },
+    "Bluesky.AppBskyActorDefsSavedFeed.TypeValue": {
+      "feed": "feed",
+      "list": "list",
+      "timeline": "timeline"
+    },
+    "Bluesky.AppBskyActorDefsSavedFeedsPref.TypeValue": {
+      "app.bsky.actor.defs#savedFeedsPref": "appBskyActorDefsSavedFeedsPref"
+    },
+    "Bluesky.AppBskyActorDefsSavedFeedsPrefV2.TypeValue": {
+      "app.bsky.actor.defs#savedFeedsPrefV2": "appBskyActorDefsSavedFeedsPrefV2"
+    },
+    "Bluesky.AppBskyActorDefsStatusView.Status": {
+      "app.bsky.actor.status#live": "appBskyActorStatusLive"
+    },
+    "Bluesky.AppBskyActorDefsThreadViewPref.Sort": {
+      "hotness": "hotness",
+      "most-likes": "mostLikes",
+      "newest": "newest",
+      "oldest": "oldest",
+      "random": "random"
+    },
+    "Bluesky.AppBskyActorDefsThreadViewPref.TypeValue": {
+      "app.bsky.actor.defs#threadViewPref": "appBskyActorDefsThreadViewPref"
+    },
+    "Bluesky.AppBskyActorDefsVerificationPrefs.TypeValue": {
+      "app.bsky.actor.defs#verificationPrefs": "appBskyActorDefsVerificationPrefs"
+    },
+    "Bluesky.AppBskyActorDefsVerificationState.TrustedVerifierStatus": {
+      "invalid": "invalid",
+      "none": "none",
+      "valid": "valid"
+    },
+    "Bluesky.AppBskyActorDefsVerificationState.VerifiedStatus": {
+      "invalid": "invalid",
+      "none": "none",
+      "valid": "valid"
+    },
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegion.Platforms": {
+      "android": "android",
+      "ios": "ios",
+      "web": "web"
+    },
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegion.Rules": {
+      "app.bsky.ageassurance.defs.configRegionRuleDefault": "appBskyAgeassuranceDefsConfigRegionRuleDefault",
+      "app.bsky.ageassurance.defs.configRegionRuleIfAccountNewerThan": "appBskyAgeassuranceDefsConfigRegionRuleIfAccountNewerThan",
+      "app.bsky.ageassurance.defs.configRegionRuleIfAccountOlderThan": "appBskyAgeassuranceDefsConfigRegionRuleIfAccountOlderThan",
+      "app.bsky.ageassurance.defs.configRegionRuleIfAssuredOverAge": "appBskyAgeassuranceDefsConfigRegionRuleIfAssuredOverAge",
+      "app.bsky.ageassurance.defs.configRegionRuleIfAssuredUnderAge": "appBskyAgeassuranceDefsConfigRegionRuleIfAssuredUnderAge",
+      "app.bsky.ageassurance.defs.configRegionRuleIfDeclaredOverAge": "appBskyAgeassuranceDefsConfigRegionRuleIfDeclaredOverAge",
+      "app.bsky.ageassurance.defs.configRegionRuleIfDeclaredUnderAge": "appBskyAgeassuranceDefsConfigRegionRuleIfDeclaredUnderAge"
+    },
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleDefault.Access": {
+      "full": "full",
+      "none": "none",
+      "safe": "safe",
+      "unknown": "unknown"
+    },
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleDefault.TypeValue": {
+      "app.bsky.ageassurance.defs#configRegionRuleDefault": "appBskyAgeassuranceDefsConfigRegionRuleDefault"
+    },
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfAccountNewerThan.Access": {
+      "full": "full",
+      "none": "none",
+      "safe": "safe",
+      "unknown": "unknown"
+    },
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfAccountNewerThan.TypeValue": {
+      "app.bsky.ageassurance.defs#configRegionRuleIfAccountNewerThan": "appBskyAgeassuranceDefsConfigRegionRuleIfAccountNewerThan"
+    },
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfAccountOlderThan.Access": {
+      "full": "full",
+      "none": "none",
+      "safe": "safe",
+      "unknown": "unknown"
+    },
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfAccountOlderThan.TypeValue": {
+      "app.bsky.ageassurance.defs#configRegionRuleIfAccountOlderThan": "appBskyAgeassuranceDefsConfigRegionRuleIfAccountOlderThan"
+    },
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfAssuredOverAge.Access": {
+      "full": "full",
+      "none": "none",
+      "safe": "safe",
+      "unknown": "unknown"
+    },
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfAssuredOverAge.TypeValue": {
+      "app.bsky.ageassurance.defs#configRegionRuleIfAssuredOverAge": "appBskyAgeassuranceDefsConfigRegionRuleIfAssuredOverAge"
+    },
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfAssuredUnderAge.Access": {
+      "full": "full",
+      "none": "none",
+      "safe": "safe",
+      "unknown": "unknown"
+    },
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfAssuredUnderAge.TypeValue": {
+      "app.bsky.ageassurance.defs#configRegionRuleIfAssuredUnderAge": "appBskyAgeassuranceDefsConfigRegionRuleIfAssuredUnderAge"
+    },
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfDeclaredOverAge.Access": {
+      "full": "full",
+      "none": "none",
+      "safe": "safe",
+      "unknown": "unknown"
+    },
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfDeclaredOverAge.TypeValue": {
+      "app.bsky.ageassurance.defs#configRegionRuleIfDeclaredOverAge": "appBskyAgeassuranceDefsConfigRegionRuleIfDeclaredOverAge"
+    },
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfDeclaredUnderAge.Access": {
+      "full": "full",
+      "none": "none",
+      "safe": "safe",
+      "unknown": "unknown"
+    },
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfDeclaredUnderAge.TypeValue": {
+      "app.bsky.ageassurance.defs#configRegionRuleIfDeclaredUnderAge": "appBskyAgeassuranceDefsConfigRegionRuleIfDeclaredUnderAge"
+    },
+    "Bluesky.AppBskyAgeassuranceDefsState.Access": {
+      "full": "full",
+      "none": "none",
+      "safe": "safe",
+      "unknown": "unknown"
+    },
+    "Bluesky.AppBskyAgeassuranceDefsState.Status": {
+      "assured": "assured",
+      "blocked": "blocked",
+      "pending": "pending",
+      "unknown": "unknown"
+    },
+    "Bluesky.AppBskyBookmarkDefsBookmarkView.Item": {
+      "app.bsky.feed.defs.blockedPost": "appBskyFeedDefsBlockedPost",
+      "app.bsky.feed.defs.notFoundPost": "appBskyFeedDefsNotFoundPost",
+      "app.bsky.feed.defs.postView.member": "appBskyFeedDefsPostViewMember"
+    },
+    "Bluesky.AppBskyDraftDefsDraft.ThreadgateAllow": {
+      "app.bsky.feed.threadgate.followerRule": "appBskyFeedThreadgateFollowerRule",
+      "app.bsky.feed.threadgate.followingRule": "appBskyFeedThreadgateFollowingRule",
+      "app.bsky.feed.threadgate.listRule": "appBskyFeedThreadgateListRule",
+      "app.bsky.feed.threadgate.mentionRule": "appBskyFeedThreadgateMentionRule"
+    },
+    "Bluesky.AppBskyDraftDefsDraftEmbedImageMember.TypeValue": {
+      "app.bsky.draft.defs#draftEmbedImage": "appBskyDraftDefsDraftEmbedImage"
+    },
+    "Bluesky.AppBskyEmbedExternal.TypeValue": {
+      "app.bsky.embed.external": "appBskyEmbedExternal"
+    },
+    "Bluesky.AppBskyEmbedExternalExternal.Thumb.TypeValue": {
+      "blob": "blob"
+    },
+    "Bluesky.AppBskyEmbedExternalView.Data": {
+      "app.bsky.embed.external.viewArticle.member": "appBskyEmbedExternalViewArticleMember",
+      "app.bsky.embed.external.viewArticlePublication.member": "appBskyEmbedExternalViewArticlePublicationMember",
+      "app.bsky.embed.external.viewGallery.member": "appBskyEmbedExternalViewGalleryMember",
+      "app.bsky.embed.external.viewLivestream.member": "appBskyEmbedExternalViewLivestreamMember"
+    },
+    "Bluesky.AppBskyEmbedExternalViewArticleMember.TypeValue": {
+      "app.bsky.embed.external#viewArticle": "appBskyEmbedExternalViewArticle"
+    },
+    "Bluesky.AppBskyEmbedExternalViewArticlePublicationMember.TypeValue": {
+      "app.bsky.embed.external#viewArticlePublication": "appBskyEmbedExternalViewArticlePublication"
+    },
+    "Bluesky.AppBskyEmbedExternalViewGalleryImage.TypeValue": {
+      "app.bsky.embed.external#viewGalleryImage": "appBskyEmbedExternalViewGalleryImage"
+    },
+    "Bluesky.AppBskyEmbedExternalViewGalleryMember.TypeValue": {
+      "app.bsky.embed.external#viewGallery": "appBskyEmbedExternalViewGallery"
+    },
+    "Bluesky.AppBskyEmbedExternalViewLivestreamMember.TypeValue": {
+      "app.bsky.embed.external#viewLivestream": "appBskyEmbedExternalViewLivestream"
+    },
+    "Bluesky.AppBskyEmbedExternalViewMember.Data": {
+      "app.bsky.embed.external.viewArticle.member": "appBskyEmbedExternalViewArticleMember",
+      "app.bsky.embed.external.viewArticlePublication.member": "appBskyEmbedExternalViewArticlePublicationMember",
+      "app.bsky.embed.external.viewGallery.member": "appBskyEmbedExternalViewGalleryMember",
+      "app.bsky.embed.external.viewLivestream.member": "appBskyEmbedExternalViewLivestreamMember"
+    },
+    "Bluesky.AppBskyEmbedExternalViewMember.TypeValue": {
+      "app.bsky.embed.external#view": "appBskyEmbedExternalView"
+    },
+    "Bluesky.AppBskyEmbedGallery.TypeValue": {
+      "app.bsky.embed.gallery": "appBskyEmbedGallery"
+    },
+    "Bluesky.AppBskyEmbedGalleryImage.Image.TypeValue": {
+      "blob": "blob"
+    },
+    "Bluesky.AppBskyEmbedGalleryImage.TypeValue": {
+      "app.bsky.embed.gallery#image": "appBskyEmbedGalleryImage"
+    },
+    "Bluesky.AppBskyEmbedGalleryView.TypeValue": {
+      "app.bsky.embed.gallery#view": "appBskyEmbedGalleryView"
+    },
+    "Bluesky.AppBskyEmbedGalleryViewImage.TypeValue": {
+      "app.bsky.embed.gallery#viewImage": "appBskyEmbedGalleryViewImage"
+    },
+    "Bluesky.AppBskyEmbedGetEmbedExternalViewValidationError.Code": {
+      "RecordUnavailable": "recordUnavailable",
+      "UnsupportedRecordType": "unsupportedRecordType",
+      "UntrustedDestination": "untrustedDestination",
+      "UrlMismatch": "urlMismatch"
+    },
+    "Bluesky.AppBskyEmbedImages.TypeValue": {
+      "app.bsky.embed.images": "appBskyEmbedImages"
+    },
+    "Bluesky.AppBskyEmbedImagesImage.Image.TypeValue": {
+      "blob": "blob"
+    },
+    "Bluesky.AppBskyEmbedImagesView.TypeValue": {
+      "app.bsky.embed.images#view": "appBskyEmbedImagesView"
+    },
+    "Bluesky.AppBskyEmbedRecordMember.TypeValue": {
+      "app.bsky.embed.record": "appBskyEmbedRecord"
+    },
+    "Bluesky.AppBskyEmbedRecordView.Record": {
+      "app.bsky.embed.record.viewBlocked": "appBskyEmbedRecordViewBlocked",
+      "app.bsky.embed.record.viewDetached": "appBskyEmbedRecordViewDetached",
+      "app.bsky.embed.record.viewNotFound": "appBskyEmbedRecordViewNotFound",
+      "app.bsky.embed.record.viewRecord": "appBskyEmbedRecordViewRecord",
+      "app.bsky.feed.defs.generatorView.member": "appBskyFeedDefsGeneratorViewMember",
+      "app.bsky.graph.defs.listView.member": "appBskyGraphDefsListViewMember",
+      "app.bsky.graph.defs.starterPackViewBasic.member": "appBskyGraphDefsStarterPackViewBasicMember",
+      "app.bsky.labeler.defs.labelerView": "appBskyLabelerDefsLabelerView"
+    },
+    "Bluesky.AppBskyEmbedRecordViewBlocked.Blocked": {
+      "true": "true"
+    },
+    "Bluesky.AppBskyEmbedRecordViewBlocked.TypeValue": {
+      "app.bsky.embed.record#viewBlocked": "appBskyEmbedRecordViewBlocked"
+    },
+    "Bluesky.AppBskyEmbedRecordViewDetached.Detached": {
+      "true": "true"
+    },
+    "Bluesky.AppBskyEmbedRecordViewDetached.TypeValue": {
+      "app.bsky.embed.record#viewDetached": "appBskyEmbedRecordViewDetached"
+    },
+    "Bluesky.AppBskyEmbedRecordViewMember.Record": {
+      "app.bsky.embed.record.viewBlocked": "appBskyEmbedRecordViewBlocked",
+      "app.bsky.embed.record.viewDetached": "appBskyEmbedRecordViewDetached",
+      "app.bsky.embed.record.viewNotFound": "appBskyEmbedRecordViewNotFound",
+      "app.bsky.embed.record.viewRecord": "appBskyEmbedRecordViewRecord",
+      "app.bsky.feed.defs.generatorView.member": "appBskyFeedDefsGeneratorViewMember",
+      "app.bsky.graph.defs.listView.member": "appBskyGraphDefsListViewMember",
+      "app.bsky.graph.defs.starterPackViewBasic.member": "appBskyGraphDefsStarterPackViewBasicMember",
+      "app.bsky.labeler.defs.labelerView": "appBskyLabelerDefsLabelerView"
+    },
+    "Bluesky.AppBskyEmbedRecordViewMember.TypeValue": {
+      "app.bsky.embed.record#view": "appBskyEmbedRecordView"
+    },
+    "Bluesky.AppBskyEmbedRecordViewNotFound.NotFound": {
+      "true": "true"
+    },
+    "Bluesky.AppBskyEmbedRecordViewNotFound.TypeValue": {
+      "app.bsky.embed.record#viewNotFound": "appBskyEmbedRecordViewNotFound"
+    },
+    "Bluesky.AppBskyEmbedRecordViewRecord.Embeds": {
+      "app.bsky.embed.external.view.member": "appBskyEmbedExternalViewMember",
+      "app.bsky.embed.gallery.view": "appBskyEmbedGalleryView",
+      "app.bsky.embed.images.view": "appBskyEmbedImagesView",
+      "app.bsky.embed.record.view.member": "appBskyEmbedRecordViewMember",
+      "app.bsky.embed.recordWithMedia.view": "appBskyEmbedRecordWithMediaView",
+      "app.bsky.embed.video.view": "appBskyEmbedVideoView"
+    },
+    "Bluesky.AppBskyEmbedRecordViewRecord.TypeValue": {
+      "app.bsky.embed.record#viewRecord": "appBskyEmbedRecordViewRecord"
+    },
+    "Bluesky.AppBskyEmbedRecordWithMedia.Media": {
+      "app.bsky.embed.external": "appBskyEmbedExternal",
+      "app.bsky.embed.gallery": "appBskyEmbedGallery",
+      "app.bsky.embed.images": "appBskyEmbedImages",
+      "app.bsky.embed.video": "appBskyEmbedVideo"
+    },
+    "Bluesky.AppBskyEmbedRecordWithMedia.TypeValue": {
+      "app.bsky.embed.recordWithMedia": "appBskyEmbedRecordWithMedia"
+    },
+    "Bluesky.AppBskyEmbedRecordWithMediaView.Media": {
+      "app.bsky.embed.external.view.member": "appBskyEmbedExternalViewMember",
+      "app.bsky.embed.gallery.view": "appBskyEmbedGalleryView",
+      "app.bsky.embed.images.view": "appBskyEmbedImagesView",
+      "app.bsky.embed.video.view": "appBskyEmbedVideoView"
+    },
+    "Bluesky.AppBskyEmbedRecordWithMediaView.TypeValue": {
+      "app.bsky.embed.recordWithMedia#view": "appBskyEmbedRecordWithMediaView"
+    },
+    "Bluesky.AppBskyEmbedVideo.Presentation": {
+      "default": "default",
+      "gif": "gif"
+    },
+    "Bluesky.AppBskyEmbedVideo.TypeValue": {
+      "app.bsky.embed.video": "appBskyEmbedVideo"
+    },
+    "Bluesky.AppBskyEmbedVideoCaption.File.TypeValue": {
+      "blob": "blob"
+    },
+    "Bluesky.AppBskyEmbedVideoView.Presentation": {
+      "default": "default",
+      "gif": "gif"
+    },
+    "Bluesky.AppBskyEmbedVideoView.TypeValue": {
+      "app.bsky.embed.video#view": "appBskyEmbedVideoView"
+    },
+    "Bluesky.AppBskyFeedDefsBlockedPost.Blocked": {
+      "true": "true"
+    },
+    "Bluesky.AppBskyFeedDefsBlockedPost.TypeValue": {
+      "app.bsky.feed.defs#blockedPost": "appBskyFeedDefsBlockedPost"
+    },
+    "Bluesky.AppBskyFeedDefsFeedViewPost.Reason": {
+      "app.bsky.feed.defs.reasonPin": "appBskyFeedDefsReasonPin",
+      "app.bsky.feed.defs.reasonRepost": "appBskyFeedDefsReasonRepost"
+    },
+    "Bluesky.AppBskyFeedDefsGeneratorView.ContentMode": {
+      "app.bsky.feed.defs#contentModeUnspecified": "appBskyFeedDefsContentModeUnspecified",
+      "app.bsky.feed.defs#contentModeVideo": "appBskyFeedDefsContentModeVideo"
+    },
+    "Bluesky.AppBskyFeedDefsGeneratorViewMember.ContentMode": {
+      "app.bsky.feed.defs#contentModeUnspecified": "appBskyFeedDefsContentModeUnspecified",
+      "app.bsky.feed.defs#contentModeVideo": "appBskyFeedDefsContentModeVideo"
+    },
+    "Bluesky.AppBskyFeedDefsGeneratorViewMember.TypeValue": {
+      "app.bsky.feed.defs#generatorView": "appBskyFeedDefsGeneratorView"
+    },
+    "Bluesky.AppBskyFeedDefsInteraction.Event": {
+      "app.bsky.feed.defs#clickthroughAuthor": "appBskyFeedDefsClickthroughAuthor",
+      "app.bsky.feed.defs#clickthroughEmbed": "appBskyFeedDefsClickthroughEmbed",
+      "app.bsky.feed.defs#clickthroughItem": "appBskyFeedDefsClickthroughItem",
+      "app.bsky.feed.defs#clickthroughReposter": "appBskyFeedDefsClickthroughReposter",
+      "app.bsky.feed.defs#interactionFollow": "appBskyFeedDefsInteractionFollow",
+      "app.bsky.feed.defs#interactionLike": "appBskyFeedDefsInteractionLike",
+      "app.bsky.feed.defs#interactionQuote": "appBskyFeedDefsInteractionQuote",
+      "app.bsky.feed.defs#interactionReply": "appBskyFeedDefsInteractionReply",
+      "app.bsky.feed.defs#interactionRepost": "appBskyFeedDefsInteractionRepost",
+      "app.bsky.feed.defs#interactionSeen": "appBskyFeedDefsInteractionSeen",
+      "app.bsky.feed.defs#interactionShare": "appBskyFeedDefsInteractionShare",
+      "app.bsky.feed.defs#interactionUnspecced": "appBskyFeedDefsInteractionUnspecced",
+      "app.bsky.feed.defs#requestLess": "appBskyFeedDefsRequestLess",
+      "app.bsky.feed.defs#requestMore": "appBskyFeedDefsRequestMore"
+    },
+    "Bluesky.AppBskyFeedDefsInteraction.ViewContext": {
+      "feed": "feed",
+      "thread": "thread"
+    },
+    "Bluesky.AppBskyFeedDefsNotFoundPost.NotFound": {
+      "true": "true"
+    },
+    "Bluesky.AppBskyFeedDefsNotFoundPost.TypeValue": {
+      "app.bsky.feed.defs#notFoundPost": "appBskyFeedDefsNotFoundPost"
+    },
+    "Bluesky.AppBskyFeedDefsPostView.Embed": {
+      "app.bsky.embed.external.view.member": "appBskyEmbedExternalViewMember",
+      "app.bsky.embed.gallery.view": "appBskyEmbedGalleryView",
+      "app.bsky.embed.images.view": "appBskyEmbedImagesView",
+      "app.bsky.embed.record.view.member": "appBskyEmbedRecordViewMember",
+      "app.bsky.embed.recordWithMedia.view": "appBskyEmbedRecordWithMediaView",
+      "app.bsky.embed.video.view": "appBskyEmbedVideoView"
+    },
+    "Bluesky.AppBskyFeedDefsPostViewMember.Embed": {
+      "app.bsky.embed.external.view.member": "appBskyEmbedExternalViewMember",
+      "app.bsky.embed.gallery.view": "appBskyEmbedGalleryView",
+      "app.bsky.embed.images.view": "appBskyEmbedImagesView",
+      "app.bsky.embed.record.view.member": "appBskyEmbedRecordViewMember",
+      "app.bsky.embed.recordWithMedia.view": "appBskyEmbedRecordWithMediaView",
+      "app.bsky.embed.video.view": "appBskyEmbedVideoView"
+    },
+    "Bluesky.AppBskyFeedDefsPostViewMember.TypeValue": {
+      "app.bsky.feed.defs#postView": "appBskyFeedDefsPostView"
+    },
+    "Bluesky.AppBskyFeedDefsReasonPin.TypeValue": {
+      "app.bsky.feed.defs#reasonPin": "appBskyFeedDefsReasonPin"
+    },
+    "Bluesky.AppBskyFeedDefsReasonRepost.TypeValue": {
+      "app.bsky.feed.defs#reasonRepost": "appBskyFeedDefsReasonRepost"
+    },
+    "Bluesky.AppBskyFeedDefsReplyRef.Parent": {
+      "app.bsky.feed.defs.blockedPost": "appBskyFeedDefsBlockedPost",
+      "app.bsky.feed.defs.notFoundPost": "appBskyFeedDefsNotFoundPost",
+      "app.bsky.feed.defs.postView.member": "appBskyFeedDefsPostViewMember"
+    },
+    "Bluesky.AppBskyFeedDefsReplyRef.Root": {
+      "app.bsky.feed.defs.blockedPost": "appBskyFeedDefsBlockedPost",
+      "app.bsky.feed.defs.notFoundPost": "appBskyFeedDefsNotFoundPost",
+      "app.bsky.feed.defs.postView.member": "appBskyFeedDefsPostViewMember"
+    },
+    "Bluesky.AppBskyFeedDefsSkeletonFeedPost.Reason": {
+      "app.bsky.feed.defs.skeletonReasonPin": "appBskyFeedDefsSkeletonReasonPin",
+      "app.bsky.feed.defs.skeletonReasonRepost": "appBskyFeedDefsSkeletonReasonRepost"
+    },
+    "Bluesky.AppBskyFeedDefsSkeletonReasonPin.TypeValue": {
+      "app.bsky.feed.defs#skeletonReasonPin": "appBskyFeedDefsSkeletonReasonPin"
+    },
+    "Bluesky.AppBskyFeedDefsSkeletonReasonRepost.TypeValue": {
+      "app.bsky.feed.defs#skeletonReasonRepost": "appBskyFeedDefsSkeletonReasonRepost"
+    },
+    "Bluesky.AppBskyFeedDefsThreadViewPost.Parent": {
+      "app.bsky.feed.defs.blockedPost": "appBskyFeedDefsBlockedPost",
+      "app.bsky.feed.defs.notFoundPost": "appBskyFeedDefsNotFoundPost",
+      "app.bsky.feed.defs.threadViewPost": "appBskyFeedDefsThreadViewPost"
+    },
+    "Bluesky.AppBskyFeedDefsThreadViewPost.Replies": {
+      "app.bsky.feed.defs.blockedPost": "appBskyFeedDefsBlockedPost",
+      "app.bsky.feed.defs.notFoundPost": "appBskyFeedDefsNotFoundPost",
+      "app.bsky.feed.defs.threadViewPost": "appBskyFeedDefsThreadViewPost"
+    },
+    "Bluesky.AppBskyFeedDefsThreadViewPost.TypeValue": {
+      "app.bsky.feed.defs#threadViewPost": "appBskyFeedDefsThreadViewPost"
+    },
+    "Bluesky.AppBskyFeedPost.Embed": {
+      "app.bsky.embed.external": "appBskyEmbedExternal",
+      "app.bsky.embed.gallery": "appBskyEmbedGallery",
+      "app.bsky.embed.images": "appBskyEmbedImages",
+      "app.bsky.embed.record.member": "appBskyEmbedRecordMember",
+      "app.bsky.embed.recordWithMedia": "appBskyEmbedRecordWithMedia",
+      "app.bsky.embed.video": "appBskyEmbedVideo"
+    },
+    "Bluesky.AppBskyFeedPost.TypeValue": {
+      "app.bsky.feed.post": "appBskyFeedPost"
+    },
+    "Bluesky.AppBskyFeedPostgateDisableRule.TypeValue": {
+      "app.bsky.feed.postgate#disableRule": "appBskyFeedPostgateDisableRule"
+    },
+    "Bluesky.AppBskyFeedThreadgateFollowerRule.TypeValue": {
+      "app.bsky.feed.threadgate#followerRule": "appBskyFeedThreadgateFollowerRule"
+    },
+    "Bluesky.AppBskyFeedThreadgateFollowingRule.TypeValue": {
+      "app.bsky.feed.threadgate#followingRule": "appBskyFeedThreadgateFollowingRule"
+    },
+    "Bluesky.AppBskyFeedThreadgateListRule.TypeValue": {
+      "app.bsky.feed.threadgate#listRule": "appBskyFeedThreadgateListRule"
+    },
+    "Bluesky.AppBskyFeedThreadgateMentionRule.TypeValue": {
+      "app.bsky.feed.threadgate#mentionRule": "appBskyFeedThreadgateMentionRule"
+    },
+    "Bluesky.AppBskyGraphDefsListView.Purpose": {
+      "app.bsky.graph.defs#curatelist": "appBskyGraphDefsCuratelist",
+      "app.bsky.graph.defs#modlist": "appBskyGraphDefsModlist",
+      "app.bsky.graph.defs#referencelist": "appBskyGraphDefsReferencelist"
+    },
+    "Bluesky.AppBskyGraphDefsListViewBasic.Purpose": {
+      "app.bsky.graph.defs#curatelist": "appBskyGraphDefsCuratelist",
+      "app.bsky.graph.defs#modlist": "appBskyGraphDefsModlist",
+      "app.bsky.graph.defs#referencelist": "appBskyGraphDefsReferencelist"
+    },
+    "Bluesky.AppBskyGraphDefsListViewMember.Purpose": {
+      "app.bsky.graph.defs#curatelist": "appBskyGraphDefsCuratelist",
+      "app.bsky.graph.defs#modlist": "appBskyGraphDefsModlist",
+      "app.bsky.graph.defs#referencelist": "appBskyGraphDefsReferencelist"
+    },
+    "Bluesky.AppBskyGraphDefsListViewMember.TypeValue": {
+      "app.bsky.graph.defs#listView": "appBskyGraphDefsListView"
+    },
+    "Bluesky.AppBskyGraphDefsNotFoundActor.NotFound": {
+      "true": "true"
+    },
+    "Bluesky.AppBskyGraphDefsNotFoundActor.TypeValue": {
+      "app.bsky.graph.defs#notFoundActor": "appBskyGraphDefsNotFoundActor"
+    },
+    "Bluesky.AppBskyGraphDefsRelationship.TypeValue": {
+      "app.bsky.graph.defs#relationship": "appBskyGraphDefsRelationship"
+    },
+    "Bluesky.AppBskyGraphDefsStarterPackViewBasicMember.TypeValue": {
+      "app.bsky.graph.defs#starterPackViewBasic": "appBskyGraphDefsStarterPackViewBasic"
+    },
+    "Bluesky.AppBskyLabelerDefsLabelerPolicies.LabelValues": {
+      "!hide": "hide",
+      "!no-unauthenticated": "noUnauthenticated",
+      "!warn": "warn",
+      "bot": "bot",
+      "graphic-media": "graphicMedia",
+      "nudity": "nudity",
+      "porn": "porn",
+      "sexual": "sexual"
+    },
+    "Bluesky.AppBskyLabelerDefsLabelerView.TypeValue": {
+      "app.bsky.labeler.defs#labelerView": "appBskyLabelerDefsLabelerView"
+    },
+    "Bluesky.AppBskyLabelerDefsLabelerViewDetailed.ReasonTypes": {
+      "com.atproto.moderation.defs#reasonAppeal": "comAtprotoModerationDefsReasonAppeal",
+      "com.atproto.moderation.defs#reasonMisleading": "comAtprotoModerationDefsReasonMisleading",
+      "com.atproto.moderation.defs#reasonOther": "comAtprotoModerationDefsReasonOther",
+      "com.atproto.moderation.defs#reasonRude": "comAtprotoModerationDefsReasonRude",
+      "com.atproto.moderation.defs#reasonSexual": "comAtprotoModerationDefsReasonSexual",
+      "com.atproto.moderation.defs#reasonSpam": "comAtprotoModerationDefsReasonSpam",
+      "com.atproto.moderation.defs#reasonViolation": "comAtprotoModerationDefsReasonViolation",
+      "tools.ozone.report.defs#reasonAppeal": "toolsOzoneReportDefsReasonAppeal",
+      "tools.ozone.report.defs#reasonChildSafetyCSAM": "toolsOzoneReportDefsReasonChildSafetyCsam",
+      "tools.ozone.report.defs#reasonChildSafetyGroom": "toolsOzoneReportDefsReasonChildSafetyGroom",
+      "tools.ozone.report.defs#reasonChildSafetyHarassment": "toolsOzoneReportDefsReasonChildSafetyHarassment",
+      "tools.ozone.report.defs#reasonChildSafetyOther": "toolsOzoneReportDefsReasonChildSafetyOther",
+      "tools.ozone.report.defs#reasonChildSafetyPrivacy": "toolsOzoneReportDefsReasonChildSafetyPrivacy",
+      "tools.ozone.report.defs#reasonHarassmentDoxxing": "toolsOzoneReportDefsReasonHarassmentDoxxing",
+      "tools.ozone.report.defs#reasonHarassmentHateSpeech": "toolsOzoneReportDefsReasonHarassmentHateSpeech",
+      "tools.ozone.report.defs#reasonHarassmentOther": "toolsOzoneReportDefsReasonHarassmentOther",
+      "tools.ozone.report.defs#reasonHarassmentTargeted": "toolsOzoneReportDefsReasonHarassmentTargeted",
+      "tools.ozone.report.defs#reasonHarassmentTroll": "toolsOzoneReportDefsReasonHarassmentTroll",
+      "tools.ozone.report.defs#reasonMisleadingBot": "toolsOzoneReportDefsReasonMisleadingBot",
+      "tools.ozone.report.defs#reasonMisleadingElections": "toolsOzoneReportDefsReasonMisleadingElections",
+      "tools.ozone.report.defs#reasonMisleadingImpersonation": "toolsOzoneReportDefsReasonMisleadingImpersonation",
+      "tools.ozone.report.defs#reasonMisleadingOther": "toolsOzoneReportDefsReasonMisleadingOther",
+      "tools.ozone.report.defs#reasonMisleadingScam": "toolsOzoneReportDefsReasonMisleadingScam",
+      "tools.ozone.report.defs#reasonMisleadingSpam": "toolsOzoneReportDefsReasonMisleadingSpam",
+      "tools.ozone.report.defs#reasonOther": "toolsOzoneReportDefsReasonOther",
+      "tools.ozone.report.defs#reasonRuleBanEvasion": "toolsOzoneReportDefsReasonRuleBanEvasion",
+      "tools.ozone.report.defs#reasonRuleOther": "toolsOzoneReportDefsReasonRuleOther",
+      "tools.ozone.report.defs#reasonRuleProhibitedSales": "toolsOzoneReportDefsReasonRuleProhibitedSales",
+      "tools.ozone.report.defs#reasonRuleSiteSecurity": "toolsOzoneReportDefsReasonRuleSiteSecurity",
+      "tools.ozone.report.defs#reasonSelfHarmContent": "toolsOzoneReportDefsReasonSelfHarmContent",
+      "tools.ozone.report.defs#reasonSelfHarmED": "toolsOzoneReportDefsReasonSelfHarmEd",
+      "tools.ozone.report.defs#reasonSelfHarmOther": "toolsOzoneReportDefsReasonSelfHarmOther",
+      "tools.ozone.report.defs#reasonSelfHarmStunts": "toolsOzoneReportDefsReasonSelfHarmStunts",
+      "tools.ozone.report.defs#reasonSelfHarmSubstances": "toolsOzoneReportDefsReasonSelfHarmSubstances",
+      "tools.ozone.report.defs#reasonSexualAbuseContent": "toolsOzoneReportDefsReasonSexualAbuseContent",
+      "tools.ozone.report.defs#reasonSexualAnimal": "toolsOzoneReportDefsReasonSexualAnimal",
+      "tools.ozone.report.defs#reasonSexualDeepfake": "toolsOzoneReportDefsReasonSexualDeepfake",
+      "tools.ozone.report.defs#reasonSexualNCII": "toolsOzoneReportDefsReasonSexualNcii",
+      "tools.ozone.report.defs#reasonSexualOther": "toolsOzoneReportDefsReasonSexualOther",
+      "tools.ozone.report.defs#reasonSexualUnlabeled": "toolsOzoneReportDefsReasonSexualUnlabeled",
+      "tools.ozone.report.defs#reasonViolenceAnimal": "toolsOzoneReportDefsReasonViolenceAnimal",
+      "tools.ozone.report.defs#reasonViolenceExtremistContent": "toolsOzoneReportDefsReasonViolenceExtremistContent",
+      "tools.ozone.report.defs#reasonViolenceGlorification": "toolsOzoneReportDefsReasonViolenceGlorification",
+      "tools.ozone.report.defs#reasonViolenceGraphicContent": "toolsOzoneReportDefsReasonViolenceGraphicContent",
+      "tools.ozone.report.defs#reasonViolenceOther": "toolsOzoneReportDefsReasonViolenceOther",
+      "tools.ozone.report.defs#reasonViolenceThreats": "toolsOzoneReportDefsReasonViolenceThreats",
+      "tools.ozone.report.defs#reasonViolenceTrafficking": "toolsOzoneReportDefsReasonViolenceTrafficking"
+    },
+    "Bluesky.AppBskyLabelerDefsLabelerViewDetailed.SubjectTypes": {
+      "account": "account",
+      "chat": "chat",
+      "record": "record"
+    },
+    "Bluesky.AppBskyLabelerDefsLabelerViewDetailed.TypeValue": {
+      "app.bsky.labeler.defs#labelerViewDetailed": "appBskyLabelerDefsLabelerViewDetailed"
+    },
+    "Bluesky.AppBskyNotificationDefsChatPreference.Include": {
+      "accepted": "accepted",
+      "all": "all"
+    },
+    "Bluesky.AppBskyNotificationDefsFilterablePreference.Include": {
+      "all": "all",
+      "follows": "follows"
+    },
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsContactMatchNotification.TypeValue": {
+      "app.bsky.notification.getGroupedNotifications#contactMatchNotification": "appBskyNotificationGetGroupedNotificationsContactMatchNotification"
+    },
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsFollowBackNotification.TypeValue": {
+      "app.bsky.notification.getGroupedNotifications#followBackNotification": "appBskyNotificationGetGroupedNotificationsFollowBackNotification"
+    },
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsFollowGroup.TypeValue": {
+      "app.bsky.notification.getGroupedNotifications#followGroup": "appBskyNotificationGetGroupedNotificationsFollowGroup"
+    },
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsGeneratorLikeGroup.TypeValue": {
+      "app.bsky.notification.getGroupedNotifications#generatorLikeGroup": "appBskyNotificationGetGroupedNotificationsGeneratorLikeGroup"
+    },
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsGroup.Kind": {
+      "app.bsky.notification.getGroupedNotifications.contactMatchNotification": "appBskyNotificationGetGroupedNotificationsContactMatchNotification",
+      "app.bsky.notification.getGroupedNotifications.followBackNotification": "appBskyNotificationGetGroupedNotificationsFollowBackNotification",
+      "app.bsky.notification.getGroupedNotifications.followGroup": "appBskyNotificationGetGroupedNotificationsFollowGroup",
+      "app.bsky.notification.getGroupedNotifications.generatorLikeGroup": "appBskyNotificationGetGroupedNotificationsGeneratorLikeGroup",
+      "app.bsky.notification.getGroupedNotifications.likeGroup": "appBskyNotificationGetGroupedNotificationsLikeGroup",
+      "app.bsky.notification.getGroupedNotifications.likeViaRepostGroup": "appBskyNotificationGetGroupedNotificationsLikeViaRepostGroup",
+      "app.bsky.notification.getGroupedNotifications.mentionNotification": "appBskyNotificationGetGroupedNotificationsMentionNotification",
+      "app.bsky.notification.getGroupedNotifications.multiPostLikeGroup": "appBskyNotificationGetGroupedNotificationsMultiPostLikeGroup",
+      "app.bsky.notification.getGroupedNotifications.multiPostLikeViaRepostGroup": "appBskyNotificationGetGroupedNotificationsMultiPostLikeViaRepostGroup",
+      "app.bsky.notification.getGroupedNotifications.multiPostRepostGroup": "appBskyNotificationGetGroupedNotificationsMultiPostRepostGroup",
+      "app.bsky.notification.getGroupedNotifications.multiPostRepostViaRepostGroup": "appBskyNotificationGetGroupedNotificationsMultiPostRepostViaRepostGroup",
+      "app.bsky.notification.getGroupedNotifications.quoteNotification": "appBskyNotificationGetGroupedNotificationsQuoteNotification",
+      "app.bsky.notification.getGroupedNotifications.replyNotification": "appBskyNotificationGetGroupedNotificationsReplyNotification",
+      "app.bsky.notification.getGroupedNotifications.repostGroup": "appBskyNotificationGetGroupedNotificationsRepostGroup",
+      "app.bsky.notification.getGroupedNotifications.repostViaRepostGroup": "appBskyNotificationGetGroupedNotificationsRepostViaRepostGroup",
+      "app.bsky.notification.getGroupedNotifications.starterPackJoinedNotification": "appBskyNotificationGetGroupedNotificationsStarterPackJoinedNotification",
+      "app.bsky.notification.getGroupedNotifications.subscribedPostGroup": "appBskyNotificationGetGroupedNotificationsSubscribedPostGroup",
+      "app.bsky.notification.getGroupedNotifications.unverifiedNotification": "appBskyNotificationGetGroupedNotificationsUnverifiedNotification",
+      "app.bsky.notification.getGroupedNotifications.verifiedNotification": "appBskyNotificationGetGroupedNotificationsVerifiedNotification"
+    },
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsLikeGroup.TypeValue": {
+      "app.bsky.notification.getGroupedNotifications#likeGroup": "appBskyNotificationGetGroupedNotificationsLikeGroup"
+    },
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsLikeViaRepostGroup.TypeValue": {
+      "app.bsky.notification.getGroupedNotifications#likeViaRepostGroup": "appBskyNotificationGetGroupedNotificationsLikeViaRepostGroup"
+    },
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsMentionNotification.TypeValue": {
+      "app.bsky.notification.getGroupedNotifications#mentionNotification": "appBskyNotificationGetGroupedNotificationsMentionNotification"
+    },
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsMultiPostLikeGroup.TypeValue": {
+      "app.bsky.notification.getGroupedNotifications#multiPostLikeGroup": "appBskyNotificationGetGroupedNotificationsMultiPostLikeGroup"
+    },
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsMultiPostLikeViaRepostGroup.TypeValue": {
+      "app.bsky.notification.getGroupedNotifications#multiPostLikeViaRepostGroup": "appBskyNotificationGetGroupedNotificationsMultiPostLikeViaRepostGroup"
+    },
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsMultiPostRepostGroup.TypeValue": {
+      "app.bsky.notification.getGroupedNotifications#multiPostRepostGroup": "appBskyNotificationGetGroupedNotificationsMultiPostRepostGroup"
+    },
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsMultiPostRepostViaRepostGroup.TypeValue": {
+      "app.bsky.notification.getGroupedNotifications#multiPostRepostViaRepostGroup": "appBskyNotificationGetGroupedNotificationsMultiPostRepostViaRepostGroup"
+    },
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsQuoteNotification.TypeValue": {
+      "app.bsky.notification.getGroupedNotifications#quoteNotification": "appBskyNotificationGetGroupedNotificationsQuoteNotification"
+    },
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsReplyNotification.TypeValue": {
+      "app.bsky.notification.getGroupedNotifications#replyNotification": "appBskyNotificationGetGroupedNotificationsReplyNotification"
+    },
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsRepostGroup.TypeValue": {
+      "app.bsky.notification.getGroupedNotifications#repostGroup": "appBskyNotificationGetGroupedNotificationsRepostGroup"
+    },
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsRepostViaRepostGroup.TypeValue": {
+      "app.bsky.notification.getGroupedNotifications#repostViaRepostGroup": "appBskyNotificationGetGroupedNotificationsRepostViaRepostGroup"
+    },
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsStarterPackJoinedNotification.TypeValue": {
+      "app.bsky.notification.getGroupedNotifications#starterPackJoinedNotification": "appBskyNotificationGetGroupedNotificationsStarterPackJoinedNotification"
+    },
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsSubscribedPostGroup.TypeValue": {
+      "app.bsky.notification.getGroupedNotifications#subscribedPostGroup": "appBskyNotificationGetGroupedNotificationsSubscribedPostGroup"
+    },
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsUnverifiedNotification.TypeValue": {
+      "app.bsky.notification.getGroupedNotifications#unverifiedNotification": "appBskyNotificationGetGroupedNotificationsUnverifiedNotification"
+    },
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsVerifiedNotification.TypeValue": {
+      "app.bsky.notification.getGroupedNotifications#verifiedNotification": "appBskyNotificationGetGroupedNotificationsVerifiedNotification"
+    },
+    "Bluesky.AppBskyNotificationListNotificationsNotification.Reason": {
+      "contact-match": "contactMatch",
+      "follow": "follow",
+      "like": "like",
+      "like-via-repost": "likeViaRepost",
+      "mention": "mention",
+      "quote": "quote",
+      "reply": "reply",
+      "repost": "repost",
+      "repost-via-repost": "repostViaRepost",
+      "starterpack-joined": "starterpackJoined",
+      "subscribed-post": "subscribedPost",
+      "unverified": "unverified",
+      "verified": "verified"
+    },
+    "Bluesky.AppBskyRichtextFacet.Features": {
+      "app.bsky.richtext.facet.link": "appBskyRichtextFacetLink",
+      "app.bsky.richtext.facet.mention": "appBskyRichtextFacetMention",
+      "app.bsky.richtext.facet.tag": "appBskyRichtextFacetTag"
+    },
+    "Bluesky.AppBskyRichtextFacetLink.TypeValue": {
+      "app.bsky.richtext.facet#link": "appBskyRichtextFacetLink"
+    },
+    "Bluesky.AppBskyRichtextFacetMention.TypeValue": {
+      "app.bsky.richtext.facet#mention": "appBskyRichtextFacetMention"
+    },
+    "Bluesky.AppBskyRichtextFacetTag.TypeValue": {
+      "app.bsky.richtext.facet#tag": "appBskyRichtextFacetTag"
+    },
+    "Bluesky.AppBskyUnspeccedDefsAgeAssuranceState.Status": {
+      "assured": "assured",
+      "blocked": "blocked",
+      "pending": "pending",
+      "unknown": "unknown"
+    },
+    "Bluesky.AppBskyUnspeccedDefsThreadItemBlocked.TypeValue": {
+      "app.bsky.unspecced.defs#threadItemBlocked": "appBskyUnspeccedDefsThreadItemBlocked"
+    },
+    "Bluesky.AppBskyUnspeccedDefsThreadItemNoUnauthenticated.TypeValue": {
+      "app.bsky.unspecced.defs#threadItemNoUnauthenticated": "appBskyUnspeccedDefsThreadItemNoUnauthenticated"
+    },
+    "Bluesky.AppBskyUnspeccedDefsThreadItemNotFound.TypeValue": {
+      "app.bsky.unspecced.defs#threadItemNotFound": "appBskyUnspeccedDefsThreadItemNotFound"
+    },
+    "Bluesky.AppBskyUnspeccedDefsThreadItemPost.TypeValue": {
+      "app.bsky.unspecced.defs#threadItemPost": "appBskyUnspeccedDefsThreadItemPost"
+    },
+    "Bluesky.AppBskyUnspeccedGetAtmosphereRecommendationsItem.View": {
+      "app.bsky.embed.external.viewArticle.member": "appBskyEmbedExternalViewArticleMember",
+      "app.bsky.embed.external.viewArticlePublication.member": "appBskyEmbedExternalViewArticlePublicationMember",
+      "app.bsky.embed.external.viewGallery.member": "appBskyEmbedExternalViewGalleryMember"
+    },
+    "Bluesky.AppBskyUnspeccedGetAtmosphereRecommendedActivityItem.View": {
+      "app.bsky.embed.external.viewArticle.member": "appBskyEmbedExternalViewArticleMember",
+      "app.bsky.embed.external.viewGallery.member": "appBskyEmbedExternalViewGalleryMember"
+    },
+    "Bluesky.AppBskyUnspeccedGetAtmosphereRecordViewsRecordView.View": {
+      "app.bsky.embed.external.viewArticle.member": "appBskyEmbedExternalViewArticleMember",
+      "app.bsky.embed.external.viewArticlePublication.member": "appBskyEmbedExternalViewArticlePublicationMember",
+      "app.bsky.embed.external.viewGallery.member": "appBskyEmbedExternalViewGalleryMember",
+      "app.bsky.embed.external.viewLivestream.member": "appBskyEmbedExternalViewLivestreamMember"
+    },
+    "Bluesky.AppBskyUnspeccedGetAtmosphereTimelineV2ActivityActorGroup.TypeValue": {
+      "app.bsky.unspecced.getAtmosphereTimelineV2#activityActorGroup": "appBskyUnspeccedGetAtmosphereTimelineV2ActivityActorGroup"
+    },
+    "Bluesky.AppBskyUnspeccedGetAtmosphereTimelineV2ActivityItem.TypeValue": {
+      "app.bsky.unspecced.getAtmosphereTimelineV2#activityItem": "appBskyUnspeccedGetAtmosphereTimelineV2ActivityItem"
+    },
+    "Bluesky.AppBskyUnspeccedGetAtmosphereTimelineV2ActivitySubject.View": {
+      "app.bsky.embed.external.viewArticle.member": "appBskyEmbedExternalViewArticleMember",
+      "app.bsky.embed.external.viewArticlePublication.member": "appBskyEmbedExternalViewArticlePublicationMember",
+      "app.bsky.embed.external.viewGallery.member": "appBskyEmbedExternalViewGalleryMember",
+      "app.bsky.embed.external.viewLivestream.member": "appBskyEmbedExternalViewLivestreamMember"
+    },
+    "Bluesky.AppBskyUnspeccedGetAtmosphereTimelineV2ActivitySubjectGroup.TypeValue": {
+      "app.bsky.unspecced.getAtmosphereTimelineV2#activitySubjectGroup": "appBskyUnspeccedGetAtmosphereTimelineV2ActivitySubjectGroup"
+    },
+    "Bluesky.AppBskyUnspeccedGetPostThreadV2ThreadItem.Value": {
+      "app.bsky.unspecced.defs.threadItemBlocked": "appBskyUnspeccedDefsThreadItemBlocked",
+      "app.bsky.unspecced.defs.threadItemNoUnauthenticated": "appBskyUnspeccedDefsThreadItemNoUnauthenticated",
+      "app.bsky.unspecced.defs.threadItemNotFound": "appBskyUnspeccedDefsThreadItemNotFound",
+      "app.bsky.unspecced.defs.threadItemPost": "appBskyUnspeccedDefsThreadItemPost"
+    },
+    "Bluesky.AppBskyUnspeccedGetTaggedSuggestionsSuggestion.SubjectType": {
+      "actor": "actor",
+      "feed": "feed"
+    },
+    "Bluesky.AppBskyVideoDefsJobStatus.FailureCode": {
+      "encoding_failure": "encodingFailure",
+      "generic_failure": "genericFailure",
+      "pds_upload_failure": "pdsUploadFailure",
+      "pds_upload_unsupported_blob_size": "pdsUploadUnsupportedBlobSize",
+      "validation_failure": "validationFailure"
+    },
+    "Bluesky.AppBskyVideoDefsJobStatus.State": {
+      "JOB_STATE_COMPLETED": "jobStateCompleted",
+      "JOB_STATE_CREATED": "jobStateCreated",
+      "JOB_STATE_ENCODED": "jobStateEncoded",
+      "JOB_STATE_ENCODING": "jobStateEncoding",
+      "JOB_STATE_FAILED": "jobStateFailed",
+      "JOB_STATE_SCANNED": "jobStateScanned",
+      "JOB_STATE_SCANNING": "jobStateScanning",
+      "JOB_STATE_UPLOADED": "jobStateUploaded",
+      "JOB_STATE_UPLOADING": "jobStateUploading"
+    },
+    "Bluesky.Blob.TypeValue": {
+      "blob": "blob"
+    },
+    "Bluesky.ChatBskyActorDefsDirectConvoMember.TypeValue": {
+      "chat.bsky.actor.defs#directConvoMember": "chatBskyActorDefsDirectConvoMember"
+    },
+    "Bluesky.ChatBskyActorDefsGroupConvoMember.Role": {
+      "owner": "owner",
+      "standard": "standard"
+    },
+    "Bluesky.ChatBskyActorDefsGroupConvoMember.TypeValue": {
+      "chat.bsky.actor.defs#groupConvoMember": "chatBskyActorDefsGroupConvoMember"
+    },
+    "Bluesky.ChatBskyActorDefsPastGroupConvoMember.TypeValue": {
+      "chat.bsky.actor.defs#pastGroupConvoMember": "chatBskyActorDefsPastGroupConvoMember"
+    },
+    "Bluesky.ChatBskyActorDefsProfileViewBasic.Kind": {
+      "chat.bsky.actor.defs.directConvoMember": "chatBskyActorDefsDirectConvoMember",
+      "chat.bsky.actor.defs.groupConvoMember": "chatBskyActorDefsGroupConvoMember",
+      "chat.bsky.actor.defs.pastGroupConvoMember": "chatBskyActorDefsPastGroupConvoMember"
+    },
+    "Bluesky.ChatBskyConvoDefsConvoRef.TypeValue": {
+      "chat.bsky.convo.defs#convoRef": "chatBskyConvoDefsConvoRef"
+    },
+    "Bluesky.ChatBskyConvoDefsConvoView.Kind": {
+      "chat.bsky.convo.defs.directConvo": "chatBskyConvoDefsDirectConvo",
+      "chat.bsky.convo.defs.groupConvo": "chatBskyConvoDefsGroupConvo"
+    },
+    "Bluesky.ChatBskyConvoDefsConvoView.LastMessage": {
+      "chat.bsky.convo.defs.deletedMessageView.member": "chatBskyConvoDefsDeletedMessageViewMember",
+      "chat.bsky.convo.defs.messageView.member": "chatBskyConvoDefsMessageViewMember",
+      "chat.bsky.convo.defs.systemMessageView.member": "chatBskyConvoDefsSystemMessageViewMember"
+    },
+    "Bluesky.ChatBskyConvoDefsConvoView.Status": {
+      "accepted": "accepted",
+      "request": "request"
+    },
+    "Bluesky.ChatBskyConvoDefsConvoViewMember.Kind": {
+      "chat.bsky.convo.defs.directConvo": "chatBskyConvoDefsDirectConvo",
+      "chat.bsky.convo.defs.groupConvo": "chatBskyConvoDefsGroupConvo"
+    },
+    "Bluesky.ChatBskyConvoDefsConvoViewMember.LastMessage": {
+      "chat.bsky.convo.defs.deletedMessageView.member": "chatBskyConvoDefsDeletedMessageViewMember",
+      "chat.bsky.convo.defs.messageView.member": "chatBskyConvoDefsMessageViewMember",
+      "chat.bsky.convo.defs.systemMessageView.member": "chatBskyConvoDefsSystemMessageViewMember"
+    },
+    "Bluesky.ChatBskyConvoDefsConvoViewMember.Status": {
+      "accepted": "accepted",
+      "request": "request"
+    },
+    "Bluesky.ChatBskyConvoDefsConvoViewMember.TypeValue": {
+      "chat.bsky.convo.defs#convoView": "chatBskyConvoDefsConvoView"
+    },
+    "Bluesky.ChatBskyConvoDefsDeletedMessageViewMember.TypeValue": {
+      "chat.bsky.convo.defs#deletedMessageView": "chatBskyConvoDefsDeletedMessageView"
+    },
+    "Bluesky.ChatBskyConvoDefsDirectConvo.TypeValue": {
+      "chat.bsky.convo.defs#directConvo": "chatBskyConvoDefsDirectConvo"
+    },
+    "Bluesky.ChatBskyConvoDefsGroupConvo.LockStatus": {
+      "locked": "locked",
+      "locked-permanently": "lockedPermanently",
+      "unlocked": "unlocked"
+    },
+    "Bluesky.ChatBskyConvoDefsGroupConvo.TypeValue": {
+      "chat.bsky.convo.defs#groupConvo": "chatBskyConvoDefsGroupConvo"
+    },
+    "Bluesky.ChatBskyConvoDefsLogAcceptConvo.TypeValue": {
+      "chat.bsky.convo.defs#logAcceptConvo": "chatBskyConvoDefsLogAcceptConvo"
+    },
+    "Bluesky.ChatBskyConvoDefsLogAddMember.TypeValue": {
+      "chat.bsky.convo.defs#logAddMember": "chatBskyConvoDefsLogAddMember"
+    },
+    "Bluesky.ChatBskyConvoDefsLogAddReaction.Message": {
+      "chat.bsky.convo.defs.deletedMessageView.member": "chatBskyConvoDefsDeletedMessageViewMember",
+      "chat.bsky.convo.defs.messageView.member": "chatBskyConvoDefsMessageViewMember"
+    },
+    "Bluesky.ChatBskyConvoDefsLogAddReaction.TypeValue": {
+      "chat.bsky.convo.defs#logAddReaction": "chatBskyConvoDefsLogAddReaction"
+    },
+    "Bluesky.ChatBskyConvoDefsLogApproveJoinRequest.TypeValue": {
+      "chat.bsky.convo.defs#logApproveJoinRequest": "chatBskyConvoDefsLogApproveJoinRequest"
+    },
+    "Bluesky.ChatBskyConvoDefsLogBeginConvo.TypeValue": {
+      "chat.bsky.convo.defs#logBeginConvo": "chatBskyConvoDefsLogBeginConvo"
+    },
+    "Bluesky.ChatBskyConvoDefsLogCreateJoinLink.TypeValue": {
+      "chat.bsky.convo.defs#logCreateJoinLink": "chatBskyConvoDefsLogCreateJoinLink"
+    },
+    "Bluesky.ChatBskyConvoDefsLogCreateMessage.Message": {
+      "chat.bsky.convo.defs.deletedMessageView.member": "chatBskyConvoDefsDeletedMessageViewMember",
+      "chat.bsky.convo.defs.messageView.member": "chatBskyConvoDefsMessageViewMember"
+    },
+    "Bluesky.ChatBskyConvoDefsLogCreateMessage.TypeValue": {
+      "chat.bsky.convo.defs#logCreateMessage": "chatBskyConvoDefsLogCreateMessage"
+    },
+    "Bluesky.ChatBskyConvoDefsLogDeleteMessage.Message": {
+      "chat.bsky.convo.defs.deletedMessageView.member": "chatBskyConvoDefsDeletedMessageViewMember",
+      "chat.bsky.convo.defs.messageView.member": "chatBskyConvoDefsMessageViewMember"
+    },
+    "Bluesky.ChatBskyConvoDefsLogDeleteMessage.TypeValue": {
+      "chat.bsky.convo.defs#logDeleteMessage": "chatBskyConvoDefsLogDeleteMessage"
+    },
+    "Bluesky.ChatBskyConvoDefsLogDisableJoinLink.TypeValue": {
+      "chat.bsky.convo.defs#logDisableJoinLink": "chatBskyConvoDefsLogDisableJoinLink"
+    },
+    "Bluesky.ChatBskyConvoDefsLogEditGroup.TypeValue": {
+      "chat.bsky.convo.defs#logEditGroup": "chatBskyConvoDefsLogEditGroup"
+    },
+    "Bluesky.ChatBskyConvoDefsLogEditJoinLink.TypeValue": {
+      "chat.bsky.convo.defs#logEditJoinLink": "chatBskyConvoDefsLogEditJoinLink"
+    },
+    "Bluesky.ChatBskyConvoDefsLogEnableJoinLink.TypeValue": {
+      "chat.bsky.convo.defs#logEnableJoinLink": "chatBskyConvoDefsLogEnableJoinLink"
+    },
+    "Bluesky.ChatBskyConvoDefsLogIncomingJoinRequest.TypeValue": {
+      "chat.bsky.convo.defs#logIncomingJoinRequest": "chatBskyConvoDefsLogIncomingJoinRequest"
+    },
+    "Bluesky.ChatBskyConvoDefsLogLeaveConvo.TypeValue": {
+      "chat.bsky.convo.defs#logLeaveConvo": "chatBskyConvoDefsLogLeaveConvo"
+    },
+    "Bluesky.ChatBskyConvoDefsLogLockConvo.TypeValue": {
+      "chat.bsky.convo.defs#logLockConvo": "chatBskyConvoDefsLogLockConvo"
+    },
+    "Bluesky.ChatBskyConvoDefsLogLockConvoPermanently.TypeValue": {
+      "chat.bsky.convo.defs#logLockConvoPermanently": "chatBskyConvoDefsLogLockConvoPermanently"
+    },
+    "Bluesky.ChatBskyConvoDefsLogMemberJoin.TypeValue": {
+      "chat.bsky.convo.defs#logMemberJoin": "chatBskyConvoDefsLogMemberJoin"
+    },
+    "Bluesky.ChatBskyConvoDefsLogMemberLeave.TypeValue": {
+      "chat.bsky.convo.defs#logMemberLeave": "chatBskyConvoDefsLogMemberLeave"
+    },
+    "Bluesky.ChatBskyConvoDefsLogMuteConvo.TypeValue": {
+      "chat.bsky.convo.defs#logMuteConvo": "chatBskyConvoDefsLogMuteConvo"
+    },
+    "Bluesky.ChatBskyConvoDefsLogOutgoingJoinRequest.TypeValue": {
+      "chat.bsky.convo.defs#logOutgoingJoinRequest": "chatBskyConvoDefsLogOutgoingJoinRequest"
+    },
+    "Bluesky.ChatBskyConvoDefsLogReadConvo.Message": {
+      "chat.bsky.convo.defs.deletedMessageView.member": "chatBskyConvoDefsDeletedMessageViewMember",
+      "chat.bsky.convo.defs.messageView.member": "chatBskyConvoDefsMessageViewMember",
+      "chat.bsky.convo.defs.systemMessageView.member": "chatBskyConvoDefsSystemMessageViewMember"
+    },
+    "Bluesky.ChatBskyConvoDefsLogReadConvo.TypeValue": {
+      "chat.bsky.convo.defs#logReadConvo": "chatBskyConvoDefsLogReadConvo"
+    },
+    "Bluesky.ChatBskyConvoDefsLogReadJoinRequests.TypeValue": {
+      "chat.bsky.convo.defs#logReadJoinRequests": "chatBskyConvoDefsLogReadJoinRequests"
+    },
+    "Bluesky.ChatBskyConvoDefsLogReadMessage.Message": {
+      "chat.bsky.convo.defs.deletedMessageView.member": "chatBskyConvoDefsDeletedMessageViewMember",
+      "chat.bsky.convo.defs.messageView.member": "chatBskyConvoDefsMessageViewMember",
+      "chat.bsky.convo.defs.systemMessageView.member": "chatBskyConvoDefsSystemMessageViewMember"
+    },
+    "Bluesky.ChatBskyConvoDefsLogReadMessage.TypeValue": {
+      "chat.bsky.convo.defs#logReadMessage": "chatBskyConvoDefsLogReadMessage"
+    },
+    "Bluesky.ChatBskyConvoDefsLogRejectJoinRequest.TypeValue": {
+      "chat.bsky.convo.defs#logRejectJoinRequest": "chatBskyConvoDefsLogRejectJoinRequest"
+    },
+    "Bluesky.ChatBskyConvoDefsLogRemoveMember.TypeValue": {
+      "chat.bsky.convo.defs#logRemoveMember": "chatBskyConvoDefsLogRemoveMember"
+    },
+    "Bluesky.ChatBskyConvoDefsLogRemoveReaction.Message": {
+      "chat.bsky.convo.defs.deletedMessageView.member": "chatBskyConvoDefsDeletedMessageViewMember",
+      "chat.bsky.convo.defs.messageView.member": "chatBskyConvoDefsMessageViewMember"
+    },
+    "Bluesky.ChatBskyConvoDefsLogRemoveReaction.TypeValue": {
+      "chat.bsky.convo.defs#logRemoveReaction": "chatBskyConvoDefsLogRemoveReaction"
+    },
+    "Bluesky.ChatBskyConvoDefsLogUnlockConvo.TypeValue": {
+      "chat.bsky.convo.defs#logUnlockConvo": "chatBskyConvoDefsLogUnlockConvo"
+    },
+    "Bluesky.ChatBskyConvoDefsLogUnmuteConvo.TypeValue": {
+      "chat.bsky.convo.defs#logUnmuteConvo": "chatBskyConvoDefsLogUnmuteConvo"
+    },
+    "Bluesky.ChatBskyConvoDefsLogWithdrawIncomingJoinRequest.TypeValue": {
+      "chat.bsky.convo.defs#logWithdrawIncomingJoinRequest": "chatBskyConvoDefsLogWithdrawIncomingJoinRequest"
+    },
+    "Bluesky.ChatBskyConvoDefsLogWithdrawOutgoingJoinRequest.TypeValue": {
+      "chat.bsky.convo.defs#logWithdrawOutgoingJoinRequest": "chatBskyConvoDefsLogWithdrawOutgoingJoinRequest"
+    },
+    "Bluesky.ChatBskyConvoDefsMessageAndReactionView.TypeValue": {
+      "chat.bsky.convo.defs#messageAndReactionView": "chatBskyConvoDefsMessageAndReactionView"
+    },
+    "Bluesky.ChatBskyConvoDefsMessageBeforeUserJoinedGroupView.TypeValue": {
+      "chat.bsky.convo.defs#messageBeforeUserJoinedGroupView": "chatBskyConvoDefsMessageBeforeUserJoinedGroupView"
+    },
+    "Bluesky.ChatBskyConvoDefsMessageInput.Embed": {
+      "app.bsky.embed.record.member": "appBskyEmbedRecordMember",
+      "chat.bsky.embed.joinLink": "chatBskyEmbedJoinLink"
+    },
+    "Bluesky.ChatBskyConvoDefsMessageRef.TypeValue": {
+      "chat.bsky.convo.defs#messageRef": "chatBskyConvoDefsMessageRef"
+    },
+    "Bluesky.ChatBskyConvoDefsMessageView.Embed": {
+      "app.bsky.embed.record.view.member": "appBskyEmbedRecordViewMember",
+      "chat.bsky.embed.joinLink.view": "chatBskyEmbedJoinLinkView"
+    },
+    "Bluesky.ChatBskyConvoDefsMessageView.ReplyTo": {
+      "chat.bsky.convo.defs.deletedMessageView.member": "chatBskyConvoDefsDeletedMessageViewMember",
+      "chat.bsky.convo.defs.messageBeforeUserJoinedGroupView": "chatBskyConvoDefsMessageBeforeUserJoinedGroupView",
+      "chat.bsky.convo.defs.messageView.member": "chatBskyConvoDefsMessageViewMember"
+    },
+    "Bluesky.ChatBskyConvoDefsMessageViewMember.Embed": {
+      "app.bsky.embed.record.view.member": "appBskyEmbedRecordViewMember",
+      "chat.bsky.embed.joinLink.view": "chatBskyEmbedJoinLinkView"
+    },
+    "Bluesky.ChatBskyConvoDefsMessageViewMember.ReplyTo": {
+      "chat.bsky.convo.defs.deletedMessageView.member": "chatBskyConvoDefsDeletedMessageViewMember",
+      "chat.bsky.convo.defs.messageBeforeUserJoinedGroupView": "chatBskyConvoDefsMessageBeforeUserJoinedGroupView",
+      "chat.bsky.convo.defs.messageView.member": "chatBskyConvoDefsMessageViewMember"
+    },
+    "Bluesky.ChatBskyConvoDefsMessageViewMember.TypeValue": {
+      "chat.bsky.convo.defs#messageView": "chatBskyConvoDefsMessageView"
+    },
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataAddMember.Role": {
+      "owner": "owner",
+      "standard": "standard"
+    },
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataAddMember.TypeValue": {
+      "chat.bsky.convo.defs#systemMessageDataAddMember": "chatBskyConvoDefsSystemMessageDataAddMember"
+    },
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataCreateJoinLink.TypeValue": {
+      "chat.bsky.convo.defs#systemMessageDataCreateJoinLink": "chatBskyConvoDefsSystemMessageDataCreateJoinLink"
+    },
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataDisableJoinLink.TypeValue": {
+      "chat.bsky.convo.defs#systemMessageDataDisableJoinLink": "chatBskyConvoDefsSystemMessageDataDisableJoinLink"
+    },
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataEditGroup.TypeValue": {
+      "chat.bsky.convo.defs#systemMessageDataEditGroup": "chatBskyConvoDefsSystemMessageDataEditGroup"
+    },
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataEditJoinLink.TypeValue": {
+      "chat.bsky.convo.defs#systemMessageDataEditJoinLink": "chatBskyConvoDefsSystemMessageDataEditJoinLink"
+    },
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataEnableJoinLink.TypeValue": {
+      "chat.bsky.convo.defs#systemMessageDataEnableJoinLink": "chatBskyConvoDefsSystemMessageDataEnableJoinLink"
+    },
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataLockConvo.TypeValue": {
+      "chat.bsky.convo.defs#systemMessageDataLockConvo": "chatBskyConvoDefsSystemMessageDataLockConvo"
+    },
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataLockConvoPermanently.TypeValue": {
+      "chat.bsky.convo.defs#systemMessageDataLockConvoPermanently": "chatBskyConvoDefsSystemMessageDataLockConvoPermanently"
+    },
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataMemberJoin.Role": {
+      "owner": "owner",
+      "standard": "standard"
+    },
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataMemberJoin.TypeValue": {
+      "chat.bsky.convo.defs#systemMessageDataMemberJoin": "chatBskyConvoDefsSystemMessageDataMemberJoin"
+    },
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataMemberLeave.TypeValue": {
+      "chat.bsky.convo.defs#systemMessageDataMemberLeave": "chatBskyConvoDefsSystemMessageDataMemberLeave"
+    },
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataRemoveMember.TypeValue": {
+      "chat.bsky.convo.defs#systemMessageDataRemoveMember": "chatBskyConvoDefsSystemMessageDataRemoveMember"
+    },
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataUnlockConvo.TypeValue": {
+      "chat.bsky.convo.defs#systemMessageDataUnlockConvo": "chatBskyConvoDefsSystemMessageDataUnlockConvo"
+    },
+    "Bluesky.ChatBskyConvoDefsSystemMessageView.Data": {
+      "chat.bsky.convo.defs.systemMessageDataAddMember": "chatBskyConvoDefsSystemMessageDataAddMember",
+      "chat.bsky.convo.defs.systemMessageDataCreateJoinLink": "chatBskyConvoDefsSystemMessageDataCreateJoinLink",
+      "chat.bsky.convo.defs.systemMessageDataDisableJoinLink": "chatBskyConvoDefsSystemMessageDataDisableJoinLink",
+      "chat.bsky.convo.defs.systemMessageDataEditGroup": "chatBskyConvoDefsSystemMessageDataEditGroup",
+      "chat.bsky.convo.defs.systemMessageDataEditJoinLink": "chatBskyConvoDefsSystemMessageDataEditJoinLink",
+      "chat.bsky.convo.defs.systemMessageDataEnableJoinLink": "chatBskyConvoDefsSystemMessageDataEnableJoinLink",
+      "chat.bsky.convo.defs.systemMessageDataLockConvo": "chatBskyConvoDefsSystemMessageDataLockConvo",
+      "chat.bsky.convo.defs.systemMessageDataLockConvoPermanently": "chatBskyConvoDefsSystemMessageDataLockConvoPermanently",
+      "chat.bsky.convo.defs.systemMessageDataMemberJoin": "chatBskyConvoDefsSystemMessageDataMemberJoin",
+      "chat.bsky.convo.defs.systemMessageDataMemberLeave": "chatBskyConvoDefsSystemMessageDataMemberLeave",
+      "chat.bsky.convo.defs.systemMessageDataRemoveMember": "chatBskyConvoDefsSystemMessageDataRemoveMember",
+      "chat.bsky.convo.defs.systemMessageDataUnlockConvo": "chatBskyConvoDefsSystemMessageDataUnlockConvo"
+    },
+    "Bluesky.ChatBskyConvoDefsSystemMessageViewMember.Data": {
+      "chat.bsky.convo.defs.systemMessageDataAddMember": "chatBskyConvoDefsSystemMessageDataAddMember",
+      "chat.bsky.convo.defs.systemMessageDataCreateJoinLink": "chatBskyConvoDefsSystemMessageDataCreateJoinLink",
+      "chat.bsky.convo.defs.systemMessageDataDisableJoinLink": "chatBskyConvoDefsSystemMessageDataDisableJoinLink",
+      "chat.bsky.convo.defs.systemMessageDataEditGroup": "chatBskyConvoDefsSystemMessageDataEditGroup",
+      "chat.bsky.convo.defs.systemMessageDataEditJoinLink": "chatBskyConvoDefsSystemMessageDataEditJoinLink",
+      "chat.bsky.convo.defs.systemMessageDataEnableJoinLink": "chatBskyConvoDefsSystemMessageDataEnableJoinLink",
+      "chat.bsky.convo.defs.systemMessageDataLockConvo": "chatBskyConvoDefsSystemMessageDataLockConvo",
+      "chat.bsky.convo.defs.systemMessageDataLockConvoPermanently": "chatBskyConvoDefsSystemMessageDataLockConvoPermanently",
+      "chat.bsky.convo.defs.systemMessageDataMemberJoin": "chatBskyConvoDefsSystemMessageDataMemberJoin",
+      "chat.bsky.convo.defs.systemMessageDataMemberLeave": "chatBskyConvoDefsSystemMessageDataMemberLeave",
+      "chat.bsky.convo.defs.systemMessageDataRemoveMember": "chatBskyConvoDefsSystemMessageDataRemoveMember",
+      "chat.bsky.convo.defs.systemMessageDataUnlockConvo": "chatBskyConvoDefsSystemMessageDataUnlockConvo"
+    },
+    "Bluesky.ChatBskyConvoDefsSystemMessageViewMember.TypeValue": {
+      "chat.bsky.convo.defs#systemMessageView": "chatBskyConvoDefsSystemMessageView"
+    },
+    "Bluesky.ChatBskyEmbedJoinLink.TypeValue": {
+      "chat.bsky.embed.joinLink": "chatBskyEmbedJoinLink"
+    },
+    "Bluesky.ChatBskyEmbedJoinLinkView.JoinLinkPreview": {
+      "chat.bsky.group.defs.disabledJoinLinkPreviewView": "chatBskyGroupDefsDisabledJoinLinkPreviewView",
+      "chat.bsky.group.defs.invalidJoinLinkPreviewView": "chatBskyGroupDefsInvalidJoinLinkPreviewView",
+      "chat.bsky.group.defs.joinLinkPreviewView": "chatBskyGroupDefsJoinLinkPreviewView"
+    },
+    "Bluesky.ChatBskyEmbedJoinLinkView.TypeValue": {
+      "chat.bsky.embed.joinLink#view": "chatBskyEmbedJoinLinkView"
+    },
+    "Bluesky.ChatBskyGroupDefsDisabledJoinLinkPreviewView.TypeValue": {
+      "chat.bsky.group.defs#disabledJoinLinkPreviewView": "chatBskyGroupDefsDisabledJoinLinkPreviewView"
+    },
+    "Bluesky.ChatBskyGroupDefsInvalidJoinLinkPreviewView.TypeValue": {
+      "chat.bsky.group.defs#invalidJoinLinkPreviewView": "chatBskyGroupDefsInvalidJoinLinkPreviewView"
+    },
+    "Bluesky.ChatBskyGroupDefsJoinLinkPreviewView.JoinRule": {
+      "anyone": "anyone",
+      "followedByOwner": "followedByOwner"
+    },
+    "Bluesky.ChatBskyGroupDefsJoinLinkPreviewView.TypeValue": {
+      "chat.bsky.group.defs#joinLinkPreviewView": "chatBskyGroupDefsJoinLinkPreviewView"
+    },
+    "Bluesky.ChatBskyGroupDefsJoinLinkView.EnabledStatus": {
+      "disabled": "disabled",
+      "enabled": "enabled"
+    },
+    "Bluesky.ChatBskyGroupDefsJoinLinkView.JoinRule": {
+      "anyone": "anyone",
+      "followedByOwner": "followedByOwner"
+    },
+    "Bluesky.ChatBskyGroupDefsJoinRequestConvoView.TypeValue": {
+      "chat.bsky.group.defs#joinRequestConvoView": "chatBskyGroupDefsJoinRequestConvoView"
+    },
+    "Bluesky.ChatBskyModerationDefsConvoView.Kind": {
+      "chat.bsky.moderation.defs.directConvo": "chatBskyModerationDefsDirectConvo",
+      "chat.bsky.moderation.defs.groupConvo": "chatBskyModerationDefsGroupConvo"
+    },
+    "Bluesky.ChatBskyModerationDefsDirectConvo.TypeValue": {
+      "chat.bsky.moderation.defs#directConvo": "chatBskyModerationDefsDirectConvo"
+    },
+    "Bluesky.ChatBskyModerationDefsGroupConvo.LockStatus": {
+      "locked": "locked",
+      "locked-permanently": "lockedPermanently",
+      "unlocked": "unlocked"
+    },
+    "Bluesky.ChatBskyModerationDefsGroupConvo.TypeValue": {
+      "chat.bsky.moderation.defs#groupConvo": "chatBskyModerationDefsGroupConvo"
+    },
+    "Bluesky.ChatBskyNotificationDefsChatPreference.Include": {
+      "all": "all",
+      "follows": "follows"
+    },
+    "Bluesky.ComAtprotoAdminDefsRepoBlobRef.TypeValue": {
+      "com.atproto.admin.defs#repoBlobRef": "comAtprotoAdminDefsRepoBlobRef"
+    },
+    "Bluesky.ComAtprotoAdminDefsRepoRef.TypeValue": {
+      "com.atproto.admin.defs#repoRef": "comAtprotoAdminDefsRepoRef"
+    },
+    "Bluesky.ComAtprotoLabelDefsLabelValueDefinition.Blurs": {
+      "content": "content",
+      "media": "media",
+      "none": "none"
+    },
+    "Bluesky.ComAtprotoLabelDefsLabelValueDefinition.DefaultSetting": {
+      "hide": "hide",
+      "ignore": "ignore",
+      "warn": "warn"
+    },
+    "Bluesky.ComAtprotoLabelDefsLabelValueDefinition.Severity": {
+      "alert": "alert",
+      "inform": "inform",
+      "none": "none"
+    },
+    "Bluesky.ComAtprotoLabelDefsSelfLabels.TypeValue": {
+      "com.atproto.label.defs#selfLabels": "comAtprotoLabelDefsSelfLabels"
+    },
+    "Bluesky.ComAtprotoLexiconSchema.TypeValue": {
+      "com.atproto.lexicon.schema": "comAtprotoLexiconSchema"
+    },
+    "Bluesky.ComAtprotoManagedspacePolicy.TypeValue": {
+      "com.atproto.managedspace.policy": "comAtprotoManagedspacePolicy"
+    },
+    "Bluesky.ComAtprotoMemberspacePolicy.TypeValue": {
+      "com.atproto.memberspace.policy": "comAtprotoMemberspacePolicy"
+    },
+    "Bluesky.ComAtprotoPersonalspacePolicy.TypeValue": {
+      "com.atproto.personalspace.policy": "comAtprotoPersonalspacePolicy"
+    },
+    "Bluesky.ComAtprotoRepoApplyWritesCreate.TypeValue": {
+      "com.atproto.repo.applyWrites#create": "comAtprotoRepoApplyWritesCreate"
+    },
+    "Bluesky.ComAtprotoRepoApplyWritesCreateResult.TypeValue": {
+      "com.atproto.repo.applyWrites#createResult": "comAtprotoRepoApplyWritesCreateResult"
+    },
+    "Bluesky.ComAtprotoRepoApplyWritesCreateResult.ValidationStatus": {
+      "unknown": "unknown",
+      "valid": "valid"
+    },
+    "Bluesky.ComAtprotoRepoApplyWritesDelete.TypeValue": {
+      "com.atproto.repo.applyWrites#delete": "comAtprotoRepoApplyWritesDelete"
+    },
+    "Bluesky.ComAtprotoRepoApplyWritesDeleteResult.TypeValue": {
+      "com.atproto.repo.applyWrites#deleteResult": "comAtprotoRepoApplyWritesDeleteResult"
+    },
+    "Bluesky.ComAtprotoRepoApplyWritesUpdate.TypeValue": {
+      "com.atproto.repo.applyWrites#update": "comAtprotoRepoApplyWritesUpdate"
+    },
+    "Bluesky.ComAtprotoRepoApplyWritesUpdateResult.TypeValue": {
+      "com.atproto.repo.applyWrites#updateResult": "comAtprotoRepoApplyWritesUpdateResult"
+    },
+    "Bluesky.ComAtprotoRepoApplyWritesUpdateResult.ValidationStatus": {
+      "unknown": "unknown",
+      "valid": "valid"
+    },
+    "Bluesky.ComAtprotoRepoStrongRefMember.TypeValue": {
+      "com.atproto.repo.strongRef": "comAtprotoRepoStrongRef"
+    },
+    "Bluesky.ComAtprotoSpaceApplyWritesCreate.TypeValue": {
+      "com.atproto.space.applyWrites#create": "comAtprotoSpaceApplyWritesCreate"
+    },
+    "Bluesky.ComAtprotoSpaceApplyWritesCreateResult.TypeValue": {
+      "com.atproto.space.applyWrites#createResult": "comAtprotoSpaceApplyWritesCreateResult"
+    },
+    "Bluesky.ComAtprotoSpaceApplyWritesCreateResult.ValidationStatus": {
+      "unknown": "unknown",
+      "valid": "valid"
+    },
+    "Bluesky.ComAtprotoSpaceApplyWritesDelete.TypeValue": {
+      "com.atproto.space.applyWrites#delete": "comAtprotoSpaceApplyWritesDelete"
+    },
+    "Bluesky.ComAtprotoSpaceApplyWritesDeleteResult.TypeValue": {
+      "com.atproto.space.applyWrites#deleteResult": "comAtprotoSpaceApplyWritesDeleteResult"
+    },
+    "Bluesky.ComAtprotoSpaceApplyWritesUpdate.TypeValue": {
+      "com.atproto.space.applyWrites#update": "comAtprotoSpaceApplyWritesUpdate"
+    },
+    "Bluesky.ComAtprotoSpaceApplyWritesUpdateResult.TypeValue": {
+      "com.atproto.space.applyWrites#updateResult": "comAtprotoSpaceApplyWritesUpdateResult"
+    },
+    "Bluesky.ComAtprotoSpaceApplyWritesUpdateResult.ValidationStatus": {
+      "unknown": "unknown",
+      "valid": "valid"
+    },
+    "Bluesky.ComAtprotoSpaceDefsRepoRemoved.TypeValue": {
+      "com.atproto.space.defs#repoRemoved": "comAtprotoSpaceDefsRepoRemoved"
+    },
+    "Bluesky.ComAtprotoSpaceDefsRepoWrite.TypeValue": {
+      "com.atproto.space.defs#repoWrite": "comAtprotoSpaceDefsRepoWrite"
+    },
+    "Bluesky.ComAtprotoSpaceNotifySpaceUpdateRegistrationExpired.TypeValue": {
+      "com.atproto.space.notifySpaceUpdate#registrationExpired": "comAtprotoSpaceNotifySpaceUpdateRegistrationExpired"
+    },
+    "Bluesky.ComAtprotoSpaceNotifySpaceUpdateSpaceDeleted.TypeValue": {
+      "com.atproto.space.notifySpaceUpdate#spaceDeleted": "comAtprotoSpaceNotifySpaceUpdateSpaceDeleted"
+    },
+    "Bluesky.ComAtprotoSyncListHostsHost.Status": {
+      "active": "active",
+      "banned": "banned",
+      "idle": "idle",
+      "offline": "offline",
+      "throttled": "throttled"
+    },
+    "Bluesky.ComAtprotoSyncListReposRepo.Status": {
+      "deactivated": "deactivated",
+      "deleted": "deleted",
+      "desynchronized": "desynchronized",
+      "suspended": "suspended",
+      "takendown": "takendown",
+      "throttled": "throttled"
+    },
+    "Bluesky.ComAtprotoTempCheckHandleAvailabilityResultAvailable.TypeValue": {
+      "com.atproto.temp.checkHandleAvailability#resultAvailable": "comAtprotoTempCheckHandleAvailabilityResultAvailable"
+    },
+    "Bluesky.ComAtprotoTempCheckHandleAvailabilityResultUnavailable.TypeValue": {
+      "com.atproto.temp.checkHandleAvailability#resultUnavailable": "comAtprotoTempCheckHandleAvailabilityResultUnavailable"
+    },
+    "Bluesky.ToolsOzoneHostingGetAccountHistoryAccountCreated.TypeValue": {
+      "tools.ozone.hosting.getAccountHistory#accountCreated": "toolsOzoneHostingGetAccountHistoryAccountCreated"
+    },
+    "Bluesky.ToolsOzoneHostingGetAccountHistoryEmailConfirmed.TypeValue": {
+      "tools.ozone.hosting.getAccountHistory#emailConfirmed": "toolsOzoneHostingGetAccountHistoryEmailConfirmed"
+    },
+    "Bluesky.ToolsOzoneHostingGetAccountHistoryEmailUpdated.TypeValue": {
+      "tools.ozone.hosting.getAccountHistory#emailUpdated": "toolsOzoneHostingGetAccountHistoryEmailUpdated"
+    },
+    "Bluesky.ToolsOzoneHostingGetAccountHistoryEvent.Details": {
+      "tools.ozone.hosting.getAccountHistory.accountCreated": "toolsOzoneHostingGetAccountHistoryAccountCreated",
+      "tools.ozone.hosting.getAccountHistory.emailConfirmed": "toolsOzoneHostingGetAccountHistoryEmailConfirmed",
+      "tools.ozone.hosting.getAccountHistory.emailUpdated": "toolsOzoneHostingGetAccountHistoryEmailUpdated",
+      "tools.ozone.hosting.getAccountHistory.handleUpdated": "toolsOzoneHostingGetAccountHistoryHandleUpdated",
+      "tools.ozone.hosting.getAccountHistory.passwordUpdated": "toolsOzoneHostingGetAccountHistoryPasswordUpdated"
+    },
+    "Bluesky.ToolsOzoneHostingGetAccountHistoryHandleUpdated.TypeValue": {
+      "tools.ozone.hosting.getAccountHistory#handleUpdated": "toolsOzoneHostingGetAccountHistoryHandleUpdated"
+    },
+    "Bluesky.ToolsOzoneHostingGetAccountHistoryPasswordUpdated.TypeValue": {
+      "tools.ozone.hosting.getAccountHistory#passwordUpdated": "toolsOzoneHostingGetAccountHistoryPasswordUpdated"
+    },
+    "Bluesky.ToolsOzoneInboxAppealActionedSubjectActionRef.TypeValue": {
+      "tools.ozone.inbox.appealActionedSubject#actionRef": "toolsOzoneInboxAppealActionedSubjectActionRef"
+    },
+    "Bluesky.ToolsOzoneInboxAppealActionedSubjectLabelRef.TypeValue": {
+      "tools.ozone.inbox.appealActionedSubject#labelRef": "toolsOzoneInboxAppealActionedSubjectLabelRef"
+    },
+    "Bluesky.ToolsOzoneInboxAppealActionedSubjectTakedownRef.TypeValue": {
+      "tools.ozone.inbox.appealActionedSubject#takedownRef": "toolsOzoneInboxAppealActionedSubjectTakedownRef"
+    },
+    "Bluesky.ToolsOzoneInboxClaimPushNotificationsItem.Category": {
+      "account": "account",
+      "labels": "labels",
+      "reports": "reports"
+    },
+    "Bluesky.ToolsOzoneInboxClaimPushNotificationsItem.Target": {
+      "tools.ozone.inbox.defs.reportRef": "toolsOzoneInboxDefsReportRef",
+      "tools.ozone.inbox.defs.standingRef": "toolsOzoneInboxDefsStandingRef",
+      "tools.ozone.inbox.defs.subjectRef": "toolsOzoneInboxDefsSubjectRef"
+    },
+    "Bluesky.ToolsOzoneInboxDefsActionView.Scope": {
+      "app": "app",
+      "labelOnly": "labelOnly",
+      "network": "network"
+    },
+    "Bluesky.ToolsOzoneInboxDefsAppealView.AppealedAction": {
+      "label": "label",
+      "takedown": "takedown"
+    },
+    "Bluesky.ToolsOzoneInboxDefsAppealView.Outcome": {
+      "approved": "approved",
+      "denied": "denied"
+    },
+    "Bluesky.ToolsOzoneInboxDefsAppealView.ResolutionAction": {
+      "labelRemoved": "labelRemoved",
+      "takedownReversed": "takedownReversed"
+    },
+    "Bluesky.ToolsOzoneInboxDefsAppealView.State": {
+      "expired": "expired",
+      "none": "none",
+      "pending": "pending",
+      "resolved": "resolved",
+      "superseded": "superseded"
+    },
+    "Bluesky.ToolsOzoneInboxDefsEnforcementView.Scope": {
+      "app": "app",
+      "labelOnly": "labelOnly",
+      "network": "network"
+    },
+    "Bluesky.ToolsOzoneInboxDefsEnforcementView.State": {
+      "labeled": "labeled",
+      "none": "none",
+      "removed": "removed",
+      "suspended": "suspended",
+      "takendown": "takendown"
+    },
+    "Bluesky.ToolsOzoneInboxDefsNotification.Reason": {
+      "actionReversed": "actionReversed",
+      "actionTaken": "actionTaken",
+      "appealResolved": "appealResolved",
+      "reportReopened": "reportReopened",
+      "reportResolved": "reportResolved",
+      "standingChanged": "standingChanged"
+    },
+    "Bluesky.ToolsOzoneInboxDefsNotification.Target": {
+      "tools.ozone.inbox.defs.reportRef": "toolsOzoneInboxDefsReportRef",
+      "tools.ozone.inbox.defs.standingRef": "toolsOzoneInboxDefsStandingRef",
+      "tools.ozone.inbox.defs.subjectRef": "toolsOzoneInboxDefsSubjectRef"
+    },
+    "Bluesky.ToolsOzoneInboxDefsReportRef.Status": {
+      "pending": "pending",
+      "resolved": "resolved"
+    },
+    "Bluesky.ToolsOzoneInboxDefsReportRef.Subject": {
+      "com.atproto.admin.defs.repoRef": "comAtprotoAdminDefsRepoRef",
+      "com.atproto.repo.strongRef.member": "comAtprotoRepoStrongRefMember"
+    },
+    "Bluesky.ToolsOzoneInboxDefsReportRef.TypeValue": {
+      "tools.ozone.inbox.defs#reportRef": "toolsOzoneInboxDefsReportRef"
+    },
+    "Bluesky.ToolsOzoneInboxDefsStandingRef.PreviousStanding": {
+      "atRisk": "atRisk",
+      "good": "good",
+      "warning": "warning"
+    },
+    "Bluesky.ToolsOzoneInboxDefsStandingRef.Standing": {
+      "atRisk": "atRisk",
+      "good": "good",
+      "warning": "warning"
+    },
+    "Bluesky.ToolsOzoneInboxDefsStandingRef.TypeValue": {
+      "tools.ozone.inbox.defs#standingRef": "toolsOzoneInboxDefsStandingRef"
+    },
+    "Bluesky.ToolsOzoneInboxDefsSubjectRef.AppealOutcome": {
+      "approved": "approved",
+      "denied": "denied"
+    },
+    "Bluesky.ToolsOzoneInboxDefsSubjectRef.Subject": {
+      "com.atproto.admin.defs.repoRef": "comAtprotoAdminDefsRepoRef",
+      "com.atproto.repo.strongRef.member": "comAtprotoRepoStrongRefMember"
+    },
+    "Bluesky.ToolsOzoneInboxDefsSubjectRef.TypeValue": {
+      "tools.ozone.inbox.defs#subjectRef": "toolsOzoneInboxDefsSubjectRef"
+    },
+    "Bluesky.ToolsOzoneInboxDefsSubjectView.Subject": {
+      "com.atproto.admin.defs.repoRef": "comAtprotoAdminDefsRepoRef",
+      "com.atproto.repo.strongRef.member": "comAtprotoRepoStrongRefMember"
+    },
+    "Bluesky.ToolsOzoneInboxDefsSubjectViewDetail.Subject": {
+      "com.atproto.admin.defs.repoRef": "comAtprotoAdminDefsRepoRef",
+      "com.atproto.repo.strongRef.member": "comAtprotoRepoStrongRefMember"
+    },
+    "Bluesky.ToolsOzoneInboxGetReportAccountStatus.Enforcement": {
+      "none": "none",
+      "suspended": "suspended",
+      "takendown": "takendown"
+    },
+    "Bluesky.ToolsOzoneInboxGetReportAccountStatus.Hosting": {
+      "active": "active",
+      "deactivated": "deactivated",
+      "deleted": "deleted",
+      "suspended": "suspended",
+      "takendown": "takendown"
+    },
+    "Bluesky.ToolsOzoneInboxGetReportReportView.Status": {
+      "pending": "pending",
+      "resolved": "resolved"
+    },
+    "Bluesky.ToolsOzoneInboxGetReportReportView.Subject": {
+      "chat.bsky.convo.defs.convoRef": "chatBskyConvoDefsConvoRef",
+      "chat.bsky.convo.defs.messageRef": "chatBskyConvoDefsMessageRef",
+      "com.atproto.admin.defs.repoRef": "comAtprotoAdminDefsRepoRef",
+      "com.atproto.repo.strongRef.member": "comAtprotoRepoStrongRefMember"
+    },
+    "Bluesky.ToolsOzoneInboxGetReportResolutionView.Outcome": {
+      "actionTaken": "actionTaken",
+      "noAction": "noAction",
+      "other": "other"
+    },
+    "Bluesky.ToolsOzoneInboxGetReportResolutionView.Scope": {
+      "app": "app",
+      "labelOnly": "labelOnly",
+      "network": "network"
+    },
+    "Bluesky.ToolsOzoneInboxListReportsReportView.Scope": {
+      "app": "app",
+      "labelOnly": "labelOnly",
+      "network": "network"
+    },
+    "Bluesky.ToolsOzoneInboxListReportsReportView.Status": {
+      "pending": "pending",
+      "resolved": "resolved"
+    },
+    "Bluesky.ToolsOzoneInboxListReportsReportView.Subject": {
+      "chat.bsky.convo.defs.convoRef": "chatBskyConvoDefsConvoRef",
+      "chat.bsky.convo.defs.messageRef": "chatBskyConvoDefsMessageRef",
+      "com.atproto.admin.defs.repoRef": "comAtprotoAdminDefsRepoRef",
+      "com.atproto.repo.strongRef.member": "comAtprotoRepoStrongRefMember"
+    },
+    "Bluesky.ToolsOzoneModerationDefsAccountEvent.Status": {
+      "deactivated": "deactivated",
+      "deleted": "deleted",
+      "suspended": "suspended",
+      "takendown": "takendown",
+      "tombstoned": "tombstoned",
+      "unknown": "unknown"
+    },
+    "Bluesky.ToolsOzoneModerationDefsAccountEvent.TypeValue": {
+      "tools.ozone.moderation.defs#accountEvent": "toolsOzoneModerationDefsAccountEvent"
+    },
+    "Bluesky.ToolsOzoneModerationDefsAccountHosting.Status": {
+      "deactivated": "deactivated",
+      "deleted": "deleted",
+      "suspended": "suspended",
+      "takendown": "takendown",
+      "unknown": "unknown"
+    },
+    "Bluesky.ToolsOzoneModerationDefsAccountHosting.TypeValue": {
+      "tools.ozone.moderation.defs#accountHosting": "toolsOzoneModerationDefsAccountHosting"
+    },
+    "Bluesky.ToolsOzoneModerationDefsAgeAssuranceEvent.Access": {
+      "full": "full",
+      "none": "none",
+      "safe": "safe",
+      "unknown": "unknown"
+    },
+    "Bluesky.ToolsOzoneModerationDefsAgeAssuranceEvent.Status": {
+      "assured": "assured",
+      "pending": "pending",
+      "unknown": "unknown"
+    },
+    "Bluesky.ToolsOzoneModerationDefsAgeAssuranceEvent.TypeValue": {
+      "tools.ozone.moderation.defs#ageAssuranceEvent": "toolsOzoneModerationDefsAgeAssuranceEvent"
+    },
+    "Bluesky.ToolsOzoneModerationDefsAgeAssuranceOverrideEvent.Access": {
+      "full": "full",
+      "none": "none",
+      "safe": "safe",
+      "unknown": "unknown"
+    },
+    "Bluesky.ToolsOzoneModerationDefsAgeAssuranceOverrideEvent.Status": {
+      "assured": "assured",
+      "blocked": "blocked",
+      "reset": "reset"
+    },
+    "Bluesky.ToolsOzoneModerationDefsAgeAssuranceOverrideEvent.TypeValue": {
+      "tools.ozone.moderation.defs#ageAssuranceOverrideEvent": "toolsOzoneModerationDefsAgeAssuranceOverrideEvent"
+    },
+    "Bluesky.ToolsOzoneModerationDefsAgeAssurancePurgeEvent.TypeValue": {
+      "tools.ozone.moderation.defs#ageAssurancePurgeEvent": "toolsOzoneModerationDefsAgeAssurancePurgeEvent"
+    },
+    "Bluesky.ToolsOzoneModerationDefsBlobView.Details": {
+      "tools.ozone.moderation.defs.imageDetails": "toolsOzoneModerationDefsImageDetails",
+      "tools.ozone.moderation.defs.videoDetails": "toolsOzoneModerationDefsVideoDetails"
+    },
+    "Bluesky.ToolsOzoneModerationDefsCancelScheduledTakedownEvent.TypeValue": {
+      "tools.ozone.moderation.defs#cancelScheduledTakedownEvent": "toolsOzoneModerationDefsCancelScheduledTakedownEvent"
+    },
+    "Bluesky.ToolsOzoneModerationDefsConvoView.TypeValue": {
+      "tools.ozone.moderation.defs#convoView": "toolsOzoneModerationDefsConvoView"
+    },
+    "Bluesky.ToolsOzoneModerationDefsIdentityEvent.TypeValue": {
+      "tools.ozone.moderation.defs#identityEvent": "toolsOzoneModerationDefsIdentityEvent"
+    },
+    "Bluesky.ToolsOzoneModerationDefsImageDetails.TypeValue": {
+      "tools.ozone.moderation.defs#imageDetails": "toolsOzoneModerationDefsImageDetails"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventAcknowledge.TypeValue": {
+      "tools.ozone.moderation.defs#modEventAcknowledge": "toolsOzoneModerationDefsModEventAcknowledge"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventComment.TypeValue": {
+      "tools.ozone.moderation.defs#modEventComment": "toolsOzoneModerationDefsModEventComment"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventDivert.TypeValue": {
+      "tools.ozone.moderation.defs#modEventDivert": "toolsOzoneModerationDefsModEventDivert"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventEmail.TypeValue": {
+      "tools.ozone.moderation.defs#modEventEmail": "toolsOzoneModerationDefsModEventEmail"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventEscalate.TypeValue": {
+      "tools.ozone.moderation.defs#modEventEscalate": "toolsOzoneModerationDefsModEventEscalate"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventLabel.TypeValue": {
+      "tools.ozone.moderation.defs#modEventLabel": "toolsOzoneModerationDefsModEventLabel"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventMute.TypeValue": {
+      "tools.ozone.moderation.defs#modEventMute": "toolsOzoneModerationDefsModEventMute"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventMuteReporter.TypeValue": {
+      "tools.ozone.moderation.defs#modEventMuteReporter": "toolsOzoneModerationDefsModEventMuteReporter"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventPriorityScore.TypeValue": {
+      "tools.ozone.moderation.defs#modEventPriorityScore": "toolsOzoneModerationDefsModEventPriorityScore"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventReport.ReportType": {
+      "com.atproto.moderation.defs#reasonAppeal": "comAtprotoModerationDefsReasonAppeal",
+      "com.atproto.moderation.defs#reasonMisleading": "comAtprotoModerationDefsReasonMisleading",
+      "com.atproto.moderation.defs#reasonOther": "comAtprotoModerationDefsReasonOther",
+      "com.atproto.moderation.defs#reasonRude": "comAtprotoModerationDefsReasonRude",
+      "com.atproto.moderation.defs#reasonSexual": "comAtprotoModerationDefsReasonSexual",
+      "com.atproto.moderation.defs#reasonSpam": "comAtprotoModerationDefsReasonSpam",
+      "com.atproto.moderation.defs#reasonViolation": "comAtprotoModerationDefsReasonViolation",
+      "tools.ozone.report.defs#reasonAppeal": "toolsOzoneReportDefsReasonAppeal",
+      "tools.ozone.report.defs#reasonChildSafetyCSAM": "toolsOzoneReportDefsReasonChildSafetyCsam",
+      "tools.ozone.report.defs#reasonChildSafetyGroom": "toolsOzoneReportDefsReasonChildSafetyGroom",
+      "tools.ozone.report.defs#reasonChildSafetyHarassment": "toolsOzoneReportDefsReasonChildSafetyHarassment",
+      "tools.ozone.report.defs#reasonChildSafetyOther": "toolsOzoneReportDefsReasonChildSafetyOther",
+      "tools.ozone.report.defs#reasonChildSafetyPrivacy": "toolsOzoneReportDefsReasonChildSafetyPrivacy",
+      "tools.ozone.report.defs#reasonHarassmentDoxxing": "toolsOzoneReportDefsReasonHarassmentDoxxing",
+      "tools.ozone.report.defs#reasonHarassmentHateSpeech": "toolsOzoneReportDefsReasonHarassmentHateSpeech",
+      "tools.ozone.report.defs#reasonHarassmentOther": "toolsOzoneReportDefsReasonHarassmentOther",
+      "tools.ozone.report.defs#reasonHarassmentTargeted": "toolsOzoneReportDefsReasonHarassmentTargeted",
+      "tools.ozone.report.defs#reasonHarassmentTroll": "toolsOzoneReportDefsReasonHarassmentTroll",
+      "tools.ozone.report.defs#reasonMisleadingBot": "toolsOzoneReportDefsReasonMisleadingBot",
+      "tools.ozone.report.defs#reasonMisleadingElections": "toolsOzoneReportDefsReasonMisleadingElections",
+      "tools.ozone.report.defs#reasonMisleadingImpersonation": "toolsOzoneReportDefsReasonMisleadingImpersonation",
+      "tools.ozone.report.defs#reasonMisleadingOther": "toolsOzoneReportDefsReasonMisleadingOther",
+      "tools.ozone.report.defs#reasonMisleadingScam": "toolsOzoneReportDefsReasonMisleadingScam",
+      "tools.ozone.report.defs#reasonMisleadingSpam": "toolsOzoneReportDefsReasonMisleadingSpam",
+      "tools.ozone.report.defs#reasonOther": "toolsOzoneReportDefsReasonOther",
+      "tools.ozone.report.defs#reasonRuleBanEvasion": "toolsOzoneReportDefsReasonRuleBanEvasion",
+      "tools.ozone.report.defs#reasonRuleOther": "toolsOzoneReportDefsReasonRuleOther",
+      "tools.ozone.report.defs#reasonRuleProhibitedSales": "toolsOzoneReportDefsReasonRuleProhibitedSales",
+      "tools.ozone.report.defs#reasonRuleSiteSecurity": "toolsOzoneReportDefsReasonRuleSiteSecurity",
+      "tools.ozone.report.defs#reasonSelfHarmContent": "toolsOzoneReportDefsReasonSelfHarmContent",
+      "tools.ozone.report.defs#reasonSelfHarmED": "toolsOzoneReportDefsReasonSelfHarmEd",
+      "tools.ozone.report.defs#reasonSelfHarmOther": "toolsOzoneReportDefsReasonSelfHarmOther",
+      "tools.ozone.report.defs#reasonSelfHarmStunts": "toolsOzoneReportDefsReasonSelfHarmStunts",
+      "tools.ozone.report.defs#reasonSelfHarmSubstances": "toolsOzoneReportDefsReasonSelfHarmSubstances",
+      "tools.ozone.report.defs#reasonSexualAbuseContent": "toolsOzoneReportDefsReasonSexualAbuseContent",
+      "tools.ozone.report.defs#reasonSexualAnimal": "toolsOzoneReportDefsReasonSexualAnimal",
+      "tools.ozone.report.defs#reasonSexualDeepfake": "toolsOzoneReportDefsReasonSexualDeepfake",
+      "tools.ozone.report.defs#reasonSexualNCII": "toolsOzoneReportDefsReasonSexualNcii",
+      "tools.ozone.report.defs#reasonSexualOther": "toolsOzoneReportDefsReasonSexualOther",
+      "tools.ozone.report.defs#reasonSexualUnlabeled": "toolsOzoneReportDefsReasonSexualUnlabeled",
+      "tools.ozone.report.defs#reasonViolenceAnimal": "toolsOzoneReportDefsReasonViolenceAnimal",
+      "tools.ozone.report.defs#reasonViolenceExtremistContent": "toolsOzoneReportDefsReasonViolenceExtremistContent",
+      "tools.ozone.report.defs#reasonViolenceGlorification": "toolsOzoneReportDefsReasonViolenceGlorification",
+      "tools.ozone.report.defs#reasonViolenceGraphicContent": "toolsOzoneReportDefsReasonViolenceGraphicContent",
+      "tools.ozone.report.defs#reasonViolenceOther": "toolsOzoneReportDefsReasonViolenceOther",
+      "tools.ozone.report.defs#reasonViolenceThreats": "toolsOzoneReportDefsReasonViolenceThreats",
+      "tools.ozone.report.defs#reasonViolenceTrafficking": "toolsOzoneReportDefsReasonViolenceTrafficking"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventReport.TypeValue": {
+      "tools.ozone.moderation.defs#modEventReport": "toolsOzoneModerationDefsModEventReport"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventResolveAppeal.TypeValue": {
+      "tools.ozone.moderation.defs#modEventResolveAppeal": "toolsOzoneModerationDefsModEventResolveAppeal"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventReverseTakedown.TypeValue": {
+      "tools.ozone.moderation.defs#modEventReverseTakedown": "toolsOzoneModerationDefsModEventReverseTakedown"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventTag.TypeValue": {
+      "tools.ozone.moderation.defs#modEventTag": "toolsOzoneModerationDefsModEventTag"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventTakedown.TargetServices": {
+      "appview": "appview",
+      "pds": "pds"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventTakedown.TypeValue": {
+      "tools.ozone.moderation.defs#modEventTakedown": "toolsOzoneModerationDefsModEventTakedown"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventUnmute.TypeValue": {
+      "tools.ozone.moderation.defs#modEventUnmute": "toolsOzoneModerationDefsModEventUnmute"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventUnmuteReporter.TypeValue": {
+      "tools.ozone.moderation.defs#modEventUnmuteReporter": "toolsOzoneModerationDefsModEventUnmuteReporter"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventView.Event": {
+      "tools.ozone.moderation.defs.accountEvent": "toolsOzoneModerationDefsAccountEvent",
+      "tools.ozone.moderation.defs.ageAssuranceEvent": "toolsOzoneModerationDefsAgeAssuranceEvent",
+      "tools.ozone.moderation.defs.ageAssuranceOverrideEvent": "toolsOzoneModerationDefsAgeAssuranceOverrideEvent",
+      "tools.ozone.moderation.defs.ageAssurancePurgeEvent": "toolsOzoneModerationDefsAgeAssurancePurgeEvent",
+      "tools.ozone.moderation.defs.cancelScheduledTakedownEvent": "toolsOzoneModerationDefsCancelScheduledTakedownEvent",
+      "tools.ozone.moderation.defs.identityEvent": "toolsOzoneModerationDefsIdentityEvent",
+      "tools.ozone.moderation.defs.modEventAcknowledge": "toolsOzoneModerationDefsModEventAcknowledge",
+      "tools.ozone.moderation.defs.modEventComment": "toolsOzoneModerationDefsModEventComment",
+      "tools.ozone.moderation.defs.modEventDivert": "toolsOzoneModerationDefsModEventDivert",
+      "tools.ozone.moderation.defs.modEventEmail": "toolsOzoneModerationDefsModEventEmail",
+      "tools.ozone.moderation.defs.modEventEscalate": "toolsOzoneModerationDefsModEventEscalate",
+      "tools.ozone.moderation.defs.modEventLabel": "toolsOzoneModerationDefsModEventLabel",
+      "tools.ozone.moderation.defs.modEventMute": "toolsOzoneModerationDefsModEventMute",
+      "tools.ozone.moderation.defs.modEventMuteReporter": "toolsOzoneModerationDefsModEventMuteReporter",
+      "tools.ozone.moderation.defs.modEventPriorityScore": "toolsOzoneModerationDefsModEventPriorityScore",
+      "tools.ozone.moderation.defs.modEventReport": "toolsOzoneModerationDefsModEventReport",
+      "tools.ozone.moderation.defs.modEventResolveAppeal": "toolsOzoneModerationDefsModEventResolveAppeal",
+      "tools.ozone.moderation.defs.modEventReverseTakedown": "toolsOzoneModerationDefsModEventReverseTakedown",
+      "tools.ozone.moderation.defs.modEventTag": "toolsOzoneModerationDefsModEventTag",
+      "tools.ozone.moderation.defs.modEventTakedown": "toolsOzoneModerationDefsModEventTakedown",
+      "tools.ozone.moderation.defs.modEventUnmute": "toolsOzoneModerationDefsModEventUnmute",
+      "tools.ozone.moderation.defs.modEventUnmuteReporter": "toolsOzoneModerationDefsModEventUnmuteReporter",
+      "tools.ozone.moderation.defs.recordEvent": "toolsOzoneModerationDefsRecordEvent",
+      "tools.ozone.moderation.defs.revokeAccountCredentialsEvent": "toolsOzoneModerationDefsRevokeAccountCredentialsEvent",
+      "tools.ozone.moderation.defs.scheduleTakedownEvent": "toolsOzoneModerationDefsScheduleTakedownEvent"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventView.Subject": {
+      "chat.bsky.convo.defs.convoRef": "chatBskyConvoDefsConvoRef",
+      "chat.bsky.convo.defs.messageRef": "chatBskyConvoDefsMessageRef",
+      "com.atproto.admin.defs.repoRef": "comAtprotoAdminDefsRepoRef",
+      "com.atproto.repo.strongRef.member": "comAtprotoRepoStrongRefMember"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventViewDetail.Event": {
+      "tools.ozone.moderation.defs.accountEvent": "toolsOzoneModerationDefsAccountEvent",
+      "tools.ozone.moderation.defs.ageAssuranceEvent": "toolsOzoneModerationDefsAgeAssuranceEvent",
+      "tools.ozone.moderation.defs.ageAssuranceOverrideEvent": "toolsOzoneModerationDefsAgeAssuranceOverrideEvent",
+      "tools.ozone.moderation.defs.ageAssurancePurgeEvent": "toolsOzoneModerationDefsAgeAssurancePurgeEvent",
+      "tools.ozone.moderation.defs.cancelScheduledTakedownEvent": "toolsOzoneModerationDefsCancelScheduledTakedownEvent",
+      "tools.ozone.moderation.defs.identityEvent": "toolsOzoneModerationDefsIdentityEvent",
+      "tools.ozone.moderation.defs.modEventAcknowledge": "toolsOzoneModerationDefsModEventAcknowledge",
+      "tools.ozone.moderation.defs.modEventComment": "toolsOzoneModerationDefsModEventComment",
+      "tools.ozone.moderation.defs.modEventDivert": "toolsOzoneModerationDefsModEventDivert",
+      "tools.ozone.moderation.defs.modEventEmail": "toolsOzoneModerationDefsModEventEmail",
+      "tools.ozone.moderation.defs.modEventEscalate": "toolsOzoneModerationDefsModEventEscalate",
+      "tools.ozone.moderation.defs.modEventLabel": "toolsOzoneModerationDefsModEventLabel",
+      "tools.ozone.moderation.defs.modEventMute": "toolsOzoneModerationDefsModEventMute",
+      "tools.ozone.moderation.defs.modEventMuteReporter": "toolsOzoneModerationDefsModEventMuteReporter",
+      "tools.ozone.moderation.defs.modEventPriorityScore": "toolsOzoneModerationDefsModEventPriorityScore",
+      "tools.ozone.moderation.defs.modEventReport": "toolsOzoneModerationDefsModEventReport",
+      "tools.ozone.moderation.defs.modEventResolveAppeal": "toolsOzoneModerationDefsModEventResolveAppeal",
+      "tools.ozone.moderation.defs.modEventReverseTakedown": "toolsOzoneModerationDefsModEventReverseTakedown",
+      "tools.ozone.moderation.defs.modEventTag": "toolsOzoneModerationDefsModEventTag",
+      "tools.ozone.moderation.defs.modEventTakedown": "toolsOzoneModerationDefsModEventTakedown",
+      "tools.ozone.moderation.defs.modEventUnmute": "toolsOzoneModerationDefsModEventUnmute",
+      "tools.ozone.moderation.defs.modEventUnmuteReporter": "toolsOzoneModerationDefsModEventUnmuteReporter",
+      "tools.ozone.moderation.defs.recordEvent": "toolsOzoneModerationDefsRecordEvent",
+      "tools.ozone.moderation.defs.revokeAccountCredentialsEvent": "toolsOzoneModerationDefsRevokeAccountCredentialsEvent",
+      "tools.ozone.moderation.defs.scheduleTakedownEvent": "toolsOzoneModerationDefsScheduleTakedownEvent"
+    },
+    "Bluesky.ToolsOzoneModerationDefsModEventViewDetail.Subject": {
+      "tools.ozone.moderation.defs.convoView": "toolsOzoneModerationDefsConvoView",
+      "tools.ozone.moderation.defs.recordView": "toolsOzoneModerationDefsRecordView",
+      "tools.ozone.moderation.defs.recordViewNotFound": "toolsOzoneModerationDefsRecordViewNotFound",
+      "tools.ozone.moderation.defs.repoView.member": "toolsOzoneModerationDefsRepoViewMember",
+      "tools.ozone.moderation.defs.repoViewNotFound": "toolsOzoneModerationDefsRepoViewNotFound"
+    },
+    "Bluesky.ToolsOzoneModerationDefsRecordEvent.Op": {
+      "create": "create",
+      "delete": "delete",
+      "update": "update"
+    },
+    "Bluesky.ToolsOzoneModerationDefsRecordEvent.TypeValue": {
+      "tools.ozone.moderation.defs#recordEvent": "toolsOzoneModerationDefsRecordEvent"
+    },
+    "Bluesky.ToolsOzoneModerationDefsRecordHosting.Status": {
+      "deleted": "deleted",
+      "unknown": "unknown"
+    },
+    "Bluesky.ToolsOzoneModerationDefsRecordHosting.TypeValue": {
+      "tools.ozone.moderation.defs#recordHosting": "toolsOzoneModerationDefsRecordHosting"
+    },
+    "Bluesky.ToolsOzoneModerationDefsRecordView.TypeValue": {
+      "tools.ozone.moderation.defs#recordView": "toolsOzoneModerationDefsRecordView"
+    },
+    "Bluesky.ToolsOzoneModerationDefsRecordViewDetailMember.TypeValue": {
+      "tools.ozone.moderation.defs#recordViewDetail": "toolsOzoneModerationDefsRecordViewDetail"
+    },
+    "Bluesky.ToolsOzoneModerationDefsRecordViewNotFound.TypeValue": {
+      "tools.ozone.moderation.defs#recordViewNotFound": "toolsOzoneModerationDefsRecordViewNotFound"
+    },
+    "Bluesky.ToolsOzoneModerationDefsRepoViewDetailMember.TypeValue": {
+      "tools.ozone.moderation.defs#repoViewDetail": "toolsOzoneModerationDefsRepoViewDetail"
+    },
+    "Bluesky.ToolsOzoneModerationDefsRepoViewMember.TypeValue": {
+      "tools.ozone.moderation.defs#repoView": "toolsOzoneModerationDefsRepoView"
+    },
+    "Bluesky.ToolsOzoneModerationDefsRepoViewNotFound.TypeValue": {
+      "tools.ozone.moderation.defs#repoViewNotFound": "toolsOzoneModerationDefsRepoViewNotFound"
+    },
+    "Bluesky.ToolsOzoneModerationDefsRevokeAccountCredentialsEvent.TypeValue": {
+      "tools.ozone.moderation.defs#revokeAccountCredentialsEvent": "toolsOzoneModerationDefsRevokeAccountCredentialsEvent"
+    },
+    "Bluesky.ToolsOzoneModerationDefsScheduleTakedownEvent.TypeValue": {
+      "tools.ozone.moderation.defs#scheduleTakedownEvent": "toolsOzoneModerationDefsScheduleTakedownEvent"
+    },
+    "Bluesky.ToolsOzoneModerationDefsScheduledActionView.Action": {
+      "takedown": "takedown"
+    },
+    "Bluesky.ToolsOzoneModerationDefsScheduledActionView.Status": {
+      "cancelled": "cancelled",
+      "executed": "executed",
+      "failed": "failed",
+      "pending": "pending"
+    },
+    "Bluesky.ToolsOzoneModerationDefsSubjectStatusView.AgeAssuranceState": {
+      "assured": "assured",
+      "blocked": "blocked",
+      "pending": "pending",
+      "reset": "reset",
+      "unknown": "unknown"
+    },
+    "Bluesky.ToolsOzoneModerationDefsSubjectStatusView.AgeAssuranceUpdatedBy": {
+      "admin": "admin",
+      "user": "user"
+    },
+    "Bluesky.ToolsOzoneModerationDefsSubjectStatusView.Hosting": {
+      "tools.ozone.moderation.defs.accountHosting": "toolsOzoneModerationDefsAccountHosting",
+      "tools.ozone.moderation.defs.recordHosting": "toolsOzoneModerationDefsRecordHosting"
+    },
+    "Bluesky.ToolsOzoneModerationDefsSubjectStatusView.ReviewState": {
+      "tools.ozone.moderation.defs#reviewClosed": "toolsOzoneModerationDefsReviewClosed",
+      "tools.ozone.moderation.defs#reviewEscalated": "toolsOzoneModerationDefsReviewEscalated",
+      "tools.ozone.moderation.defs#reviewNone": "toolsOzoneModerationDefsReviewNone",
+      "tools.ozone.moderation.defs#reviewOpen": "toolsOzoneModerationDefsReviewOpen"
+    },
+    "Bluesky.ToolsOzoneModerationDefsSubjectStatusView.Subject": {
+      "chat.bsky.convo.defs.convoRef": "chatBskyConvoDefsConvoRef",
+      "chat.bsky.convo.defs.messageRef": "chatBskyConvoDefsMessageRef",
+      "com.atproto.admin.defs.repoRef": "comAtprotoAdminDefsRepoRef",
+      "com.atproto.repo.strongRef.member": "comAtprotoRepoStrongRefMember"
+    },
+    "Bluesky.ToolsOzoneModerationDefsSubjectView.TypeValue": {
+      "account": "account",
+      "chat": "chat",
+      "record": "record"
+    },
+    "Bluesky.ToolsOzoneModerationDefsVideoDetails.TypeValue": {
+      "tools.ozone.moderation.defs#videoDetails": "toolsOzoneModerationDefsVideoDetails"
+    },
+    "Bluesky.ToolsOzoneModerationEmitEventReportAction.SubjectTypes": {
+      "account": "account",
+      "conversation": "conversation",
+      "message": "message",
+      "record": "record"
+    },
+    "Bluesky.ToolsOzoneModerationEmitEventReportAction.Subjects": {
+      "com.atproto.admin.defs.repoRef": "comAtprotoAdminDefsRepoRef",
+      "com.atproto.repo.strongRef.member": "comAtprotoRepoStrongRefMember"
+    },
+    "Bluesky.ToolsOzoneModerationEmitEventsFailedEvent.ErrorName": {
+      "AlreadyTakendown": "alreadyTakendown",
+      "DuplicateExternalId": "duplicateExternalId",
+      "InvalidConfiguration": "invalidConfiguration",
+      "InvalidRequest": "invalidRequest",
+      "InvalidSubject": "invalidSubject",
+      "NotTakendown": "notTakendown",
+      "SubjectHasAction": "subjectHasAction"
+    },
+    "Bluesky.ToolsOzoneModerationEmitEventsFailedEvent.Subject": {
+      "com.atproto.admin.defs.repoRef": "comAtprotoAdminDefsRepoRef",
+      "com.atproto.repo.strongRef.member": "comAtprotoRepoStrongRefMember"
+    },
+    "Bluesky.ToolsOzoneModerationEmitEventsSubjectEntry.Subject": {
+      "com.atproto.admin.defs.repoRef": "comAtprotoAdminDefsRepoRef",
+      "com.atproto.repo.strongRef.member": "comAtprotoRepoStrongRefMember"
+    },
+    "Bluesky.ToolsOzoneModerationGetAccountTimelineTimelineItemSummary.EventSubjectType": {
+      "account": "account",
+      "chat": "chat",
+      "record": "record"
+    },
+    "Bluesky.ToolsOzoneModerationGetAccountTimelineTimelineItemSummary.EventType": {
+      "tools.ozone.hosting.getAccountHistory#accountCreated": "toolsOzoneHostingGetAccountHistoryAccountCreated",
+      "tools.ozone.hosting.getAccountHistory#emailConfirmed": "toolsOzoneHostingGetAccountHistoryEmailConfirmed",
+      "tools.ozone.hosting.getAccountHistory#handleUpdated": "toolsOzoneHostingGetAccountHistoryHandleUpdated",
+      "tools.ozone.hosting.getAccountHistory#passwordUpdated": "toolsOzoneHostingGetAccountHistoryPasswordUpdated",
+      "tools.ozone.moderation.defs#accountEvent": "toolsOzoneModerationDefsAccountEvent",
+      "tools.ozone.moderation.defs#ageAssuranceEvent": "toolsOzoneModerationDefsAgeAssuranceEvent",
+      "tools.ozone.moderation.defs#ageAssuranceOverrideEvent": "toolsOzoneModerationDefsAgeAssuranceOverrideEvent",
+      "tools.ozone.moderation.defs#cancelScheduledTakedownEvent": "toolsOzoneModerationDefsCancelScheduledTakedownEvent",
+      "tools.ozone.moderation.defs#identityEvent": "toolsOzoneModerationDefsIdentityEvent",
+      "tools.ozone.moderation.defs#modEventAcknowledge": "toolsOzoneModerationDefsModEventAcknowledge",
+      "tools.ozone.moderation.defs#modEventComment": "toolsOzoneModerationDefsModEventComment",
+      "tools.ozone.moderation.defs#modEventDivert": "toolsOzoneModerationDefsModEventDivert",
+      "tools.ozone.moderation.defs#modEventEmail": "toolsOzoneModerationDefsModEventEmail",
+      "tools.ozone.moderation.defs#modEventEscalate": "toolsOzoneModerationDefsModEventEscalate",
+      "tools.ozone.moderation.defs#modEventLabel": "toolsOzoneModerationDefsModEventLabel",
+      "tools.ozone.moderation.defs#modEventMute": "toolsOzoneModerationDefsModEventMute",
+      "tools.ozone.moderation.defs#modEventMuteReporter": "toolsOzoneModerationDefsModEventMuteReporter",
+      "tools.ozone.moderation.defs#modEventPriorityScore": "toolsOzoneModerationDefsModEventPriorityScore",
+      "tools.ozone.moderation.defs#modEventReport": "toolsOzoneModerationDefsModEventReport",
+      "tools.ozone.moderation.defs#modEventResolveAppeal": "toolsOzoneModerationDefsModEventResolveAppeal",
+      "tools.ozone.moderation.defs#modEventReverseTakedown": "toolsOzoneModerationDefsModEventReverseTakedown",
+      "tools.ozone.moderation.defs#modEventTag": "toolsOzoneModerationDefsModEventTag",
+      "tools.ozone.moderation.defs#modEventTakedown": "toolsOzoneModerationDefsModEventTakedown",
+      "tools.ozone.moderation.defs#modEventUnmute": "toolsOzoneModerationDefsModEventUnmute",
+      "tools.ozone.moderation.defs#modEventUnmuteReporter": "toolsOzoneModerationDefsModEventUnmuteReporter",
+      "tools.ozone.moderation.defs#recordEvent": "toolsOzoneModerationDefsRecordEvent",
+      "tools.ozone.moderation.defs#revokeAccountCredentialsEvent": "toolsOzoneModerationDefsRevokeAccountCredentialsEvent",
+      "tools.ozone.moderation.defs#scheduleTakedownEvent": "toolsOzoneModerationDefsScheduleTakedownEvent",
+      "tools.ozone.moderation.defs#timelineEventPlcCreate": "toolsOzoneModerationDefsTimelineEventPlcCreate",
+      "tools.ozone.moderation.defs#timelineEventPlcOperation": "toolsOzoneModerationDefsTimelineEventPlcOperation",
+      "tools.ozone.moderation.defs#timelineEventPlcTombstone": "toolsOzoneModerationDefsTimelineEventPlcTombstone"
+    },
+    "Bluesky.ToolsOzoneModerationScheduleActionTakedown.TypeValue": {
+      "tools.ozone.moderation.scheduleAction#takedown": "toolsOzoneModerationScheduleActionTakedown"
+    },
+    "Bluesky.ToolsOzoneQueueDefsQueueView.SubjectTypes": {
+      "account": "account",
+      "conversation": "conversation",
+      "message": "message",
+      "record": "record"
+    },
+    "Bluesky.ToolsOzoneReportDefsAssignmentActivity.PreviousStatus": {
+      "assigned": "assigned",
+      "closed": "closed",
+      "escalated": "escalated",
+      "open": "open",
+      "queued": "queued"
+    },
+    "Bluesky.ToolsOzoneReportDefsAssignmentActivity.TypeValue": {
+      "tools.ozone.report.defs#assignmentActivity": "toolsOzoneReportDefsAssignmentActivity"
+    },
+    "Bluesky.ToolsOzoneReportDefsCloseActivity.PreviousStatus": {
+      "assigned": "assigned",
+      "closed": "closed",
+      "escalated": "escalated",
+      "open": "open",
+      "queued": "queued"
+    },
+    "Bluesky.ToolsOzoneReportDefsCloseActivity.TypeValue": {
+      "tools.ozone.report.defs#closeActivity": "toolsOzoneReportDefsCloseActivity"
+    },
+    "Bluesky.ToolsOzoneReportDefsEscalationActivity.PreviousStatus": {
+      "assigned": "assigned",
+      "closed": "closed",
+      "escalated": "escalated",
+      "open": "open",
+      "queued": "queued"
+    },
+    "Bluesky.ToolsOzoneReportDefsEscalationActivity.TypeValue": {
+      "tools.ozone.report.defs#escalationActivity": "toolsOzoneReportDefsEscalationActivity"
+    },
+    "Bluesky.ToolsOzoneReportDefsNoteActivity.TypeValue": {
+      "tools.ozone.report.defs#noteActivity": "toolsOzoneReportDefsNoteActivity"
+    },
+    "Bluesky.ToolsOzoneReportDefsQueueActivity.PreviousStatus": {
+      "assigned": "assigned",
+      "closed": "closed",
+      "escalated": "escalated",
+      "open": "open",
+      "queued": "queued"
+    },
+    "Bluesky.ToolsOzoneReportDefsQueueActivity.TypeValue": {
+      "tools.ozone.report.defs#queueActivity": "toolsOzoneReportDefsQueueActivity"
+    },
+    "Bluesky.ToolsOzoneReportDefsReopenActivity.PreviousStatus": {
+      "assigned": "assigned",
+      "closed": "closed",
+      "escalated": "escalated",
+      "open": "open",
+      "queued": "queued"
+    },
+    "Bluesky.ToolsOzoneReportDefsReopenActivity.TypeValue": {
+      "tools.ozone.report.defs#reopenActivity": "toolsOzoneReportDefsReopenActivity"
+    },
+    "Bluesky.ToolsOzoneReportDefsReportActivityView.Activity": {
+      "tools.ozone.report.defs.assignmentActivity": "toolsOzoneReportDefsAssignmentActivity",
+      "tools.ozone.report.defs.closeActivity": "toolsOzoneReportDefsCloseActivity",
+      "tools.ozone.report.defs.escalationActivity": "toolsOzoneReportDefsEscalationActivity",
+      "tools.ozone.report.defs.noteActivity": "toolsOzoneReportDefsNoteActivity",
+      "tools.ozone.report.defs.queueActivity": "toolsOzoneReportDefsQueueActivity",
+      "tools.ozone.report.defs.reopenActivity": "toolsOzoneReportDefsReopenActivity",
+      "tools.ozone.report.defs.unassignmentActivity": "toolsOzoneReportDefsUnassignmentActivity"
+    },
+    "Bluesky.ToolsOzoneReportDefsReportView.ReportType": {
+      "com.atproto.moderation.defs#reasonAppeal": "comAtprotoModerationDefsReasonAppeal",
+      "com.atproto.moderation.defs#reasonMisleading": "comAtprotoModerationDefsReasonMisleading",
+      "com.atproto.moderation.defs#reasonOther": "comAtprotoModerationDefsReasonOther",
+      "com.atproto.moderation.defs#reasonRude": "comAtprotoModerationDefsReasonRude",
+      "com.atproto.moderation.defs#reasonSexual": "comAtprotoModerationDefsReasonSexual",
+      "com.atproto.moderation.defs#reasonSpam": "comAtprotoModerationDefsReasonSpam",
+      "com.atproto.moderation.defs#reasonViolation": "comAtprotoModerationDefsReasonViolation",
+      "tools.ozone.report.defs#reasonAppeal": "toolsOzoneReportDefsReasonAppeal",
+      "tools.ozone.report.defs#reasonChildSafetyCSAM": "toolsOzoneReportDefsReasonChildSafetyCsam",
+      "tools.ozone.report.defs#reasonChildSafetyGroom": "toolsOzoneReportDefsReasonChildSafetyGroom",
+      "tools.ozone.report.defs#reasonChildSafetyHarassment": "toolsOzoneReportDefsReasonChildSafetyHarassment",
+      "tools.ozone.report.defs#reasonChildSafetyOther": "toolsOzoneReportDefsReasonChildSafetyOther",
+      "tools.ozone.report.defs#reasonChildSafetyPrivacy": "toolsOzoneReportDefsReasonChildSafetyPrivacy",
+      "tools.ozone.report.defs#reasonHarassmentDoxxing": "toolsOzoneReportDefsReasonHarassmentDoxxing",
+      "tools.ozone.report.defs#reasonHarassmentHateSpeech": "toolsOzoneReportDefsReasonHarassmentHateSpeech",
+      "tools.ozone.report.defs#reasonHarassmentOther": "toolsOzoneReportDefsReasonHarassmentOther",
+      "tools.ozone.report.defs#reasonHarassmentTargeted": "toolsOzoneReportDefsReasonHarassmentTargeted",
+      "tools.ozone.report.defs#reasonHarassmentTroll": "toolsOzoneReportDefsReasonHarassmentTroll",
+      "tools.ozone.report.defs#reasonMisleadingBot": "toolsOzoneReportDefsReasonMisleadingBot",
+      "tools.ozone.report.defs#reasonMisleadingElections": "toolsOzoneReportDefsReasonMisleadingElections",
+      "tools.ozone.report.defs#reasonMisleadingImpersonation": "toolsOzoneReportDefsReasonMisleadingImpersonation",
+      "tools.ozone.report.defs#reasonMisleadingOther": "toolsOzoneReportDefsReasonMisleadingOther",
+      "tools.ozone.report.defs#reasonMisleadingScam": "toolsOzoneReportDefsReasonMisleadingScam",
+      "tools.ozone.report.defs#reasonMisleadingSpam": "toolsOzoneReportDefsReasonMisleadingSpam",
+      "tools.ozone.report.defs#reasonOther": "toolsOzoneReportDefsReasonOther",
+      "tools.ozone.report.defs#reasonRuleBanEvasion": "toolsOzoneReportDefsReasonRuleBanEvasion",
+      "tools.ozone.report.defs#reasonRuleOther": "toolsOzoneReportDefsReasonRuleOther",
+      "tools.ozone.report.defs#reasonRuleProhibitedSales": "toolsOzoneReportDefsReasonRuleProhibitedSales",
+      "tools.ozone.report.defs#reasonRuleSiteSecurity": "toolsOzoneReportDefsReasonRuleSiteSecurity",
+      "tools.ozone.report.defs#reasonSelfHarmContent": "toolsOzoneReportDefsReasonSelfHarmContent",
+      "tools.ozone.report.defs#reasonSelfHarmED": "toolsOzoneReportDefsReasonSelfHarmEd",
+      "tools.ozone.report.defs#reasonSelfHarmOther": "toolsOzoneReportDefsReasonSelfHarmOther",
+      "tools.ozone.report.defs#reasonSelfHarmStunts": "toolsOzoneReportDefsReasonSelfHarmStunts",
+      "tools.ozone.report.defs#reasonSelfHarmSubstances": "toolsOzoneReportDefsReasonSelfHarmSubstances",
+      "tools.ozone.report.defs#reasonSexualAbuseContent": "toolsOzoneReportDefsReasonSexualAbuseContent",
+      "tools.ozone.report.defs#reasonSexualAnimal": "toolsOzoneReportDefsReasonSexualAnimal",
+      "tools.ozone.report.defs#reasonSexualDeepfake": "toolsOzoneReportDefsReasonSexualDeepfake",
+      "tools.ozone.report.defs#reasonSexualNCII": "toolsOzoneReportDefsReasonSexualNcii",
+      "tools.ozone.report.defs#reasonSexualOther": "toolsOzoneReportDefsReasonSexualOther",
+      "tools.ozone.report.defs#reasonSexualUnlabeled": "toolsOzoneReportDefsReasonSexualUnlabeled",
+      "tools.ozone.report.defs#reasonViolenceAnimal": "toolsOzoneReportDefsReasonViolenceAnimal",
+      "tools.ozone.report.defs#reasonViolenceExtremistContent": "toolsOzoneReportDefsReasonViolenceExtremistContent",
+      "tools.ozone.report.defs#reasonViolenceGlorification": "toolsOzoneReportDefsReasonViolenceGlorification",
+      "tools.ozone.report.defs#reasonViolenceGraphicContent": "toolsOzoneReportDefsReasonViolenceGraphicContent",
+      "tools.ozone.report.defs#reasonViolenceOther": "toolsOzoneReportDefsReasonViolenceOther",
+      "tools.ozone.report.defs#reasonViolenceThreats": "toolsOzoneReportDefsReasonViolenceThreats",
+      "tools.ozone.report.defs#reasonViolenceTrafficking": "toolsOzoneReportDefsReasonViolenceTrafficking"
+    },
+    "Bluesky.ToolsOzoneReportDefsReportView.Status": {
+      "assigned": "assigned",
+      "closed": "closed",
+      "escalated": "escalated",
+      "open": "open",
+      "queued": "queued"
+    },
+    "Bluesky.ToolsOzoneReportDefsUnassignmentActivity.NextStatus": {
+      "assigned": "assigned",
+      "closed": "closed",
+      "escalated": "escalated",
+      "open": "open",
+      "queued": "queued"
+    },
+    "Bluesky.ToolsOzoneReportDefsUnassignmentActivity.PreviousStatus": {
+      "assigned": "assigned",
+      "closed": "closed",
+      "escalated": "escalated",
+      "open": "open",
+      "queued": "queued"
+    },
+    "Bluesky.ToolsOzoneReportDefsUnassignmentActivity.TypeValue": {
+      "tools.ozone.report.defs#unassignmentActivity": "toolsOzoneReportDefsUnassignmentActivity"
+    },
+    "Bluesky.ToolsOzoneReportQueryModeratorActivityActivityRow.Source": {
+      "activity": "activity",
+      "event": "event"
+    },
+    "Bluesky.ToolsOzoneSafelinkDefsEvent.Action": {
+      "block": "block",
+      "warn": "warn",
+      "whitelist": "whitelist"
+    },
+    "Bluesky.ToolsOzoneSafelinkDefsEvent.EventType": {
+      "addRule": "addRule",
+      "removeRule": "removeRule",
+      "updateRule": "updateRule"
+    },
+    "Bluesky.ToolsOzoneSafelinkDefsEvent.Pattern": {
+      "domain": "domain",
+      "url": "url"
+    },
+    "Bluesky.ToolsOzoneSafelinkDefsEvent.Reason": {
+      "csam": "csam",
+      "none": "none",
+      "phishing": "phishing",
+      "spam": "spam"
+    },
+    "Bluesky.ToolsOzoneSafelinkDefsUrlRule.Action": {
+      "block": "block",
+      "warn": "warn",
+      "whitelist": "whitelist"
+    },
+    "Bluesky.ToolsOzoneSafelinkDefsUrlRule.Pattern": {
+      "domain": "domain",
+      "url": "url"
+    },
+    "Bluesky.ToolsOzoneSafelinkDefsUrlRule.Reason": {
+      "csam": "csam",
+      "none": "none",
+      "phishing": "phishing",
+      "spam": "spam"
+    },
+    "Bluesky.ToolsOzoneSafelinkSyncSourceSourceRule.Action": {
+      "block": "block",
+      "warn": "warn",
+      "whitelist": "whitelist"
+    },
+    "Bluesky.ToolsOzoneSafelinkSyncSourceSourceRule.Pattern": {
+      "domain": "domain",
+      "url": "url"
+    },
+    "Bluesky.ToolsOzoneSafelinkSyncSourceSourceRule.Reason": {
+      "csam": "csam",
+      "none": "none",
+      "phishing": "phishing",
+      "spam": "spam"
+    },
+    "Bluesky.ToolsOzoneServerGetCapabilitiesNotificationConfig.Channels": {
+      "inApp": "inApp",
+      "push": "push"
+    },
+    "Bluesky.ToolsOzoneServerGetConfigViewerConfig.Role": {
+      "tools.ozone.team.defs#roleAdmin": "toolsOzoneTeamDefsRoleAdmin",
+      "tools.ozone.team.defs#roleModerator": "toolsOzoneTeamDefsRoleModerator",
+      "tools.ozone.team.defs#roleTriage": "toolsOzoneTeamDefsRoleTriage",
+      "tools.ozone.team.defs#roleVerifier": "toolsOzoneTeamDefsRoleVerifier"
+    },
+    "Bluesky.ToolsOzoneSettingDefsOption.ManagerRole": {
+      "tools.ozone.team.defs#roleAdmin": "toolsOzoneTeamDefsRoleAdmin",
+      "tools.ozone.team.defs#roleModerator": "toolsOzoneTeamDefsRoleModerator",
+      "tools.ozone.team.defs#roleTriage": "toolsOzoneTeamDefsRoleTriage",
+      "tools.ozone.team.defs#roleVerifier": "toolsOzoneTeamDefsRoleVerifier"
+    },
+    "Bluesky.ToolsOzoneSettingDefsOption.Scope": {
+      "instance": "instance",
+      "personal": "personal"
+    },
+    "Bluesky.ToolsOzoneTeamDefsMember.Role": {
+      "tools.ozone.team.defs#roleAdmin": "toolsOzoneTeamDefsRoleAdmin",
+      "tools.ozone.team.defs#roleModerator": "toolsOzoneTeamDefsRoleModerator",
+      "tools.ozone.team.defs#roleTriage": "toolsOzoneTeamDefsRoleTriage",
+      "tools.ozone.team.defs#roleVerifier": "toolsOzoneTeamDefsRoleVerifier"
+    },
+    "Bluesky.ToolsOzoneVerificationDefsVerificationView.IssuerRepo": {
+      "tools.ozone.moderation.defs.repoViewDetail.member": "toolsOzoneModerationDefsRepoViewDetailMember",
+      "tools.ozone.moderation.defs.repoViewNotFound": "toolsOzoneModerationDefsRepoViewNotFound"
+    },
+    "Bluesky.ToolsOzoneVerificationDefsVerificationView.SubjectRepo": {
+      "tools.ozone.moderation.defs.repoViewDetail.member": "toolsOzoneModerationDefsRepoViewDetailMember",
+      "tools.ozone.moderation.defs.repoViewNotFound": "toolsOzoneModerationDefsRepoViewNotFound"
+    }
+  },
   "nested": [
     "Bluesky.API.App.Bsky.Actor.Reply.GetPreferences",
     "Bluesky.API.App.Bsky.Actor.Reply.GetPreferences.Preferences",
@@ -1105,128 +3804,335 @@
     "Bluesky.API.Tools.Ozone.Verification.Request.ListVerificationsQuery",
     "Bluesky.API.Tools.Ozone.Verification.Request.ListVerificationsQuery.SortDirection",
     "Bluesky.API.Tools.Ozone.Verification.Request.RevokeVerifications",
+    "Bluesky.AppBskyActorDefsAdultContentPref.TypeValue",
+    "Bluesky.AppBskyActorDefsBskyAppStatePref.TypeValue",
+    "Bluesky.AppBskyActorDefsContentLabelPref.TypeValue",
     "Bluesky.AppBskyActorDefsContentLabelPref.Visibility",
+    "Bluesky.AppBskyActorDefsDeclaredAgePref.TypeValue",
+    "Bluesky.AppBskyActorDefsFeedViewPref.TypeValue",
+    "Bluesky.AppBskyActorDefsHiddenPostsPref.TypeValue",
+    "Bluesky.AppBskyActorDefsInterestsPref.TypeValue",
+    "Bluesky.AppBskyActorDefsLabelersPref.TypeValue",
+    "Bluesky.AppBskyActorDefsLiveEventPreferences.TypeValue",
     "Bluesky.AppBskyActorDefsMutedWord.ActorTarget",
     "Bluesky.AppBskyActorDefsMutedWord.Targets",
+    "Bluesky.AppBskyActorDefsMutedWordsPref.TypeValue",
+    "Bluesky.AppBskyActorDefsPersonalDetailsPref.TypeValue",
     "Bluesky.AppBskyActorDefsPostInteractionSettingsPref.ThreadgateAllowRules",
+    "Bluesky.AppBskyActorDefsPostInteractionSettingsPref.TypeValue",
     "Bluesky.AppBskyActorDefsProfileAssociatedActivitySubscription.AllowSubscriptions",
     "Bluesky.AppBskyActorDefsProfileAssociatedChat.AllowGroupInvites",
     "Bluesky.AppBskyActorDefsProfileAssociatedChat.AllowIncoming",
     "Bluesky.AppBskyActorDefsProfileAssociatedGerm.ShowButtonTo",
+    "Bluesky.AppBskyActorDefsProfileViewBasicMember.TypeValue",
     "Bluesky.AppBskyActorDefsSavedFeed.TypeValue",
+    "Bluesky.AppBskyActorDefsSavedFeedsPref.TypeValue",
+    "Bluesky.AppBskyActorDefsSavedFeedsPrefV2.TypeValue",
+    "Bluesky.AppBskyActorDefsStatusView.Status",
     "Bluesky.AppBskyActorDefsThreadViewPref.Sort",
+    "Bluesky.AppBskyActorDefsThreadViewPref.TypeValue",
+    "Bluesky.AppBskyActorDefsVerificationPrefs.TypeValue",
     "Bluesky.AppBskyActorDefsVerificationState.TrustedVerifierStatus",
     "Bluesky.AppBskyActorDefsVerificationState.VerifiedStatus",
     "Bluesky.AppBskyAgeassuranceDefsConfigRegion.Platforms",
     "Bluesky.AppBskyAgeassuranceDefsConfigRegion.Rules",
     "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleDefault.Access",
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleDefault.TypeValue",
     "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfAccountNewerThan.Access",
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfAccountNewerThan.TypeValue",
     "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfAccountOlderThan.Access",
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfAccountOlderThan.TypeValue",
     "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfAssuredOverAge.Access",
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfAssuredOverAge.TypeValue",
     "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfAssuredUnderAge.Access",
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfAssuredUnderAge.TypeValue",
     "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfDeclaredOverAge.Access",
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfDeclaredOverAge.TypeValue",
     "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfDeclaredUnderAge.Access",
+    "Bluesky.AppBskyAgeassuranceDefsConfigRegionRuleIfDeclaredUnderAge.TypeValue",
     "Bluesky.AppBskyAgeassuranceDefsState.Access",
     "Bluesky.AppBskyAgeassuranceDefsState.Status",
     "Bluesky.AppBskyBookmarkDefsBookmarkView.Item",
     "Bluesky.AppBskyDraftDefsDraft.ThreadgateAllow",
+    "Bluesky.AppBskyDraftDefsDraftEmbedImageMember.TypeValue",
+    "Bluesky.AppBskyEmbedExternal.TypeValue",
     "Bluesky.AppBskyEmbedExternalExternal.Thumb",
     "Bluesky.AppBskyEmbedExternalExternal.Thumb.Ref",
+    "Bluesky.AppBskyEmbedExternalExternal.Thumb.TypeValue",
     "Bluesky.AppBskyEmbedExternalView.Data",
+    "Bluesky.AppBskyEmbedExternalViewArticleMember.TypeValue",
+    "Bluesky.AppBskyEmbedExternalViewArticlePublicationMember.TypeValue",
+    "Bluesky.AppBskyEmbedExternalViewGalleryImage.TypeValue",
+    "Bluesky.AppBskyEmbedExternalViewGalleryMember.TypeValue",
+    "Bluesky.AppBskyEmbedExternalViewLivestreamMember.TypeValue",
     "Bluesky.AppBskyEmbedExternalViewMember.Data",
+    "Bluesky.AppBskyEmbedExternalViewMember.TypeValue",
+    "Bluesky.AppBskyEmbedGallery.TypeValue",
     "Bluesky.AppBskyEmbedGalleryImage.Image",
     "Bluesky.AppBskyEmbedGalleryImage.Image.Ref",
+    "Bluesky.AppBskyEmbedGalleryImage.Image.TypeValue",
+    "Bluesky.AppBskyEmbedGalleryImage.TypeValue",
+    "Bluesky.AppBskyEmbedGalleryView.TypeValue",
+    "Bluesky.AppBskyEmbedGalleryViewImage.TypeValue",
     "Bluesky.AppBskyEmbedGetEmbedExternalViewValidationError.Code",
+    "Bluesky.AppBskyEmbedImages.TypeValue",
     "Bluesky.AppBskyEmbedImagesImage.Image",
     "Bluesky.AppBskyEmbedImagesImage.Image.Ref",
+    "Bluesky.AppBskyEmbedImagesImage.Image.TypeValue",
+    "Bluesky.AppBskyEmbedImagesView.TypeValue",
+    "Bluesky.AppBskyEmbedRecordMember.TypeValue",
     "Bluesky.AppBskyEmbedRecordView.Record",
+    "Bluesky.AppBskyEmbedRecordViewBlocked.Blocked",
+    "Bluesky.AppBskyEmbedRecordViewBlocked.TypeValue",
+    "Bluesky.AppBskyEmbedRecordViewDetached.Detached",
+    "Bluesky.AppBskyEmbedRecordViewDetached.TypeValue",
     "Bluesky.AppBskyEmbedRecordViewMember.Record",
+    "Bluesky.AppBskyEmbedRecordViewMember.TypeValue",
+    "Bluesky.AppBskyEmbedRecordViewNotFound.NotFound",
+    "Bluesky.AppBskyEmbedRecordViewNotFound.TypeValue",
     "Bluesky.AppBskyEmbedRecordViewRecord.Embeds",
+    "Bluesky.AppBskyEmbedRecordViewRecord.TypeValue",
     "Bluesky.AppBskyEmbedRecordWithMedia.Media",
+    "Bluesky.AppBskyEmbedRecordWithMedia.TypeValue",
     "Bluesky.AppBskyEmbedRecordWithMediaView.Media",
+    "Bluesky.AppBskyEmbedRecordWithMediaView.TypeValue",
     "Bluesky.AppBskyEmbedVideo.Presentation",
+    "Bluesky.AppBskyEmbedVideo.TypeValue",
     "Bluesky.AppBskyEmbedVideoCaption.File",
     "Bluesky.AppBskyEmbedVideoCaption.File.Ref",
+    "Bluesky.AppBskyEmbedVideoCaption.File.TypeValue",
     "Bluesky.AppBskyEmbedVideoView.Presentation",
+    "Bluesky.AppBskyEmbedVideoView.TypeValue",
+    "Bluesky.AppBskyFeedDefsBlockedPost.Blocked",
+    "Bluesky.AppBskyFeedDefsBlockedPost.TypeValue",
     "Bluesky.AppBskyFeedDefsFeedViewPost.Reason",
     "Bluesky.AppBskyFeedDefsGeneratorView.ContentMode",
     "Bluesky.AppBskyFeedDefsGeneratorViewMember.ContentMode",
+    "Bluesky.AppBskyFeedDefsGeneratorViewMember.TypeValue",
     "Bluesky.AppBskyFeedDefsInteraction.Event",
     "Bluesky.AppBskyFeedDefsInteraction.ViewContext",
+    "Bluesky.AppBskyFeedDefsNotFoundPost.NotFound",
+    "Bluesky.AppBskyFeedDefsNotFoundPost.TypeValue",
     "Bluesky.AppBskyFeedDefsPostView.Embed",
     "Bluesky.AppBskyFeedDefsPostViewMember.Embed",
+    "Bluesky.AppBskyFeedDefsPostViewMember.TypeValue",
+    "Bluesky.AppBskyFeedDefsReasonPin.TypeValue",
+    "Bluesky.AppBskyFeedDefsReasonRepost.TypeValue",
     "Bluesky.AppBskyFeedDefsReplyRef.Parent",
     "Bluesky.AppBskyFeedDefsReplyRef.Root",
     "Bluesky.AppBskyFeedDefsSkeletonFeedPost.Reason",
+    "Bluesky.AppBskyFeedDefsSkeletonReasonPin.TypeValue",
+    "Bluesky.AppBskyFeedDefsSkeletonReasonRepost.TypeValue",
     "Bluesky.AppBskyFeedDefsThreadViewPost.Parent",
     "Bluesky.AppBskyFeedDefsThreadViewPost.Replies",
+    "Bluesky.AppBskyFeedDefsThreadViewPost.TypeValue",
     "Bluesky.AppBskyFeedPost.Embed",
+    "Bluesky.AppBskyFeedPost.TypeValue",
+    "Bluesky.AppBskyFeedPostgateDisableRule.TypeValue",
+    "Bluesky.AppBskyFeedThreadgateFollowerRule.TypeValue",
+    "Bluesky.AppBskyFeedThreadgateFollowingRule.TypeValue",
+    "Bluesky.AppBskyFeedThreadgateListRule.TypeValue",
+    "Bluesky.AppBskyFeedThreadgateMentionRule.TypeValue",
     "Bluesky.AppBskyGraphDefsListView.Purpose",
     "Bluesky.AppBskyGraphDefsListViewBasic.Purpose",
     "Bluesky.AppBskyGraphDefsListViewMember.Purpose",
+    "Bluesky.AppBskyGraphDefsListViewMember.TypeValue",
+    "Bluesky.AppBskyGraphDefsNotFoundActor.NotFound",
+    "Bluesky.AppBskyGraphDefsNotFoundActor.TypeValue",
+    "Bluesky.AppBskyGraphDefsRelationship.TypeValue",
+    "Bluesky.AppBskyGraphDefsStarterPackViewBasicMember.TypeValue",
     "Bluesky.AppBskyLabelerDefsLabelerPolicies.LabelValues",
+    "Bluesky.AppBskyLabelerDefsLabelerView.TypeValue",
     "Bluesky.AppBskyLabelerDefsLabelerViewDetailed.ReasonTypes",
     "Bluesky.AppBskyLabelerDefsLabelerViewDetailed.SubjectTypes",
+    "Bluesky.AppBskyLabelerDefsLabelerViewDetailed.TypeValue",
     "Bluesky.AppBskyNotificationDefsChatPreference.Include",
     "Bluesky.AppBskyNotificationDefsFilterablePreference.Include",
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsContactMatchNotification.TypeValue",
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsFollowBackNotification.TypeValue",
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsFollowGroup.TypeValue",
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsGeneratorLikeGroup.TypeValue",
     "Bluesky.AppBskyNotificationGetGroupedNotificationsGroup.Kind",
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsLikeGroup.TypeValue",
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsLikeViaRepostGroup.TypeValue",
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsMentionNotification.TypeValue",
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsMultiPostLikeGroup.TypeValue",
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsMultiPostLikeViaRepostGroup.TypeValue",
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsMultiPostRepostGroup.TypeValue",
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsMultiPostRepostViaRepostGroup.TypeValue",
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsQuoteNotification.TypeValue",
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsReplyNotification.TypeValue",
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsRepostGroup.TypeValue",
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsRepostViaRepostGroup.TypeValue",
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsStarterPackJoinedNotification.TypeValue",
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsSubscribedPostGroup.TypeValue",
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsUnverifiedNotification.TypeValue",
+    "Bluesky.AppBskyNotificationGetGroupedNotificationsVerifiedNotification.TypeValue",
     "Bluesky.AppBskyNotificationListNotificationsNotification.Reason",
     "Bluesky.AppBskyRichtextFacet.Features",
+    "Bluesky.AppBskyRichtextFacetLink.TypeValue",
+    "Bluesky.AppBskyRichtextFacetMention.TypeValue",
+    "Bluesky.AppBskyRichtextFacetTag.TypeValue",
     "Bluesky.AppBskyUnspeccedDefsAgeAssuranceState.Status",
+    "Bluesky.AppBskyUnspeccedDefsThreadItemBlocked.TypeValue",
+    "Bluesky.AppBskyUnspeccedDefsThreadItemNoUnauthenticated.TypeValue",
+    "Bluesky.AppBskyUnspeccedDefsThreadItemNotFound.TypeValue",
+    "Bluesky.AppBskyUnspeccedDefsThreadItemPost.TypeValue",
     "Bluesky.AppBskyUnspeccedGetAtmosphereRecommendationsItem.View",
     "Bluesky.AppBskyUnspeccedGetAtmosphereRecommendedActivityItem.View",
     "Bluesky.AppBskyUnspeccedGetAtmosphereRecordViewsRecordView.View",
+    "Bluesky.AppBskyUnspeccedGetAtmosphereTimelineV2ActivityActorGroup.TypeValue",
+    "Bluesky.AppBskyUnspeccedGetAtmosphereTimelineV2ActivityItem.TypeValue",
     "Bluesky.AppBskyUnspeccedGetAtmosphereTimelineV2ActivitySubject.View",
+    "Bluesky.AppBskyUnspeccedGetAtmosphereTimelineV2ActivitySubjectGroup.TypeValue",
     "Bluesky.AppBskyUnspeccedGetPostThreadV2ThreadItem.Value",
     "Bluesky.AppBskyUnspeccedGetTaggedSuggestionsSuggestion.SubjectType",
     "Bluesky.AppBskyVideoDefsJobStatus.FailureCode",
     "Bluesky.AppBskyVideoDefsJobStatus.State",
     "Bluesky.Blob.Ref",
+    "Bluesky.Blob.TypeValue",
+    "Bluesky.ChatBskyActorDefsDirectConvoMember.TypeValue",
     "Bluesky.ChatBskyActorDefsGroupConvoMember.Role",
+    "Bluesky.ChatBskyActorDefsGroupConvoMember.TypeValue",
+    "Bluesky.ChatBskyActorDefsPastGroupConvoMember.TypeValue",
     "Bluesky.ChatBskyActorDefsProfileViewBasic.Kind",
+    "Bluesky.ChatBskyConvoDefsConvoRef.TypeValue",
     "Bluesky.ChatBskyConvoDefsConvoView.Kind",
     "Bluesky.ChatBskyConvoDefsConvoView.LastMessage",
     "Bluesky.ChatBskyConvoDefsConvoView.Status",
     "Bluesky.ChatBskyConvoDefsConvoViewMember.Kind",
     "Bluesky.ChatBskyConvoDefsConvoViewMember.LastMessage",
     "Bluesky.ChatBskyConvoDefsConvoViewMember.Status",
+    "Bluesky.ChatBskyConvoDefsConvoViewMember.TypeValue",
+    "Bluesky.ChatBskyConvoDefsDeletedMessageViewMember.TypeValue",
+    "Bluesky.ChatBskyConvoDefsDirectConvo.TypeValue",
     "Bluesky.ChatBskyConvoDefsGroupConvo.LockStatus",
+    "Bluesky.ChatBskyConvoDefsGroupConvo.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogAcceptConvo.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogAddMember.TypeValue",
     "Bluesky.ChatBskyConvoDefsLogAddReaction.Message",
+    "Bluesky.ChatBskyConvoDefsLogAddReaction.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogApproveJoinRequest.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogBeginConvo.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogCreateJoinLink.TypeValue",
     "Bluesky.ChatBskyConvoDefsLogCreateMessage.Message",
+    "Bluesky.ChatBskyConvoDefsLogCreateMessage.TypeValue",
     "Bluesky.ChatBskyConvoDefsLogDeleteMessage.Message",
+    "Bluesky.ChatBskyConvoDefsLogDeleteMessage.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogDisableJoinLink.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogEditGroup.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogEditJoinLink.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogEnableJoinLink.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogIncomingJoinRequest.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogLeaveConvo.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogLockConvo.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogLockConvoPermanently.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogMemberJoin.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogMemberLeave.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogMuteConvo.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogOutgoingJoinRequest.TypeValue",
     "Bluesky.ChatBskyConvoDefsLogReadConvo.Message",
+    "Bluesky.ChatBskyConvoDefsLogReadConvo.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogReadJoinRequests.TypeValue",
     "Bluesky.ChatBskyConvoDefsLogReadMessage.Message",
+    "Bluesky.ChatBskyConvoDefsLogReadMessage.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogRejectJoinRequest.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogRemoveMember.TypeValue",
     "Bluesky.ChatBskyConvoDefsLogRemoveReaction.Message",
+    "Bluesky.ChatBskyConvoDefsLogRemoveReaction.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogUnlockConvo.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogUnmuteConvo.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogWithdrawIncomingJoinRequest.TypeValue",
+    "Bluesky.ChatBskyConvoDefsLogWithdrawOutgoingJoinRequest.TypeValue",
+    "Bluesky.ChatBskyConvoDefsMessageAndReactionView.TypeValue",
+    "Bluesky.ChatBskyConvoDefsMessageBeforeUserJoinedGroupView.TypeValue",
     "Bluesky.ChatBskyConvoDefsMessageInput.Embed",
+    "Bluesky.ChatBskyConvoDefsMessageRef.TypeValue",
     "Bluesky.ChatBskyConvoDefsMessageView.Embed",
     "Bluesky.ChatBskyConvoDefsMessageView.ReplyTo",
     "Bluesky.ChatBskyConvoDefsMessageViewMember.Embed",
     "Bluesky.ChatBskyConvoDefsMessageViewMember.ReplyTo",
+    "Bluesky.ChatBskyConvoDefsMessageViewMember.TypeValue",
     "Bluesky.ChatBskyConvoDefsSystemMessageDataAddMember.Role",
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataAddMember.TypeValue",
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataCreateJoinLink.TypeValue",
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataDisableJoinLink.TypeValue",
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataEditGroup.TypeValue",
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataEditJoinLink.TypeValue",
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataEnableJoinLink.TypeValue",
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataLockConvo.TypeValue",
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataLockConvoPermanently.TypeValue",
     "Bluesky.ChatBskyConvoDefsSystemMessageDataMemberJoin.Role",
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataMemberJoin.TypeValue",
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataMemberLeave.TypeValue",
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataRemoveMember.TypeValue",
+    "Bluesky.ChatBskyConvoDefsSystemMessageDataUnlockConvo.TypeValue",
     "Bluesky.ChatBskyConvoDefsSystemMessageView.Data",
     "Bluesky.ChatBskyConvoDefsSystemMessageViewMember.Data",
+    "Bluesky.ChatBskyConvoDefsSystemMessageViewMember.TypeValue",
+    "Bluesky.ChatBskyEmbedJoinLink.TypeValue",
     "Bluesky.ChatBskyEmbedJoinLinkView.JoinLinkPreview",
+    "Bluesky.ChatBskyEmbedJoinLinkView.TypeValue",
+    "Bluesky.ChatBskyGroupDefsDisabledJoinLinkPreviewView.TypeValue",
+    "Bluesky.ChatBskyGroupDefsInvalidJoinLinkPreviewView.TypeValue",
     "Bluesky.ChatBskyGroupDefsJoinLinkPreviewView.JoinRule",
+    "Bluesky.ChatBskyGroupDefsJoinLinkPreviewView.TypeValue",
     "Bluesky.ChatBskyGroupDefsJoinLinkView.EnabledStatus",
     "Bluesky.ChatBskyGroupDefsJoinLinkView.JoinRule",
+    "Bluesky.ChatBskyGroupDefsJoinRequestConvoView.TypeValue",
     "Bluesky.ChatBskyModerationDefsConvoView.Kind",
+    "Bluesky.ChatBskyModerationDefsDirectConvo.TypeValue",
     "Bluesky.ChatBskyModerationDefsGroupConvo.LockStatus",
+    "Bluesky.ChatBskyModerationDefsGroupConvo.TypeValue",
     "Bluesky.ChatBskyNotificationDefsChatPreference.Include",
+    "Bluesky.ComAtprotoAdminDefsRepoBlobRef.TypeValue",
+    "Bluesky.ComAtprotoAdminDefsRepoRef.TypeValue",
     "Bluesky.ComAtprotoLabelDefsLabel.Sig",
     "Bluesky.ComAtprotoLabelDefsLabelValueDefinition.Blurs",
     "Bluesky.ComAtprotoLabelDefsLabelValueDefinition.DefaultSetting",
     "Bluesky.ComAtprotoLabelDefsLabelValueDefinition.Severity",
+    "Bluesky.ComAtprotoLabelDefsSelfLabels.TypeValue",
+    "Bluesky.ComAtprotoLexiconSchema.TypeValue",
+    "Bluesky.ComAtprotoManagedspacePolicy.TypeValue",
+    "Bluesky.ComAtprotoMemberspacePolicy.TypeValue",
+    "Bluesky.ComAtprotoPersonalspacePolicy.TypeValue",
+    "Bluesky.ComAtprotoRepoApplyWritesCreate.TypeValue",
+    "Bluesky.ComAtprotoRepoApplyWritesCreateResult.TypeValue",
     "Bluesky.ComAtprotoRepoApplyWritesCreateResult.ValidationStatus",
+    "Bluesky.ComAtprotoRepoApplyWritesDelete.TypeValue",
+    "Bluesky.ComAtprotoRepoApplyWritesDeleteResult.TypeValue",
+    "Bluesky.ComAtprotoRepoApplyWritesUpdate.TypeValue",
+    "Bluesky.ComAtprotoRepoApplyWritesUpdateResult.TypeValue",
     "Bluesky.ComAtprotoRepoApplyWritesUpdateResult.ValidationStatus",
+    "Bluesky.ComAtprotoRepoStrongRefMember.TypeValue",
+    "Bluesky.ComAtprotoSpaceApplyWritesCreate.TypeValue",
+    "Bluesky.ComAtprotoSpaceApplyWritesCreateResult.TypeValue",
     "Bluesky.ComAtprotoSpaceApplyWritesCreateResult.ValidationStatus",
+    "Bluesky.ComAtprotoSpaceApplyWritesDelete.TypeValue",
+    "Bluesky.ComAtprotoSpaceApplyWritesDeleteResult.TypeValue",
+    "Bluesky.ComAtprotoSpaceApplyWritesUpdate.TypeValue",
+    "Bluesky.ComAtprotoSpaceApplyWritesUpdateResult.TypeValue",
     "Bluesky.ComAtprotoSpaceApplyWritesUpdateResult.ValidationStatus",
     "Bluesky.ComAtprotoSpaceDefsCommit.Data",
+    "Bluesky.ComAtprotoSpaceDefsRepoRemoved.TypeValue",
     "Bluesky.ComAtprotoSpaceDefsRepoWrite.Data",
+    "Bluesky.ComAtprotoSpaceDefsRepoWrite.TypeValue",
     "Bluesky.ComAtprotoSpaceListSpacesSpaceView.Data",
+    "Bluesky.ComAtprotoSpaceNotifySpaceUpdateRegistrationExpired.TypeValue",
+    "Bluesky.ComAtprotoSpaceNotifySpaceUpdateSpaceDeleted.TypeValue",
     "Bluesky.ComAtprotoSyncListHostsHost.Status",
     "Bluesky.ComAtprotoSyncListReposRepo.Status",
+    "Bluesky.ComAtprotoTempCheckHandleAvailabilityResultAvailable.TypeValue",
+    "Bluesky.ComAtprotoTempCheckHandleAvailabilityResultUnavailable.TypeValue",
+    "Bluesky.ToolsOzoneHostingGetAccountHistoryAccountCreated.TypeValue",
+    "Bluesky.ToolsOzoneHostingGetAccountHistoryEmailConfirmed.TypeValue",
+    "Bluesky.ToolsOzoneHostingGetAccountHistoryEmailUpdated.TypeValue",
     "Bluesky.ToolsOzoneHostingGetAccountHistoryEvent.Details",
+    "Bluesky.ToolsOzoneHostingGetAccountHistoryHandleUpdated.TypeValue",
+    "Bluesky.ToolsOzoneHostingGetAccountHistoryPasswordUpdated.TypeValue",
+    "Bluesky.ToolsOzoneInboxAppealActionedSubjectActionRef.TypeValue",
+    "Bluesky.ToolsOzoneInboxAppealActionedSubjectLabelRef.TypeValue",
+    "Bluesky.ToolsOzoneInboxAppealActionedSubjectTakedownRef.TypeValue",
     "Bluesky.ToolsOzoneInboxClaimPushNotificationsItem.Category",
     "Bluesky.ToolsOzoneInboxClaimPushNotificationsItem.Target",
     "Bluesky.ToolsOzoneInboxDefsActionView.Scope",
@@ -1240,10 +4146,13 @@
     "Bluesky.ToolsOzoneInboxDefsNotification.Target",
     "Bluesky.ToolsOzoneInboxDefsReportRef.Status",
     "Bluesky.ToolsOzoneInboxDefsReportRef.Subject",
+    "Bluesky.ToolsOzoneInboxDefsReportRef.TypeValue",
     "Bluesky.ToolsOzoneInboxDefsStandingRef.PreviousStanding",
     "Bluesky.ToolsOzoneInboxDefsStandingRef.Standing",
+    "Bluesky.ToolsOzoneInboxDefsStandingRef.TypeValue",
     "Bluesky.ToolsOzoneInboxDefsSubjectRef.AppealOutcome",
     "Bluesky.ToolsOzoneInboxDefsSubjectRef.Subject",
+    "Bluesky.ToolsOzoneInboxDefsSubjectRef.TypeValue",
     "Bluesky.ToolsOzoneInboxDefsSubjectView.Subject",
     "Bluesky.ToolsOzoneInboxDefsSubjectViewDetail.Subject",
     "Bluesky.ToolsOzoneInboxGetReportAccountStatus.Enforcement",
@@ -1256,20 +4165,56 @@
     "Bluesky.ToolsOzoneInboxListReportsReportView.Status",
     "Bluesky.ToolsOzoneInboxListReportsReportView.Subject",
     "Bluesky.ToolsOzoneModerationDefsAccountEvent.Status",
+    "Bluesky.ToolsOzoneModerationDefsAccountEvent.TypeValue",
     "Bluesky.ToolsOzoneModerationDefsAccountHosting.Status",
+    "Bluesky.ToolsOzoneModerationDefsAccountHosting.TypeValue",
     "Bluesky.ToolsOzoneModerationDefsAgeAssuranceEvent.Access",
     "Bluesky.ToolsOzoneModerationDefsAgeAssuranceEvent.Status",
+    "Bluesky.ToolsOzoneModerationDefsAgeAssuranceEvent.TypeValue",
     "Bluesky.ToolsOzoneModerationDefsAgeAssuranceOverrideEvent.Access",
     "Bluesky.ToolsOzoneModerationDefsAgeAssuranceOverrideEvent.Status",
+    "Bluesky.ToolsOzoneModerationDefsAgeAssuranceOverrideEvent.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsAgeAssurancePurgeEvent.TypeValue",
     "Bluesky.ToolsOzoneModerationDefsBlobView.Details",
+    "Bluesky.ToolsOzoneModerationDefsCancelScheduledTakedownEvent.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsConvoView.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsIdentityEvent.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsImageDetails.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsModEventAcknowledge.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsModEventComment.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsModEventDivert.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsModEventEmail.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsModEventEscalate.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsModEventLabel.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsModEventMute.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsModEventMuteReporter.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsModEventPriorityScore.TypeValue",
     "Bluesky.ToolsOzoneModerationDefsModEventReport.ReportType",
+    "Bluesky.ToolsOzoneModerationDefsModEventReport.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsModEventResolveAppeal.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsModEventReverseTakedown.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsModEventTag.TypeValue",
     "Bluesky.ToolsOzoneModerationDefsModEventTakedown.TargetServices",
+    "Bluesky.ToolsOzoneModerationDefsModEventTakedown.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsModEventUnmute.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsModEventUnmuteReporter.TypeValue",
     "Bluesky.ToolsOzoneModerationDefsModEventView.Event",
     "Bluesky.ToolsOzoneModerationDefsModEventView.Subject",
     "Bluesky.ToolsOzoneModerationDefsModEventViewDetail.Event",
     "Bluesky.ToolsOzoneModerationDefsModEventViewDetail.Subject",
     "Bluesky.ToolsOzoneModerationDefsRecordEvent.Op",
+    "Bluesky.ToolsOzoneModerationDefsRecordEvent.TypeValue",
     "Bluesky.ToolsOzoneModerationDefsRecordHosting.Status",
+    "Bluesky.ToolsOzoneModerationDefsRecordHosting.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsRecordView.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsRecordViewDetailMember.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsRecordViewNotFound.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsRepoViewDetailMember.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsRepoViewMember.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsRepoViewNotFound.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsRevokeAccountCredentialsEvent.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsScheduleTakedownEvent.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsScheduledActionView.Action",
     "Bluesky.ToolsOzoneModerationDefsScheduledActionView.Status",
     "Bluesky.ToolsOzoneModerationDefsSubjectStatusView.AgeAssuranceState",
     "Bluesky.ToolsOzoneModerationDefsSubjectStatusView.AgeAssuranceUpdatedBy",
@@ -1277,6 +4222,7 @@
     "Bluesky.ToolsOzoneModerationDefsSubjectStatusView.ReviewState",
     "Bluesky.ToolsOzoneModerationDefsSubjectStatusView.Subject",
     "Bluesky.ToolsOzoneModerationDefsSubjectView.TypeValue",
+    "Bluesky.ToolsOzoneModerationDefsVideoDetails.TypeValue",
     "Bluesky.ToolsOzoneModerationEmitEventReportAction.SubjectTypes",
     "Bluesky.ToolsOzoneModerationEmitEventReportAction.Subjects",
     "Bluesky.ToolsOzoneModerationEmitEventsFailedEvent.ErrorName",
@@ -1284,17 +4230,25 @@
     "Bluesky.ToolsOzoneModerationEmitEventsSubjectEntry.Subject",
     "Bluesky.ToolsOzoneModerationGetAccountTimelineTimelineItemSummary.EventSubjectType",
     "Bluesky.ToolsOzoneModerationGetAccountTimelineTimelineItemSummary.EventType",
+    "Bluesky.ToolsOzoneModerationScheduleActionTakedown.TypeValue",
     "Bluesky.ToolsOzoneQueueDefsQueueView.SubjectTypes",
     "Bluesky.ToolsOzoneReportDefsAssignmentActivity.PreviousStatus",
+    "Bluesky.ToolsOzoneReportDefsAssignmentActivity.TypeValue",
     "Bluesky.ToolsOzoneReportDefsCloseActivity.PreviousStatus",
+    "Bluesky.ToolsOzoneReportDefsCloseActivity.TypeValue",
     "Bluesky.ToolsOzoneReportDefsEscalationActivity.PreviousStatus",
+    "Bluesky.ToolsOzoneReportDefsEscalationActivity.TypeValue",
+    "Bluesky.ToolsOzoneReportDefsNoteActivity.TypeValue",
     "Bluesky.ToolsOzoneReportDefsQueueActivity.PreviousStatus",
+    "Bluesky.ToolsOzoneReportDefsQueueActivity.TypeValue",
     "Bluesky.ToolsOzoneReportDefsReopenActivity.PreviousStatus",
+    "Bluesky.ToolsOzoneReportDefsReopenActivity.TypeValue",
     "Bluesky.ToolsOzoneReportDefsReportActivityView.Activity",
     "Bluesky.ToolsOzoneReportDefsReportView.ReportType",
     "Bluesky.ToolsOzoneReportDefsReportView.Status",
     "Bluesky.ToolsOzoneReportDefsUnassignmentActivity.NextStatus",
     "Bluesky.ToolsOzoneReportDefsUnassignmentActivity.PreviousStatus",
+    "Bluesky.ToolsOzoneReportDefsUnassignmentActivity.TypeValue",
     "Bluesky.ToolsOzoneReportQueryModeratorActivityActivityRow.Source",
     "Bluesky.ToolsOzoneSafelinkDefsEvent.Action",
     "Bluesky.ToolsOzoneSafelinkDefsEvent.EventType",

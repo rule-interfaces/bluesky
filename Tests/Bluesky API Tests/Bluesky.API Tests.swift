@@ -1,5 +1,6 @@
 import Bluesky_API
 import Byte
+import Coder
 import HTTP
 import HTTP_Router
 import HTTP_Router_Interface
@@ -55,7 +56,7 @@ extension Bluesky.API.Test.Unit {
         #expect(wire.request?.method == .post)
         #expect(wire.request?.target.reference == "/xrpc/com.atproto.server.createSession")
         #expect(text(wire.request?.content) == #"{"identifier":"lantern.example","password":"abcd-efgh-ijkl-mnop"}"#)
-        #expect(session.accessJwt == "access" && session.did == "did:plc:invented")
+        #expect(session.accessJwt == "access" && session.did == invented)
     }
 
     @Test
@@ -78,7 +79,7 @@ extension Bluesky.API.Test.Unit {
         let wire = Wire(#"{"uri":"at://did:plc:invented/app.bsky.feed.post/k","cid":"bafyinvented"}"#)
         let post = Bluesky.AppBskyFeedPost(text: "A lantern.", createdAt: moment)
         _ = try await wire.api.com.atproto.repo.createRecord(
-            .init(repo: "did:plc:invented", collection: Bluesky.AppBskyFeedPost.collection, record: try post.record(), rkey: key.description)
+            .init(repo: account, collection: Bluesky.AppBskyFeedPost.collection, record: try post.record(), rkey: recordKey)
         )
 
         #expect(wire.request?.method == .post)
@@ -94,7 +95,7 @@ extension Bluesky.API.Test.Unit {
     func `a record is found by its repository, collection and key in the query`() async throws {
         let wire = Wire(#"{"uri":"at://did:plc:invented/app.bsky.feed.post/k","cid":"bafyinvented","value":{}}"#)
         _ = try await wire.api.com.atproto.repo.getRecord(
-            .init(repo: "did:plc:invented", collection: "app.bsky.feed.post", rkey: key.description)
+            .init(repo: account, collection: Bluesky.AppBskyFeedPost.collection, rkey: recordKey)
         )
 
         #expect(wire.request?.method == .get)
@@ -107,7 +108,7 @@ extension Bluesky.API.Test.Unit {
     @Test
     func `a whole video goes as mp4 with the account and its name in the query`() async throws {
         let wire = Wire(#"{"jobStatus":\#(Bluesky.API.Test.status)}"#)
-        _ = try await wire.api.app.bsky.video.uploadVideo(.init(did: "did:plc:invented", name: "film.mp4"), [1, 2, 3].map(Byte.init(bitPattern:)))
+        _ = try await wire.api.app.bsky.video.uploadVideo(.init(did: invented, name: "film.mp4"), [1, 2, 3].map(Byte.init(bitPattern:)))
 
         #expect(wire.request?.method == .post)
         #expect(wire.request?.target.reference == "/xrpc/app.bsky.video.uploadVideo?did=did:plc:invented&name=film.mp4")
@@ -165,7 +166,7 @@ extension Bluesky.API.Test.Unit {
                 .badRequest
             )
         ) {
-            try await refused.api.com.atproto.repo.getRecord(.init(repo: "did:plc:invented", collection: "c", rkey: "k"))
+            try await refused.api.com.atproto.repo.getRecord(.init(repo: account, collection: Bluesky.AppBskyFeedPost.collection, rkey: recordKey))
         }
         await #expect(throws: Bluesky.Failure.refused(Bluesky.Error(), .badGateway)) {
             try await Wire("down", status: .badGateway).api.app.bsky.video.getUploadLimits()

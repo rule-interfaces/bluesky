@@ -1,225 +1,267 @@
-import Coder_Macros
-public import Form
-public import Form_Macros
-public import HTTP
-import HTTP_Router_Form
-public import HTTP_Router_Interface
-public import HTTP_Router_JSON
-import IETF_RFC_9110
-public import Interface
-public import JSON
-public import JSON_Macros
+public import Bluesky
+public import Bluesky_API_Contracts_3
+public import Bluesky_AT_Protocol
+public import Bluesky_Types
+public import Bluesky_Types_1
+public import Coder
+public import IETF_RFC_3339
+public import IETF_RFC_3986
+public import W3C_DID
 
-extension Bluesky.API.Tools.Ozone {
-    @Interface(inputConformances: ["Swift.Hashable", "Swift.Sendable"])
-    public struct Set: Set.Interface, Sendable {
-        public protocol Interface {
-            func addValues(_ request: Bluesky.API.Tools.Ozone.Set.Request.AddValues) async throws(Bluesky.Failure)
-            func deleteSet(_ request: Bluesky.API.Tools.Ozone.Set.Request.DeleteSet) async throws(Bluesky.Failure) -> JSON
-            func deleteValues(_ request: Bluesky.API.Tools.Ozone.Set.Request.DeleteValues) async throws(Bluesky.Failure)
-            func getValues(_ query: Bluesky.API.Tools.Ozone.Set.Request.GetValuesQuery) async throws(Bluesky.Failure) -> Bluesky.API.Tools.Ozone.Set.Reply.GetValues
-            func querySets(_ query: Bluesky.API.Tools.Ozone.Set.Request.QuerySetsQuery) async throws(Bluesky.Failure) -> Bluesky.API.Tools.Ozone.Set.Reply.QuerySets
-            func upsertSet(_ request: Bluesky.API.Tools.Ozone.Set.Request.UpsertSet) async throws(Bluesky.Failure) -> Bluesky.ToolsOzoneSetDefsSetView
-        }
+extension Bluesky.Path.Tools.Ozone {
+    public struct Moderation: Sendable {
+        package let contract: BlueskyContracts.API
     }
 }
 
-extension Bluesky.API.Tools.Ozone.Set: HTTP.Interface {}
+extension Bluesky.Path.Tools.Ozone {
+    public var moderation: Bluesky.Path.Tools.Ozone.Moderation { .init(contract: contract) }
+}
 
-extension Bluesky.API.Tools.Ozone.Set.AddValues: HTTP.Acknowledged {
-    @HTTP.Route<Input>.Builder
-    public static var route: HTTP.Route<Input> {
-        .post
-        "xrpc/tools.ozone.set.addValues"
-        HTTP.Body.json(Bluesky.API.Tools.Ozone.Set.Request.AddValues.self)
+extension Bluesky.Path.Tools.Ozone.Moderation {
+    public func cancelScheduledActions(
+        subjects: [Coder::Coder.Text<W3C.DID>],
+        comment: String? = nil
+    ) async throws(Bluesky.Failure) -> Bluesky.ToolsOzoneModerationCancelScheduledActionsCancellationResults {
+        try await self.contract.tools.ozone.moderation.cancelScheduledActions(BlueskyContracts3.Tools.Ozone.Moderation.Request.CancelScheduledActions(subjects: subjects, comment: comment))
     }
-}
 
-extension Bluesky.API.Tools.Ozone.Set.DeleteSet: HTTP.Operation {
-    @HTTP.Route<Input>.Builder
-    public static var route: HTTP.Route<Input> {
-        .post
-        "xrpc/tools.ozone.set.deleteSet"
-        HTTP.Body.json(Bluesky.API.Tools.Ozone.Set.Request.DeleteSet.self)
+    public func emitEvent(
+        event: BlueskyContracts3.Tools.Ozone.Moderation.Request.EmitEvent.Event,
+        subject: BlueskyContracts3.Tools.Ozone.Moderation.Request.EmitEvent.Subject,
+        createdBy: Coder::Coder.Text<W3C.DID>,
+        subjectBlobCids: [Coder::Coder.Text<Bluesky.ATProtocol.CID>]? = nil,
+        modTool: Bluesky.ToolsOzoneModerationDefsModTool? = nil,
+        externalId: String? = nil,
+        reportAction: Bluesky.ToolsOzoneModerationEmitEventReportAction? = nil
+    ) async throws(Bluesky.Failure) -> Bluesky.ToolsOzoneModerationDefsModEventView {
+        try await self.contract.tools.ozone.moderation.emitEvent(
+            BlueskyContracts3.Tools.Ozone.Moderation.Request.EmitEvent(
+                event: event,
+                subject: subject,
+                createdBy: createdBy,
+                subjectBlobCids: subjectBlobCids,
+                modTool: modTool,
+                externalId: externalId,
+                reportAction: reportAction
+            )
+        )
     }
-}
 
-extension Bluesky.API.Tools.Ozone.Set.DeleteValues: HTTP.Acknowledged {
-    @HTTP.Route<Input>.Builder
-    public static var route: HTTP.Route<Input> {
-        .post
-        "xrpc/tools.ozone.set.deleteValues"
-        HTTP.Body.json(Bluesky.API.Tools.Ozone.Set.Request.DeleteValues.self)
+    public func emitEvents(
+        event: BlueskyContracts3.Tools.Ozone.Moderation.Request.EmitEvents.Event,
+        subjects: [Bluesky.ToolsOzoneModerationEmitEventsSubjectEntry],
+        createdBy: Coder::Coder.Text<W3C.DID>,
+        modTool: Bluesky.ToolsOzoneModerationDefsModTool? = nil
+    ) async throws(Bluesky.Failure) -> BlueskyContracts3.Tools.Ozone.Moderation.Reply.EmitEvents {
+        try await self.contract.tools.ozone.moderation.emitEvents(BlueskyContracts3.Tools.Ozone.Moderation.Request.EmitEvents(event: event, subjects: subjects, createdBy: createdBy, modTool: modTool))
     }
-}
 
-extension Bluesky.API.Tools.Ozone.Set.GetValues: HTTP.Operation {
-    @HTTP.Route<Input>.Builder
-    public static var route: HTTP.Route<Input> {
-        .get
-        "xrpc/tools.ozone.set.getValues"
-        HTTP.Query.form(Bluesky.API.Tools.Ozone.Set.Request.GetValuesQuery.self)
+    public func getAccountPreferences(did: Coder::Coder.Text<W3C.DID>) async throws(Bluesky.Failure) -> BlueskyContracts3.Tools.Ozone.Moderation.Reply.GetAccountPreferences {
+        try await self.contract.tools.ozone.moderation.getAccountPreferences(BlueskyContracts3.Tools.Ozone.Moderation.Request.GetAccountPreferencesQuery(did: did))
     }
-}
 
-extension Bluesky.API.Tools.Ozone.Set.QuerySets: HTTP.Operation {
-    @HTTP.Route<Input>.Builder
-    public static var route: HTTP.Route<Input> {
-        .get
-        "xrpc/tools.ozone.set.querySets"
-        HTTP.Query.form(Bluesky.API.Tools.Ozone.Set.Request.QuerySetsQuery.self)
+    public func getAccountTimeline(did: Coder::Coder.Text<W3C.DID>) async throws(Bluesky.Failure) -> BlueskyContracts3.Tools.Ozone.Moderation.Reply.GetAccountTimeline {
+        try await self.contract.tools.ozone.moderation.getAccountTimeline(BlueskyContracts3.Tools.Ozone.Moderation.Request.GetAccountTimelineQuery(did: did))
     }
-}
 
-extension Bluesky.API.Tools.Ozone.Set.UpsertSet: HTTP.Operation {
-    @HTTP.Route<Input>.Builder
-    public static var route: HTTP.Route<Input> {
-        .post
-        "xrpc/tools.ozone.set.upsertSet"
-        HTTP.Body.json(Bluesky.API.Tools.Ozone.Set.Request.UpsertSet.self)
+    public func getEvent(id: Int64) async throws(Bluesky.Failure) -> Bluesky.ToolsOzoneModerationDefsModEventViewDetail {
+        try await self.contract.tools.ozone.moderation.getEvent(BlueskyContracts3.Tools.Ozone.Moderation.Request.GetEventQuery(id: id))
     }
-}
 
-extension Bluesky.API.Tools.Ozone.Set {
-    public enum Request {}
-}
-
-extension Bluesky.API.Tools.Ozone.Set.Request {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct AddValues: Hashable, Sendable, JSON.Coded {
-        public var name: String
-        public var values: [String]
-
-        public init(name: String, values: [String]) {
-            self.name = name
-            self.values = values
-        }
+    public func getRecord(
+        uri: Coder::Coder.Text<Bluesky.ATProtocol.URI>,
+        cid: Coder::Coder.Text<Bluesky.ATProtocol.CID>? = nil
+    ) async throws(Bluesky.Failure) -> Bluesky.ToolsOzoneModerationDefsRecordViewDetail {
+        try await self.contract.tools.ozone.moderation.getRecord(BlueskyContracts3.Tools.Ozone.Moderation.Request.GetRecordQuery(uri: uri, cid: cid))
     }
-}
 
-extension Bluesky.API.Tools.Ozone.Set.Request {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct DeleteSet: Hashable, Sendable, JSON.Coded {
-        public var name: String
-
-        public init(name: String) {
-            self.name = name
-        }
+    public func getRecords(uris: [Coder::Coder.Text<Bluesky.ATProtocol.URI>]) async throws(Bluesky.Failure) -> BlueskyContracts3.Tools.Ozone.Moderation.Reply.GetRecords {
+        try await self.contract.tools.ozone.moderation.getRecords(BlueskyContracts3.Tools.Ozone.Moderation.Request.GetRecordsQuery(uris: uris))
     }
-}
 
-extension Bluesky.API.Tools.Ozone.Set.Request {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct DeleteValues: Hashable, Sendable, JSON.Coded {
-        public var name: String
-        public var values: [String]
-
-        public init(name: String, values: [String]) {
-            self.name = name
-            self.values = values
-        }
+    public func getRepo(did: Coder::Coder.Text<W3C.DID>) async throws(Bluesky.Failure) -> Bluesky.ToolsOzoneModerationDefsRepoViewDetail {
+        try await self.contract.tools.ozone.moderation.getRepo(BlueskyContracts3.Tools.Ozone.Moderation.Request.GetRepoQuery(did: did))
     }
-}
 
-extension Bluesky.API.Tools.Ozone.Set.Request {
-    @Form(keys: .snake, arrays: .repeated)
-    public struct GetValuesQuery: Hashable, Sendable, Form.Coded {
-        public var name: String
-        public var limit: Int64?
-        public var cursor: String?
-
-        public init(name: String, limit: Int64? = nil, cursor: String? = nil) {
-            self.name = name
-            self.limit = limit
-            self.cursor = cursor
-        }
+    public func getReporterStats(dids: [Coder::Coder.Text<W3C.DID>]) async throws(Bluesky.Failure) -> BlueskyContracts3.Tools.Ozone.Moderation.Reply.GetReporterStats {
+        try await self.contract.tools.ozone.moderation.getReporterStats(BlueskyContracts3.Tools.Ozone.Moderation.Request.GetReporterStatsQuery(dids: dids))
     }
-}
 
-extension Bluesky.API.Tools.Ozone.Set.Request {
-    @Form(keys: .snake, arrays: .repeated)
-    public struct QuerySetsQuery: Hashable, Sendable, Form.Coded {
-        public var limit: Int64?
-        public var cursor: String?
-        @Named("namePrefix")
-        public var namePrefix: String?
-        @Named("sortBy")
-        public var sortBy: Bluesky.API.Tools.Ozone.Set.Request.QuerySetsQuery.SortBy?
-        @Named("sortDirection")
-        public var sortDirection: Bluesky.API.Tools.Ozone.Set.Request.QuerySetsQuery.SortDirection?
-
-        public init(
-            limit: Int64? = nil,
-            cursor: String? = nil,
-            namePrefix: String? = nil,
-            sortBy: Bluesky.API.Tools.Ozone.Set.Request.QuerySetsQuery.SortBy? = nil,
-            sortDirection: Bluesky.API.Tools.Ozone.Set.Request.QuerySetsQuery.SortDirection? = nil
-        ) {
-            self.limit = limit
-            self.cursor = cursor
-            self.namePrefix = namePrefix
-            self.sortBy = sortBy
-            self.sortDirection = sortDirection
-        }
+    public func getRepos(dids: [Coder::Coder.Text<W3C.DID>]) async throws(Bluesky.Failure) -> BlueskyContracts3.Tools.Ozone.Moderation.Reply.GetRepos {
+        try await self.contract.tools.ozone.moderation.getRepos(BlueskyContracts3.Tools.Ozone.Moderation.Request.GetReposQuery(dids: dids))
     }
-}
 
-extension Bluesky.API.Tools.Ozone.Set.Request {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct UpsertSet: Hashable, Sendable, JSON.Coded {
-        public var name: String
-        public var description: String?
-
-        public init(name: String, description: String? = nil) {
-            self.name = name
-            self.description = description
-        }
+    public func getSubjects(subjects: [String]) async throws(Bluesky.Failure) -> BlueskyContracts3.Tools.Ozone.Moderation.Reply.GetSubjects {
+        try await self.contract.tools.ozone.moderation.getSubjects(BlueskyContracts3.Tools.Ozone.Moderation.Request.GetSubjectsQuery(subjects: subjects))
     }
-}
 
-extension Bluesky.API.Tools.Ozone.Set {
-    public enum Reply {}
-}
-
-extension Bluesky.API.Tools.Ozone.Set.Reply {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct GetValues: Hashable, Sendable, JSON.Coded {
-        public var set: Bluesky.ToolsOzoneSetDefsSetView
-        public var values: [String]
-        public var cursor: String?
-
-        public init(set: Bluesky.ToolsOzoneSetDefsSetView, values: [String], cursor: String? = nil) {
-            self.set = set
-            self.values = values
-            self.cursor = cursor
-        }
+    public func listScheduledActions(
+        statuses: [BlueskyContracts3.Tools.Ozone.Moderation.Request.ListScheduledActions.Statuses],
+        startsAfter: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>? = nil,
+        endsBefore: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>? = nil,
+        subjects: [Coder::Coder.Text<W3C.DID>]? = nil,
+        limit: Int64? = nil,
+        cursor: String? = nil
+    ) async throws(Bluesky.Failure) -> BlueskyContracts3.Tools.Ozone.Moderation.Reply.ListScheduledActions {
+        try await self.contract.tools.ozone.moderation.listScheduledActions(
+            BlueskyContracts3.Tools.Ozone.Moderation.Request.ListScheduledActions(
+                statuses: statuses,
+                startsAfter: startsAfter,
+                endsBefore: endsBefore,
+                subjects: subjects,
+                limit: limit,
+                cursor: cursor
+            )
+        )
     }
-}
 
-extension Bluesky.API.Tools.Ozone.Set.Reply {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct QuerySets: Hashable, Sendable, JSON.Coded {
-        public var sets: [Bluesky.ToolsOzoneSetDefsSetView]
-        public var cursor: String?
-
-        public init(sets: [Bluesky.ToolsOzoneSetDefsSetView], cursor: String? = nil) {
-            self.sets = sets
-            self.cursor = cursor
-        }
+    public func queryEvents(
+        types: [String]? = nil,
+        createdBy: Coder::Coder.Text<W3C.DID>? = nil,
+        sortDirection: BlueskyContracts3.Tools.Ozone.Moderation.Request.QueryEventsQuery.SortDirection? = nil,
+        createdAfter: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>? = nil,
+        createdBefore: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>? = nil,
+        subject: Coder::Coder.Text<IETF.RFC.`3986`.URI>? = nil,
+        collections: [Coder::Coder.Text<Bluesky.ATProtocol.NSID>]? = nil,
+        subjectType: String? = nil,
+        includeAllUserRecords: Bool? = nil,
+        limit: Int64? = nil,
+        hasComment: Bool? = nil,
+        comment: String? = nil,
+        addedLabels: [String]? = nil,
+        removedLabels: [String]? = nil,
+        addedTags: [String]? = nil,
+        removedTags: [String]? = nil,
+        reportTypes: [String]? = nil,
+        policies: [String]? = nil,
+        modTool: [String]? = nil,
+        batchId: String? = nil,
+        ageAssuranceState: String? = nil,
+        withStrike: Bool? = nil,
+        cursor: String? = nil
+    ) async throws(Bluesky.Failure) -> BlueskyContracts3.Tools.Ozone.Moderation.Reply.QueryEvents {
+        try await self.contract.tools.ozone.moderation.queryEvents(
+            BlueskyContracts3.Tools.Ozone.Moderation.Request.QueryEventsQuery(
+                types: types,
+                createdBy: createdBy,
+                sortDirection: sortDirection,
+                createdAfter: createdAfter,
+                createdBefore: createdBefore,
+                subject: subject,
+                collections: collections,
+                subjectType: subjectType,
+                includeAllUserRecords: includeAllUserRecords,
+                limit: limit,
+                hasComment: hasComment,
+                comment: comment,
+                addedLabels: addedLabels,
+                removedLabels: removedLabels,
+                addedTags: addedTags,
+                removedTags: removedTags,
+                reportTypes: reportTypes,
+                policies: policies,
+                modTool: modTool,
+                batchId: batchId,
+                ageAssuranceState: ageAssuranceState,
+                withStrike: withStrike,
+                cursor: cursor
+            )
+        )
     }
-}
 
-extension Bluesky.API.Tools.Ozone.Set.Request.QuerySetsQuery {
-    public enum SortBy: String, Hashable, Sendable, Form.Coded {
-        case name
-        case createdAt
-        case updatedAt
+    public func queryStatuses(
+        queueCount: Int64? = nil,
+        queueIndex: Int64? = nil,
+        queueSeed: String? = nil,
+        includeAllUserRecords: Bool? = nil,
+        subject: Coder::Coder.Text<IETF.RFC.`3986`.URI>? = nil,
+        comment: String? = nil,
+        reportedAfter: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>? = nil,
+        reportedBefore: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>? = nil,
+        reviewedAfter: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>? = nil,
+        hostingDeletedAfter: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>? = nil,
+        hostingDeletedBefore: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>? = nil,
+        hostingUpdatedAfter: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>? = nil,
+        hostingUpdatedBefore: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>? = nil,
+        hostingStatuses: [String]? = nil,
+        reviewedBefore: Coder::Coder.Text<IETF.RFC.`3339`.DateTime>? = nil,
+        includeMuted: Bool? = nil,
+        onlyMuted: Bool? = nil,
+        reviewState: String? = nil,
+        ignoreSubjects: [Coder::Coder.Text<IETF.RFC.`3986`.URI>]? = nil,
+        lastReviewedBy: Coder::Coder.Text<W3C.DID>? = nil,
+        sortField: BlueskyContracts3.Tools.Ozone.Moderation.Request.QueryStatusesQuery.SortField? = nil,
+        sortDirection: BlueskyContracts3.Tools.Ozone.Moderation.Request.QueryStatusesQuery.SortDirection? = nil,
+        takendown: Bool? = nil,
+        appealed: Bool? = nil,
+        limit: Int64? = nil,
+        tags: [String]? = nil,
+        excludeTags: [String]? = nil,
+        cursor: String? = nil,
+        collections: [Coder::Coder.Text<Bluesky.ATProtocol.NSID>]? = nil,
+        subjectType: String? = nil,
+        minPriorityScore: Int64? = nil,
+        minStrikeCount: Int64? = nil,
+        ageAssuranceState: String? = nil
+    ) async throws(Bluesky.Failure) -> BlueskyContracts3.Tools.Ozone.Moderation.Reply.QueryStatuses {
+        try await self.contract.tools.ozone.moderation.queryStatuses(
+            BlueskyContracts3.Tools.Ozone.Moderation.Request.QueryStatusesQuery(
+                queueCount: queueCount,
+                queueIndex: queueIndex,
+                queueSeed: queueSeed,
+                includeAllUserRecords: includeAllUserRecords,
+                subject: subject,
+                comment: comment,
+                reportedAfter: reportedAfter,
+                reportedBefore: reportedBefore,
+                reviewedAfter: reviewedAfter,
+                hostingDeletedAfter: hostingDeletedAfter,
+                hostingDeletedBefore: hostingDeletedBefore,
+                hostingUpdatedAfter: hostingUpdatedAfter,
+                hostingUpdatedBefore: hostingUpdatedBefore,
+                hostingStatuses: hostingStatuses,
+                reviewedBefore: reviewedBefore,
+                includeMuted: includeMuted,
+                onlyMuted: onlyMuted,
+                reviewState: reviewState,
+                ignoreSubjects: ignoreSubjects,
+                lastReviewedBy: lastReviewedBy,
+                sortField: sortField,
+                sortDirection: sortDirection,
+                takendown: takendown,
+                appealed: appealed,
+                limit: limit,
+                tags: tags,
+                excludeTags: excludeTags,
+                cursor: cursor,
+                collections: collections,
+                subjectType: subjectType,
+                minPriorityScore: minPriorityScore,
+                minStrikeCount: minStrikeCount,
+                ageAssuranceState: ageAssuranceState
+            )
+        )
     }
-}
 
-extension Bluesky.API.Tools.Ozone.Set.Request.QuerySetsQuery {
-    public enum SortDirection: String, Hashable, Sendable, Form.Coded {
-        case asc
-        case desc
+    public func scheduleAction(
+        action: Bluesky.ToolsOzoneModerationScheduleActionTakedown,
+        subjects: [Coder::Coder.Text<W3C.DID>],
+        createdBy: Coder::Coder.Text<W3C.DID>,
+        scheduling: Bluesky.ToolsOzoneModerationScheduleActionSchedulingConfig,
+        modTool: Bluesky.ToolsOzoneModerationDefsModTool? = nil
+    ) async throws(Bluesky.Failure) -> Bluesky.ToolsOzoneModerationScheduleActionScheduledActionResults {
+        try await self.contract.tools.ozone.moderation.scheduleAction(
+            BlueskyContracts3.Tools.Ozone.Moderation.Request.ScheduleAction(action: action, subjects: subjects, createdBy: createdBy, scheduling: scheduling, modTool: modTool)
+        )
+    }
+
+    public func searchRepos(
+        term: String? = nil,
+        q: String? = nil,
+        limit: Int64? = nil,
+        cursor: String? = nil
+    ) async throws(Bluesky.Failure) -> BlueskyContracts3.Tools.Ozone.Moderation.Reply.SearchRepos {
+        try await self.contract.tools.ozone.moderation.searchRepos(BlueskyContracts3.Tools.Ozone.Moderation.Request.SearchReposQuery(term: term, q: q, limit: limit, cursor: cursor))
     }
 }

@@ -1,138 +1,43 @@
-public import Form
-public import Form_Macros
-public import HTTP
-import HTTP_Router_Form
-public import HTTP_Router_Interface
-public import HTTP_Router_JSON
-import IETF_RFC_9110
-public import Interface
-public import JSON
-public import JSON_Macros
+public import Bluesky
+public import Bluesky_API_Contracts_1
+public import Bluesky_AT_Protocol
+public import Bluesky_Types
+public import Coder
 
-extension Bluesky.API.App.Bsky {
-    @Interface(inputConformances: ["Swift.Hashable", "Swift.Sendable"])
-    public struct Draft: Draft.Interface, Sendable {
-        public protocol Interface {
-            func createDraft(_ request: Bluesky.API.App.Bsky.Draft.Request.CreateDraft) async throws(Bluesky.Failure) -> Bluesky.API.App.Bsky.Draft.Reply.CreateDraft
-            func deleteDraft(_ request: Bluesky.API.App.Bsky.Draft.Request.DeleteDraft) async throws(Bluesky.Failure)
-            func getDrafts(_ query: Bluesky.API.App.Bsky.Draft.Request.GetDraftsQuery) async throws(Bluesky.Failure) -> Bluesky.API.App.Bsky.Draft.Reply.GetDrafts
-            func updateDraft(_ request: Bluesky.API.App.Bsky.Draft.Request.UpdateDraft) async throws(Bluesky.Failure)
-        }
+extension Bluesky.Path.App.Bsky {
+    public struct Actor: Sendable {
+        package let contract: BlueskyContracts.API
     }
 }
 
-extension Bluesky.API.App.Bsky.Draft: HTTP.Interface {}
+extension Bluesky.Path.App.Bsky {
+    public var actor: Bluesky.Path.App.Bsky.Actor { .init(contract: contract) }
+}
 
-extension Bluesky.API.App.Bsky.Draft.CreateDraft: HTTP.Operation {
-    @HTTP.Route<Input>.Builder
-    public static var route: HTTP.Route<Input> {
-        .post
-        "xrpc/app.bsky.draft.createDraft"
-        HTTP.Body.json(Bluesky.API.App.Bsky.Draft.Request.CreateDraft.self)
+extension Bluesky.Path.App.Bsky.Actor {
+    public func getPreferences() async throws(Bluesky.Failure) -> BlueskyContracts1.App.Bsky.Actor.Reply.GetPreferences { try await self.contract.app.bsky.actor.getPreferences() }
+
+    public func getProfile(actor: Coder::Coder.Text<Bluesky.ATProtocol.Identifier>) async throws(Bluesky.Failure) -> Bluesky.AppBskyActorDefsProfileViewDetailed {
+        try await self.contract.app.bsky.actor.getProfile(BlueskyContracts1.App.Bsky.Actor.Request.GetProfileQuery(actor: actor))
     }
-}
 
-extension Bluesky.API.App.Bsky.Draft.DeleteDraft: HTTP.Acknowledged {
-    @HTTP.Route<Input>.Builder
-    public static var route: HTTP.Route<Input> {
-        .post
-        "xrpc/app.bsky.draft.deleteDraft"
-        HTTP.Body.json(Bluesky.API.App.Bsky.Draft.Request.DeleteDraft.self)
+    public func getProfiles(actors: [Coder::Coder.Text<Bluesky.ATProtocol.Identifier>]) async throws(Bluesky.Failure) -> BlueskyContracts1.App.Bsky.Actor.Reply.GetProfiles {
+        try await self.contract.app.bsky.actor.getProfiles(BlueskyContracts1.App.Bsky.Actor.Request.GetProfilesQuery(actors: actors))
     }
-}
 
-extension Bluesky.API.App.Bsky.Draft.GetDrafts: HTTP.Operation {
-    @HTTP.Route<Input>.Builder
-    public static var route: HTTP.Route<Input> {
-        .get
-        "xrpc/app.bsky.draft.getDrafts"
-        HTTP.Query.form(Bluesky.API.App.Bsky.Draft.Request.GetDraftsQuery.self)
+    public func getSuggestions(limit: Int64? = nil, cursor: String? = nil) async throws(Bluesky.Failure) -> BlueskyContracts1.App.Bsky.Actor.Reply.GetSuggestions {
+        try await self.contract.app.bsky.actor.getSuggestions(BlueskyContracts1.App.Bsky.Actor.Request.GetSuggestionsQuery(limit: limit, cursor: cursor))
     }
-}
 
-extension Bluesky.API.App.Bsky.Draft.UpdateDraft: HTTP.Acknowledged {
-    @HTTP.Route<Input>.Builder
-    public static var route: HTTP.Route<Input> {
-        .post
-        "xrpc/app.bsky.draft.updateDraft"
-        HTTP.Body.json(Bluesky.API.App.Bsky.Draft.Request.UpdateDraft.self)
+    public func putPreferences(preferences: [BlueskyContracts1.App.Bsky.Actor.Request.PutPreferences.Preferences]) async throws(Bluesky.Failure) {
+        try await self.contract.app.bsky.actor.putPreferences(BlueskyContracts1.App.Bsky.Actor.Request.PutPreferences(preferences: preferences))
     }
-}
 
-extension Bluesky.API.App.Bsky.Draft {
-    public enum Request {}
-}
-
-extension Bluesky.API.App.Bsky.Draft.Request {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct CreateDraft: Hashable, Sendable, JSON.Coded {
-        public var draft: Bluesky.AppBskyDraftDefsDraft
-
-        public init(draft: Bluesky.AppBskyDraftDefsDraft) {
-            self.draft = draft
-        }
+    public func searchActors(term: String? = nil, q: String? = nil, limit: Int64? = nil, cursor: String? = nil) async throws(Bluesky.Failure) -> BlueskyContracts1.App.Bsky.Actor.Reply.SearchActors {
+        try await self.contract.app.bsky.actor.searchActors(BlueskyContracts1.App.Bsky.Actor.Request.SearchActorsQuery(term: term, q: q, limit: limit, cursor: cursor))
     }
-}
 
-extension Bluesky.API.App.Bsky.Draft.Request {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct DeleteDraft: Hashable, Sendable, JSON.Coded {
-        public var id: String
-
-        public init(id: String) {
-            self.id = id
-        }
-    }
-}
-
-extension Bluesky.API.App.Bsky.Draft.Request {
-    @Form(keys: .snake, arrays: .repeated)
-    public struct GetDraftsQuery: Hashable, Sendable, Form.Coded {
-        public var limit: Int64?
-        public var cursor: String?
-
-        public init(limit: Int64? = nil, cursor: String? = nil) {
-            self.limit = limit
-            self.cursor = cursor
-        }
-    }
-}
-
-extension Bluesky.API.App.Bsky.Draft.Request {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct UpdateDraft: Hashable, Sendable, JSON.Coded {
-        public var draft: Bluesky.AppBskyDraftDefsDraftWithId
-
-        public init(draft: Bluesky.AppBskyDraftDefsDraftWithId) {
-            self.draft = draft
-        }
-    }
-}
-
-extension Bluesky.API.App.Bsky.Draft {
-    public enum Reply {}
-}
-
-extension Bluesky.API.App.Bsky.Draft.Reply {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct CreateDraft: Hashable, Sendable, JSON.Coded {
-        public var id: String
-
-        public init(id: String) {
-            self.id = id
-        }
-    }
-}
-
-extension Bluesky.API.App.Bsky.Draft.Reply {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct GetDrafts: Hashable, Sendable, JSON.Coded {
-        public var drafts: [Bluesky.AppBskyDraftDefsDraftView]
-        public var cursor: String?
-
-        public init(drafts: [Bluesky.AppBskyDraftDefsDraftView], cursor: String? = nil) {
-            self.drafts = drafts
-            self.cursor = cursor
-        }
+    public func searchActorsTypeahead(term: String? = nil, q: String? = nil, limit: Int64? = nil) async throws(Bluesky.Failure) -> BlueskyContracts1.App.Bsky.Actor.Reply.SearchActorsTypeahead {
+        try await self.contract.app.bsky.actor.searchActorsTypeahead(BlueskyContracts1.App.Bsky.Actor.Request.SearchActorsTypeaheadQuery(term: term, q: q, limit: limit))
     }
 }

@@ -1,81 +1,22 @@
-import Coder_Macros
-public import HTTP
-public import HTTP_Router_Interface
-public import HTTP_Router_JSON
-import IETF_RFC_9110
-public import Interface
+public import Bluesky
+public import Bluesky_API_Contracts_2
+public import Bluesky_Types
 public import JSON
-public import JSON_Macros
 
-extension Bluesky.API.Chat.Bsky {
-    @Interface(inputConformances: ["Swift.Hashable", "Swift.Sendable"])
-    public struct Notification: Notification.Interface, Sendable {
-        public protocol Interface {
-            func getPreferences() async throws(Bluesky.Failure) -> Bluesky.API.Chat.Bsky.Notification.Reply.GetPreferences
-            func putPreferences(_ request: Bluesky.API.Chat.Bsky.Notification.Request.PutPreferences) async throws(Bluesky.Failure) -> Bluesky.API.Chat.Bsky.Notification.Reply.PutPreferences
-        }
+extension Bluesky.Path.Chat.Bsky {
+    public struct Actor: Sendable {
+        package let contract: BlueskyContracts.API
     }
 }
 
-extension Bluesky.API.Chat.Bsky.Notification: HTTP.Interface {}
-
-extension Bluesky.API.Chat.Bsky.Notification.GetPreferences: HTTP.Operation {
-    @HTTP.Route<Input>.Builder
-    public static var route: HTTP.Route<Input> {
-        .get
-        "xrpc/chat.bsky.notification.getPreferences"
-    }
+extension Bluesky.Path.Chat.Bsky {
+    public var actor: Bluesky.Path.Chat.Bsky.Actor { .init(contract: contract) }
 }
 
-extension Bluesky.API.Chat.Bsky.Notification.PutPreferences: HTTP.Operation {
-    @HTTP.Route<Input>.Builder
-    public static var route: HTTP.Route<Input> {
-        .post
-        "xrpc/chat.bsky.notification.putPreferences"
-        HTTP.Body.json(Bluesky.API.Chat.Bsky.Notification.Request.PutPreferences.self)
-    }
-}
+extension Bluesky.Path.Chat.Bsky.Actor {
+    public func deleteAccount() async throws(Bluesky.Failure) -> JSON { try await self.contract.chat.bsky.actor.deleteAccount() }
 
-extension Bluesky.API.Chat.Bsky.Notification {
-    public enum Request {}
-}
+    public func exportAccountData() async throws(Bluesky.Failure) -> String { try await self.contract.chat.bsky.actor.exportAccountData() }
 
-extension Bluesky.API.Chat.Bsky.Notification.Request {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct PutPreferences: Hashable, Sendable, JSON.Coded {
-        public var chat: Bluesky.ChatBskyNotificationDefsChatPreference?
-        @Named("chatRequest")
-        public var chatRequest: Bluesky.ChatBskyNotificationDefsChatPreference?
-
-        public init(chat: Bluesky.ChatBskyNotificationDefsChatPreference? = nil, chatRequest: Bluesky.ChatBskyNotificationDefsChatPreference? = nil) {
-            self.chat = chat
-            self.chatRequest = chatRequest
-        }
-    }
-}
-
-extension Bluesky.API.Chat.Bsky.Notification {
-    public enum Reply {}
-}
-
-extension Bluesky.API.Chat.Bsky.Notification.Reply {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct GetPreferences: Hashable, Sendable, JSON.Coded {
-        public var preferences: Bluesky.ChatBskyNotificationDefsPreferences
-
-        public init(preferences: Bluesky.ChatBskyNotificationDefsPreferences) {
-            self.preferences = preferences
-        }
-    }
-}
-
-extension Bluesky.API.Chat.Bsky.Notification.Reply {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct PutPreferences: Hashable, Sendable, JSON.Coded {
-        public var preferences: Bluesky.ChatBskyNotificationDefsPreferences
-
-        public init(preferences: Bluesky.ChatBskyNotificationDefsPreferences) {
-            self.preferences = preferences
-        }
-    }
+    public func getStatus() async throws(Bluesky.Failure) -> BlueskyContracts2.Chat.Bsky.Actor.Reply.GetStatus { try await self.contract.chat.bsky.actor.getStatus() }
 }

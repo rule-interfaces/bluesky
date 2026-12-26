@@ -1,229 +1,100 @@
-public import Form
-public import Form_Macros
-public import HTTP
-import HTTP_Router_Form
-public import HTTP_Router_Interface
-public import HTTP_Router_JSON
-import IETF_RFC_9110
-public import Interface
-public import JSON
-public import JSON_Macros
+public import Bluesky
+public import Bluesky_API_Contracts_3
+public import Bluesky_Types
+public import Bluesky_Types_1
+public import Coder
+public import W3C_DID
 
-extension Bluesky.API.Tools.Ozone {
-    @Interface(inputConformances: ["Swift.Hashable", "Swift.Sendable"])
-    public struct Team: Team.Interface, Sendable {
-        public protocol Interface {
-            func addMember(_ request: Bluesky.API.Tools.Ozone.Team.Request.AddMember) async throws(Bluesky.Failure) -> Bluesky.ToolsOzoneTeamDefsMember
-            func deleteMember(_ request: Bluesky.API.Tools.Ozone.Team.Request.DeleteMember) async throws(Bluesky.Failure)
-            func listMembers(_ query: Bluesky.API.Tools.Ozone.Team.Request.ListMembersQuery) async throws(Bluesky.Failure) -> Bluesky.API.Tools.Ozone.Team.Reply.ListMembers
-            func listOnlineMembers(_ query: Bluesky.API.Tools.Ozone.Team.Request.ListOnlineMembersQuery) async throws(Bluesky.Failure) -> Bluesky.API.Tools.Ozone.Team.Reply.ListOnlineMembers
-            func updateMember(_ request: Bluesky.API.Tools.Ozone.Team.Request.UpdateMember) async throws(Bluesky.Failure) -> Bluesky.ToolsOzoneTeamDefsMember
-        }
+extension Bluesky.Path.Tools.Ozone {
+    public struct Safelink: Sendable {
+        package let contract: BlueskyContracts.API
     }
 }
 
-extension Bluesky.API.Tools.Ozone.Team: HTTP.Interface {}
+extension Bluesky.Path.Tools.Ozone {
+    public var safelink: Bluesky.Path.Tools.Ozone.Safelink { .init(contract: contract) }
+}
 
-extension Bluesky.API.Tools.Ozone.Team.AddMember: HTTP.Operation {
-    @HTTP.Route<Input>.Builder
-    public static var route: HTTP.Route<Input> {
-        .post
-        "xrpc/tools.ozone.team.addMember"
-        HTTP.Body.json(Bluesky.API.Tools.Ozone.Team.Request.AddMember.self)
+extension Bluesky.Path.Tools.Ozone.Safelink {
+    public func addRule(
+        url: String,
+        pattern: BlueskyContracts3.Tools.Ozone.Safelink.Request.AddRule.Pattern,
+        action: BlueskyContracts3.Tools.Ozone.Safelink.Request.AddRule.Action,
+        reason: BlueskyContracts3.Tools.Ozone.Safelink.Request.AddRule.Reason,
+        source: String? = nil,
+        comment: String? = nil,
+        createdBy: Coder::Coder.Text<W3C.DID>? = nil
+    ) async throws(Bluesky.Failure) -> Bluesky.ToolsOzoneSafelinkDefsEvent {
+        try await self.contract.tools.ozone.safelink.addRule(
+            BlueskyContracts3.Tools.Ozone.Safelink.Request.AddRule(url: url, pattern: pattern, action: action, reason: reason, source: source, comment: comment, createdBy: createdBy)
+        )
     }
-}
 
-extension Bluesky.API.Tools.Ozone.Team.DeleteMember: HTTP.Acknowledged {
-    @HTTP.Route<Input>.Builder
-    public static var route: HTTP.Route<Input> {
-        .post
-        "xrpc/tools.ozone.team.deleteMember"
-        HTTP.Body.json(Bluesky.API.Tools.Ozone.Team.Request.DeleteMember.self)
+    public func queryEvents(
+        cursor: String? = nil,
+        limit: Int64? = nil,
+        urls: [String]? = nil,
+        patternType: String? = nil,
+        sortDirection: BlueskyContracts3.Tools.Ozone.Safelink.Request.QueryEvents.SortDirection? = nil
+    ) async throws(Bluesky.Failure) -> BlueskyContracts3.Tools.Ozone.Safelink.Reply.QueryEvents {
+        try await self.contract.tools.ozone.safelink.queryEvents(
+            BlueskyContracts3.Tools.Ozone.Safelink.Request.QueryEvents(cursor: cursor, limit: limit, urls: urls, patternType: patternType, sortDirection: sortDirection)
+        )
     }
-}
 
-extension Bluesky.API.Tools.Ozone.Team.ListMembers: HTTP.Operation {
-    @HTTP.Route<Input>.Builder
-    public static var route: HTTP.Route<Input> {
-        .get
-        "xrpc/tools.ozone.team.listMembers"
-        HTTP.Query.form(Bluesky.API.Tools.Ozone.Team.Request.ListMembersQuery.self)
+    public func queryRules(
+        cursor: String? = nil,
+        limit: Int64? = nil,
+        urls: [String]? = nil,
+        patternType: String? = nil,
+        actions: [String]? = nil,
+        reason: String? = nil,
+        source: String? = nil,
+        createdBy: Coder::Coder.Text<W3C.DID>? = nil,
+        sortDirection: BlueskyContracts3.Tools.Ozone.Safelink.Request.QueryRules.SortDirection? = nil
+    ) async throws(Bluesky.Failure) -> BlueskyContracts3.Tools.Ozone.Safelink.Reply.QueryRules {
+        try await self.contract.tools.ozone.safelink.queryRules(
+            BlueskyContracts3.Tools.Ozone.Safelink.Request.QueryRules(
+                cursor: cursor,
+                limit: limit,
+                urls: urls,
+                patternType: patternType,
+                actions: actions,
+                reason: reason,
+                source: source,
+                createdBy: createdBy,
+                sortDirection: sortDirection
+            )
+        )
     }
-}
 
-extension Bluesky.API.Tools.Ozone.Team.ListOnlineMembers: HTTP.Operation {
-    @HTTP.Route<Input>.Builder
-    public static var route: HTTP.Route<Input> {
-        .get
-        "xrpc/tools.ozone.team.listOnlineMembers"
-        HTTP.Query.form(Bluesky.API.Tools.Ozone.Team.Request.ListOnlineMembersQuery.self)
+    public func removeRule(
+        url: String,
+        pattern: BlueskyContracts3.Tools.Ozone.Safelink.Request.RemoveRule.Pattern,
+        source: String? = nil,
+        comment: String? = nil,
+        createdBy: Coder::Coder.Text<W3C.DID>? = nil
+    ) async throws(Bluesky.Failure) -> Bluesky.ToolsOzoneSafelinkDefsEvent {
+        try await self.contract.tools.ozone.safelink.removeRule(
+            BlueskyContracts3.Tools.Ozone.Safelink.Request.RemoveRule(url: url, pattern: pattern, source: source, comment: comment, createdBy: createdBy)
+        )
     }
-}
 
-extension Bluesky.API.Tools.Ozone.Team.UpdateMember: HTTP.Operation {
-    @HTTP.Route<Input>.Builder
-    public static var route: HTTP.Route<Input> {
-        .post
-        "xrpc/tools.ozone.team.updateMember"
-        HTTP.Body.json(Bluesky.API.Tools.Ozone.Team.Request.UpdateMember.self)
+    public func syncSource(source: String, rules: [Bluesky.ToolsOzoneSafelinkSyncSourceSourceRule]) async throws(Bluesky.Failure) -> BlueskyContracts3.Tools.Ozone.Safelink.Reply.SyncSource {
+        try await self.contract.tools.ozone.safelink.syncSource(BlueskyContracts3.Tools.Ozone.Safelink.Request.SyncSource(source: source, rules: rules))
     }
-}
 
-extension Bluesky.API.Tools.Ozone.Team {
-    public enum Request {}
-}
-
-extension Bluesky.API.Tools.Ozone.Team.Request {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct AddMember: Hashable, Sendable, JSON.Coded {
-        public var did: String
-        public var role: Bluesky.API.Tools.Ozone.Team.Request.AddMember.Role
-
-        public init(did: String, role: Bluesky.API.Tools.Ozone.Team.Request.AddMember.Role) {
-            self.did = did
-            self.role = role
-        }
-    }
-}
-
-extension Bluesky.API.Tools.Ozone.Team.Request {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct DeleteMember: Hashable, Sendable, JSON.Coded {
-        public var did: String
-
-        public init(did: String) {
-            self.did = did
-        }
-    }
-}
-
-extension Bluesky.API.Tools.Ozone.Team.Request {
-    @Form(keys: .snake, arrays: .repeated)
-    public struct ListMembersQuery: Hashable, Sendable, Form.Coded {
-        public var q: String?
-        public var disabled: Bool?
-        public var roles: [String]?
-        public var limit: Int64?
-        public var cursor: String?
-
-        public init(q: String? = nil, disabled: Bool? = nil, roles: [String]? = nil, limit: Int64? = nil, cursor: String? = nil) {
-            self.q = q
-            self.disabled = disabled
-            self.roles = roles
-            self.limit = limit
-            self.cursor = cursor
-        }
-    }
-}
-
-extension Bluesky.API.Tools.Ozone.Team.Request {
-    @Form(keys: .snake, arrays: .repeated)
-    public struct ListOnlineMembersQuery: Hashable, Sendable, Form.Coded {
-        public var limit: Int64?
-
-        public init(limit: Int64? = nil) {
-            self.limit = limit
-        }
-    }
-}
-
-extension Bluesky.API.Tools.Ozone.Team.Request {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct UpdateMember: Hashable, Sendable, JSON.Coded {
-        public var did: String
-        public var disabled: Bool?
-        public var role: Bluesky.API.Tools.Ozone.Team.Request.UpdateMember.Role?
-
-        public init(did: String, disabled: Bool? = nil, role: Bluesky.API.Tools.Ozone.Team.Request.UpdateMember.Role? = nil) {
-            self.did = did
-            self.disabled = disabled
-            self.role = role
-        }
-    }
-}
-
-extension Bluesky.API.Tools.Ozone.Team {
-    public enum Reply {}
-}
-
-extension Bluesky.API.Tools.Ozone.Team.Reply {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct ListMembers: Hashable, Sendable, JSON.Coded {
-        public var members: [Bluesky.ToolsOzoneTeamDefsMember]
-        public var cursor: String?
-
-        public init(members: [Bluesky.ToolsOzoneTeamDefsMember], cursor: String? = nil) {
-            self.members = members
-            self.cursor = cursor
-        }
-    }
-}
-
-extension Bluesky.API.Tools.Ozone.Team.Reply {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct ListOnlineMembers: Hashable, Sendable, JSON.Coded {
-        public var members: [Bluesky.ToolsOzoneTeamListOnlineMembersOnlineMember]
-
-        public init(members: [Bluesky.ToolsOzoneTeamListOnlineMembersOnlineMember]) {
-            self.members = members
-        }
-    }
-}
-
-extension Bluesky.API.Tools.Ozone.Team.Request.AddMember {
-    public enum Role: Hashable, Sendable, JSON.Coded, RawRepresentable {
-        case toolsOzoneTeamDefsRoleAdmin
-        case toolsOzoneTeamDefsRoleModerator
-        case toolsOzoneTeamDefsRoleVerifier
-        case toolsOzoneTeamDefsRoleTriage
-        case other(String)
-        public init(rawValue: String) {
-            self =
-                switch rawValue {
-                case "tools.ozone.team.defs#roleAdmin": .toolsOzoneTeamDefsRoleAdmin
-                case "tools.ozone.team.defs#roleModerator": .toolsOzoneTeamDefsRoleModerator
-                case "tools.ozone.team.defs#roleVerifier": .toolsOzoneTeamDefsRoleVerifier
-                case "tools.ozone.team.defs#roleTriage": .toolsOzoneTeamDefsRoleTriage
-                default: .other(rawValue)
-                }
-        }
-        public var rawValue: String {
-            switch self {
-            case .toolsOzoneTeamDefsRoleAdmin: "tools.ozone.team.defs#roleAdmin"
-            case .toolsOzoneTeamDefsRoleModerator: "tools.ozone.team.defs#roleModerator"
-            case .toolsOzoneTeamDefsRoleVerifier: "tools.ozone.team.defs#roleVerifier"
-            case .toolsOzoneTeamDefsRoleTriage: "tools.ozone.team.defs#roleTriage"
-            case .other(let value): value
-            }
-        }
-    }
-}
-
-extension Bluesky.API.Tools.Ozone.Team.Request.UpdateMember {
-    public enum Role: Hashable, Sendable, JSON.Coded, RawRepresentable {
-        case toolsOzoneTeamDefsRoleAdmin
-        case toolsOzoneTeamDefsRoleModerator
-        case toolsOzoneTeamDefsRoleVerifier
-        case toolsOzoneTeamDefsRoleTriage
-        case other(String)
-        public init(rawValue: String) {
-            self =
-                switch rawValue {
-                case "tools.ozone.team.defs#roleAdmin": .toolsOzoneTeamDefsRoleAdmin
-                case "tools.ozone.team.defs#roleModerator": .toolsOzoneTeamDefsRoleModerator
-                case "tools.ozone.team.defs#roleVerifier": .toolsOzoneTeamDefsRoleVerifier
-                case "tools.ozone.team.defs#roleTriage": .toolsOzoneTeamDefsRoleTriage
-                default: .other(rawValue)
-                }
-        }
-        public var rawValue: String {
-            switch self {
-            case .toolsOzoneTeamDefsRoleAdmin: "tools.ozone.team.defs#roleAdmin"
-            case .toolsOzoneTeamDefsRoleModerator: "tools.ozone.team.defs#roleModerator"
-            case .toolsOzoneTeamDefsRoleVerifier: "tools.ozone.team.defs#roleVerifier"
-            case .toolsOzoneTeamDefsRoleTriage: "tools.ozone.team.defs#roleTriage"
-            case .other(let value): value
-            }
-        }
+    public func updateRule(
+        url: String,
+        pattern: BlueskyContracts3.Tools.Ozone.Safelink.Request.UpdateRule.Pattern,
+        action: BlueskyContracts3.Tools.Ozone.Safelink.Request.UpdateRule.Action,
+        reason: BlueskyContracts3.Tools.Ozone.Safelink.Request.UpdateRule.Reason,
+        source: String? = nil,
+        comment: String? = nil,
+        createdBy: Coder::Coder.Text<W3C.DID>? = nil
+    ) async throws(Bluesky.Failure) -> Bluesky.ToolsOzoneSafelinkDefsEvent {
+        try await self.contract.tools.ozone.safelink.updateRule(
+            BlueskyContracts3.Tools.Ozone.Safelink.Request.UpdateRule(url: url, pattern: pattern, action: action, reason: reason, source: source, comment: comment, createdBy: createdBy)
+        )
     }
 }

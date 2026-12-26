@@ -1,0 +1,19 @@
+public import Bluesky
+public import Bluesky_AT_Protocol
+import Bluesky_AT_Protocol_JSON
+public import Coder
+public import JSON
+public import JSON_Macros
+
+extension Bluesky {
+    @Coded(keys: .snake, nulls: .omitted)
+    public struct ComAtprotoRepoStrongRef: Hashable, Sendable, JSON.Coded {
+        public var uri: Coder::Coder.Text<Bluesky.ATProtocol.URI>
+        public var cid: Coder::Coder.Text<Bluesky.ATProtocol.CID>
+
+        public init(uri: Coder::Coder.Text<Bluesky.ATProtocol.URI>, cid: Coder::Coder.Text<Bluesky.ATProtocol.CID>) {
+            self.uri = uri
+            self.cid = cid
+        }
+    }
+}

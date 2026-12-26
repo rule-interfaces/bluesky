@@ -5,7 +5,19 @@
   "spelling": {
     "separator": "."
   },
-  "oneModule": true,
+  "outer": "Bluesky",
+  "formatTypes": {
+    "did": {"type": "W3C.DID", "module": "W3C_DID", "json": "W3C_DID_JSON", "form": "W3C_DID_Form"},
+    "at-uri": {"type": "Bluesky.ATProtocol.URI", "module": "Bluesky_AT_Protocol", "json": "Bluesky_AT_Protocol_JSON", "form": "Bluesky_AT_Protocol_Form"},
+    "cid": {"type": "Bluesky.ATProtocol.CID", "module": "Bluesky_AT_Protocol", "json": "Bluesky_AT_Protocol_JSON", "form": "Bluesky_AT_Protocol_Form"},
+    "nsid": {"type": "Bluesky.ATProtocol.NSID", "module": "Bluesky_AT_Protocol", "json": "Bluesky_AT_Protocol_JSON", "form": "Bluesky_AT_Protocol_Form"},
+    "at-identifier": {"type": "Bluesky.ATProtocol.Identifier", "module": "Bluesky_AT_Protocol", "json": "Bluesky_AT_Protocol_JSON", "form": "Bluesky_AT_Protocol_Form"},
+    "space-ref": {"type": "Bluesky.ATProtocol.Space.Reference", "module": "Bluesky_AT_Protocol", "json": "Bluesky_AT_Protocol_JSON", "form": "Bluesky_AT_Protocol_Form"},
+    "handle": {"type": "Bluesky.ATProtocol.Handle", "module": "Bluesky_AT_Protocol", "json": "Bluesky_AT_Protocol_JSON", "form": "Bluesky_AT_Protocol_Form"},
+    "tid": {"type": "Bluesky.ATProtocol.TID", "module": "Bluesky_AT_Protocol", "json": "Bluesky_AT_Protocol_JSON", "form": "Bluesky_AT_Protocol_Form"},
+    "record-key": {"type": "Bluesky.ATProtocol.Record.Key", "module": "Bluesky_AT_Protocol", "json": "Bluesky_AT_Protocol_JSON", "form": "Bluesky_AT_Protocol_Form"},
+    "language": {"type": "IETF.RFC.`5646`.Tag", "module": "IETF_RFC_5646", "json": "JSON_IETF_RFC_5646", "form": "Form_IETF_RFC_5646"}
+  },
   "records": [
     "app.bsky.feed.post"
   ],

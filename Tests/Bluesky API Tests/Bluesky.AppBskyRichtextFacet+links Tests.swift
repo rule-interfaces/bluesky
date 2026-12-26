@@ -1,4 +1,6 @@
 import Bluesky_API
+import Coder
+import IETF_RFC_3986
 import Testing
 
 extension Bluesky.AppBskyRichtextFacet {
@@ -16,7 +18,7 @@ extension Bluesky.AppBskyRichtextFacet.Test.Unit {
             Bluesky.AppBskyRichtextFacet.links(in: text).map { facet in
                 let bytes = Array(text.utf8)[Int(facet.index.byteStart)..<Int(facet.index.byteEnd)]
                 let link = String(decoding: bytes, as: UTF8.self)
-                #expect(facet.features == [.appBskyRichtextFacetLink(.init(type: "app.bsky.richtext.facet#link", uri: link))])
+                #expect(facet.features == [.appBskyRichtextFacetLink(.init(uri: Coder::Coder.Text(link, read: IETF.RFC.`3986`.URI.init)))])
                 return link
             }
         }

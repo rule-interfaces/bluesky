@@ -1,4 +1,6 @@
 import Bluesky_API
+import Coder
+import IETF_RFC_5646
 import JSON
 import Testing
 
@@ -15,7 +17,6 @@ extension Bluesky.AppBskyFeedPost.Test.Unit {
     func `a post with a link and a video carries the facet over the link's bytes and the video embed`() throws {
         let text = "Café: https://lantern.example/a"
         let video = Bluesky.AppBskyEmbedVideo(
-            type: "app.bsky.embed.video",
             video: blob,
             alt: "A lantern.",
             aspectRatio: .init(width: 1080, height: 1920)
@@ -25,7 +26,7 @@ extension Bluesky.AppBskyFeedPost.Test.Unit {
             createdAt: moment,
             facets: Bluesky.AppBskyRichtextFacet.links(in: text),
             embed: .appBskyEmbedVideo(video),
-            langs: ["nl"]
+            langs: [language("nl")]
         )
         let expected =
             #"{"$type":"app.bsky.feed.post","text":"Café: https://lantern.example/a","createdAt":"2026-12-09T17:56:40Z","#
@@ -41,8 +42,8 @@ extension Bluesky.AppBskyFeedPost.Test.Unit {
 
     @Test
     func `a post is past its limits after 300 graphemes, after 3000 bytes, and after 3 languages`() {
-        func post(_ text: String, langs: [String]? = nil) -> Bluesky.AppBskyFeedPost {
-            .init(text: text, createdAt: moment, langs: langs)
+        func post(_ text: String, langs: [String] = []) -> Bluesky.AppBskyFeedPost {
+            .init(text: text, createdAt: moment, langs: langs.map(language))
         }
         #expect(post(String(repeating: "a", count: 300)).isWithinLimits)
         #expect(!post(String(repeating: "a", count: 301)).isWithinLimits)
@@ -57,4 +58,8 @@ extension Bluesky.AppBskyFeedPost.Test.Unit {
                 == "https://bsky.app/profile/did:plc:invented/post/\(key)"
         )
     }
+}
+
+private func language(_ tag: String) -> Coder::Coder.Text<IETF.RFC.`5646`.Tag> {
+    .init(tag, read: IETF.RFC.`5646`.Tag.init)
 }

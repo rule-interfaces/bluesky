@@ -25586,12 +25586,17 @@
       "app.bsky.actor.contentVisibilityDeclaration": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "app.bsky.actor.contentVisibilityDeclaration"
+          },
           "hideFromAlgorithmicRecommendations": {
             "type": "boolean",
             "description": "Whether the account requests that its posts be hidden from algorithmic recommendations. Consumers must treat a missing record as false."
           }
         },
         "required": [
+          "$type",
           "hideFromAlgorithmicRecommendations"
         ],
         "description": "A declaration of an account's preferences for appearing in content discovery surfaces."
@@ -26872,6 +26877,10 @@
       "app.bsky.actor.link": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "app.bsky.actor.link"
+          },
           "url": {
             "type": "string",
             "format": "uri",
@@ -26931,6 +26940,7 @@
           }
         },
         "required": [
+          "$type",
           "url",
           "createdAt"
         ],
@@ -26939,6 +26949,10 @@
       "app.bsky.actor.profile": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "app.bsky.actor.profile"
+          },
           "displayName": {
             "type": "string",
             "maxLength": 640,
@@ -27056,11 +27070,18 @@
             "format": "date-time"
           }
         },
-        "description": "A declaration of a Bluesky account profile."
+        "description": "A declaration of a Bluesky account profile.",
+        "required": [
+          "$type"
+        ]
       },
       "app.bsky.actor.status": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "app.bsky.actor.status"
+          },
           "status": {
             "type": "string",
             "enum": [
@@ -27090,6 +27111,7 @@
           }
         },
         "required": [
+          "$type",
           "status",
           "createdAt"
         ],
@@ -30648,6 +30670,10 @@
       "app.bsky.feed.generator": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "app.bsky.feed.generator"
+          },
           "did": {
             "type": "string",
             "format": "did"
@@ -30730,6 +30756,7 @@
           }
         },
         "required": [
+          "$type",
           "did",
           "displayName",
           "createdAt"
@@ -30760,6 +30787,10 @@
       "app.bsky.feed.like": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "app.bsky.feed.like"
+          },
           "subject": {
             "$ref": "#/components/schemas/com.atproto.repo.strongRef"
           },
@@ -30772,6 +30803,7 @@
           }
         },
         "required": [
+          "$type",
           "subject",
           "createdAt"
         ],
@@ -30780,6 +30812,10 @@
       "app.bsky.feed.post": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "app.bsky.feed.post"
+          },
           "text": {
             "type": "string",
             "maxLength": 3000,
@@ -30863,6 +30899,7 @@
           }
         },
         "required": [
+          "$type",
           "text",
           "createdAt"
         ],
@@ -30940,6 +30977,10 @@
       "app.bsky.feed.postgate": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "app.bsky.feed.postgate"
+          },
           "createdAt": {
             "type": "string",
             "format": "date-time"
@@ -30972,6 +31013,7 @@
           }
         },
         "required": [
+          "$type",
           "post",
           "createdAt"
         ],
@@ -30993,6 +31035,10 @@
       "app.bsky.feed.repost": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "app.bsky.feed.repost"
+          },
           "subject": {
             "$ref": "#/components/schemas/com.atproto.repo.strongRef"
           },
@@ -31005,6 +31051,7 @@
           }
         },
         "required": [
+          "$type",
           "subject",
           "createdAt"
         ],
@@ -31040,6 +31087,10 @@
       "app.bsky.feed.threadgate": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "app.bsky.feed.threadgate"
+          },
           "post": {
             "type": "string",
             "format": "at-uri",
@@ -31081,6 +31132,7 @@
           }
         },
         "required": [
+          "$type",
           "post",
           "createdAt"
         ],
@@ -31146,6 +31198,10 @@
       "app.bsky.graph.block": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "app.bsky.graph.block"
+          },
           "subject": {
             "type": "string",
             "format": "did",
@@ -31157,6 +31213,7 @@
           }
         },
         "required": [
+          "$type",
           "subject",
           "createdAt"
         ],
@@ -31645,6 +31702,10 @@
       "app.bsky.graph.follow": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "app.bsky.graph.follow"
+          },
           "subject": {
             "type": "string",
             "format": "did"
@@ -31658,6 +31719,7 @@
           }
         },
         "required": [
+          "$type",
           "subject",
           "createdAt"
         ],
@@ -31696,6 +31758,10 @@
       "app.bsky.graph.list": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "app.bsky.graph.list"
+          },
           "purpose": {
             "$ref": "#/components/schemas/app.bsky.graph.defs.listPurpose",
             "description": "Defines the purpose of the list (aka, moderation-oriented or curration-oriented)"
@@ -31763,6 +31829,7 @@
           }
         },
         "required": [
+          "$type",
           "name",
           "purpose",
           "createdAt"
@@ -31772,6 +31839,10 @@
       "app.bsky.graph.listblock": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "app.bsky.graph.listblock"
+          },
           "subject": {
             "type": "string",
             "format": "at-uri",
@@ -31783,6 +31854,7 @@
           }
         },
         "required": [
+          "$type",
           "subject",
           "createdAt"
         ],
@@ -31791,6 +31863,10 @@
       "app.bsky.graph.listitem": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "app.bsky.graph.listitem"
+          },
           "subject": {
             "type": "string",
             "format": "did",
@@ -31807,6 +31883,7 @@
           }
         },
         "required": [
+          "$type",
           "subject",
           "list",
           "createdAt"
@@ -31816,6 +31893,10 @@
       "app.bsky.graph.referencelistoptout": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "app.bsky.graph.referencelistoptout"
+          },
           "subject": {
             "type": "string",
             "format": "at-uri",
@@ -31827,6 +31908,7 @@
           }
         },
         "required": [
+          "$type",
           "subject",
           "createdAt"
         ],
@@ -31835,6 +31917,10 @@
       "app.bsky.graph.starterpack": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "app.bsky.graph.starterpack"
+          },
           "name": {
             "type": "string",
             "minLength": 1,
@@ -31871,6 +31957,7 @@
           }
         },
         "required": [
+          "$type",
           "name",
           "list",
           "createdAt"
@@ -31892,6 +31979,10 @@
       "app.bsky.graph.verification": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "app.bsky.graph.verification"
+          },
           "subject": {
             "type": "string",
             "format": "did",
@@ -31913,6 +32004,7 @@
           }
         },
         "required": [
+          "$type",
           "subject",
           "handle",
           "displayName",
@@ -32068,6 +32160,10 @@
       "app.bsky.labeler.service": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "app.bsky.labeler.service"
+          },
           "policies": {
             "$ref": "#/components/schemas/app.bsky.labeler.defs.labelerPolicies"
           },
@@ -32106,6 +32202,7 @@
           }
         },
         "required": [
+          "$type",
           "policies",
           "createdAt"
         ],
@@ -32114,6 +32211,10 @@
       "app.bsky.notification.declaration": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "app.bsky.notification.declaration"
+          },
           "allowSubscriptions": {
             "type": "string",
             "enum": [
@@ -32130,6 +32231,7 @@
           }
         },
         "required": [
+          "$type",
           "allowSubscriptions"
         ],
         "description": "A declaration of the user's choices related to notifications that can be produced by them."
@@ -34414,6 +34516,10 @@
       "chat.bsky.actor.declaration": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "chat.bsky.actor.declaration"
+          },
           "allowIncoming": {
             "type": "string",
             "enum": [
@@ -34443,6 +34549,7 @@
           }
         },
         "required": [
+          "$type",
           "allowIncoming"
         ],
         "description": "A declaration of a Bluesky chat account."
@@ -37841,6 +37948,10 @@
       "com.atproto.label.record": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "com.atproto.label.record"
+          },
           "uri": {
             "type": "string",
             "format": "uri",
@@ -37868,6 +37979,7 @@
           }
         },
         "required": [
+          "$type",
           "uri",
           "val",
           "cts"
@@ -37915,12 +38027,17 @@
       "com.atproto.lexicon.schema": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "com.atproto.lexicon.schema"
+          },
           "lexicon": {
             "type": "integer",
             "description": "Indicates the 'version' of the Lexicon language. Must be '1' for the current atproto/Lexicon schema system."
           }
         },
         "required": [
+          "$type",
           "lexicon"
         ],
         "description": "Representation of Lexicon schemas themselves, when published as atproto records. Note that the schema language is not defined in Lexicon; this meta schema currently only includes a single version field ('lexicon'). See the atproto specifications for description of the other expected top-level fields ('id', 'defs', etc)."
@@ -37971,6 +38088,10 @@
       "com.atproto.memberspace.member": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "com.atproto.memberspace.member"
+          },
           "read": {
             "type": "boolean"
           },
@@ -37979,6 +38100,7 @@
           }
         },
         "required": [
+          "$type",
           "read",
           "write"
         ],
@@ -39031,6 +39153,10 @@
       "com.atproto.space.policy": {
         "type": "object",
         "properties": {
+          "$type": {
+            "type": "string",
+            "const": "com.atproto.space.policy"
+          },
           "policy": {
             "oneOf": [
               {
@@ -39047,6 +39173,7 @@
           }
         },
         "required": [
+          "$type",
           "policy"
         ],
         "description": "A published copy of a space's policy. Only authoritative in the space authority's repo."

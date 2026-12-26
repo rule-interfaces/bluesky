@@ -1,25 +1,21 @@
-public import HTTP
-public import HTTP_Router_Interface
-public import Interface
+public import Bluesky
+public import Bluesky_API_Contracts_1
+public import Bluesky_Types
+public import Coder
+public import W3C_DID
 
-extension Bluesky.API.App {
-    @Interface(inputConformances: ["Swift.Hashable", "Swift.Sendable"])
-    public struct Bsky: Bsky.Interface, Sendable {
-        public protocol Interface {
-            var actor: Bluesky.API.App.Bsky.Actor { get }
-            var ageassurance: Bluesky.API.App.Bsky.Ageassurance { get }
-            var bookmark: Bluesky.API.App.Bsky.Bookmark { get }
-            var contact: Bluesky.API.App.Bsky.Contact { get }
-            var draft: Bluesky.API.App.Bsky.Draft { get }
-            var embedValue: Bluesky.API.App.Bsky.EmbedValue { get }
-            var feed: Bluesky.API.App.Bsky.Feed { get }
-            var graph: Bluesky.API.App.Bsky.Graph { get }
-            var labeler: Bluesky.API.App.Bsky.Labeler { get }
-            var notification: Bluesky.API.App.Bsky.Notification { get }
-            var unspecced: Bluesky.API.App.Bsky.Unspecced { get }
-            var video: Bluesky.API.App.Bsky.Video { get }
-        }
+extension Bluesky.Path.App.Bsky {
+    public struct Labeler: Sendable {
+        package let contract: BlueskyContracts.API
     }
 }
 
-extension Bluesky.API.App.Bsky: HTTP.Interface {}
+extension Bluesky.Path.App.Bsky {
+    public var labeler: Bluesky.Path.App.Bsky.Labeler { .init(contract: contract) }
+}
+
+extension Bluesky.Path.App.Bsky.Labeler {
+    public func getServices(dids: [Coder::Coder.Text<W3C.DID>], detailed: Bool? = nil) async throws(Bluesky.Failure) -> BlueskyContracts1.App.Bsky.Labeler.Reply.GetServices {
+        try await self.contract.app.bsky.labeler.getServices(BlueskyContracts1.App.Bsky.Labeler.Request.GetServicesQuery(dids: dids, detailed: detailed))
+    }
+}
