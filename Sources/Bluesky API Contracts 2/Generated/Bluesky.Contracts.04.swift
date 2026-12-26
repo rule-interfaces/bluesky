@@ -71,7 +71,7 @@ extension BlueskyContracts2.Chat.Bsky.Moderation.GetConvos: HTTP.Operation {
     public static var route: HTTP.Route<Input> {
         .get
         "xrpc/chat.bsky.moderation.getConvos"
-        HTTP.Query.form(BlueskyContracts2.Chat.Bsky.Moderation.Request.GetConvosQuery.self)
+        HTTP.Query.form(BlueskyContracts2.Chat.Bsky.Moderation.Request.GetConvosQuery.self).atLeast(1, "convoIds") { $0.convoIds.count }
     }
 }
 

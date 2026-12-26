@@ -44,7 +44,7 @@
             Self.record("BlueskyContracts3.Tools.Ozone.Moderation.GetRepo.route", expected: 3) { Benchmark.consume(BlueskyContracts3.Tools.Ozone.Moderation.GetRepo.route) }
             Self.record("BlueskyContracts3.Tools.Ozone.Moderation.GetReporterStats.route", expected: 3) { Benchmark.consume(BlueskyContracts3.Tools.Ozone.Moderation.GetReporterStats.route) }
             Self.record("BlueskyContracts3.Tools.Ozone.Moderation.GetRepos.route", expected: 3) { Benchmark.consume(BlueskyContracts3.Tools.Ozone.Moderation.GetRepos.route) }
-            Self.record("BlueskyContracts3.Tools.Ozone.Moderation.GetSubjects.route", expected: 3) { Benchmark.consume(BlueskyContracts3.Tools.Ozone.Moderation.GetSubjects.route) }
+            Self.record("BlueskyContracts3.Tools.Ozone.Moderation.GetSubjects.route", expected: 5) { Benchmark.consume(BlueskyContracts3.Tools.Ozone.Moderation.GetSubjects.route) }
             Self.record("BlueskyContracts3.Tools.Ozone.Moderation.ListScheduledActions.route", expected: 3) { Benchmark.consume(BlueskyContracts3.Tools.Ozone.Moderation.ListScheduledActions.route) }
             Self.record("BlueskyContracts3.Tools.Ozone.Moderation.QueryEvents.route", expected: 3) { Benchmark.consume(BlueskyContracts3.Tools.Ozone.Moderation.QueryEvents.route) }
             Self.record("BlueskyContracts3.Tools.Ozone.Moderation.QueryStatuses.route", expected: 3) { Benchmark.consume(BlueskyContracts3.Tools.Ozone.Moderation.QueryStatuses.route) }
@@ -70,7 +70,7 @@
         func `Routes 2`() {
             Self.record("BlueskyContracts3.Tools.Ozone.Report.GetLiveStats.route", expected: 3) { Benchmark.consume(BlueskyContracts3.Tools.Ozone.Report.GetLiveStats.route) }
             Self.record("BlueskyContracts3.Tools.Ozone.Report.GetReport.route", expected: 3) { Benchmark.consume(BlueskyContracts3.Tools.Ozone.Report.GetReport.route) }
-            Self.record("BlueskyContracts3.Tools.Ozone.Report.GetStatGroupDetails.route", expected: 3) { Benchmark.consume(BlueskyContracts3.Tools.Ozone.Report.GetStatGroupDetails.route) }
+            Self.record("BlueskyContracts3.Tools.Ozone.Report.GetStatGroupDetails.route", expected: 5) { Benchmark.consume(BlueskyContracts3.Tools.Ozone.Report.GetStatGroupDetails.route) }
             Self.record("BlueskyContracts3.Tools.Ozone.Report.ListActivities.route", expected: 3) { Benchmark.consume(BlueskyContracts3.Tools.Ozone.Report.ListActivities.route) }
             Self.record("BlueskyContracts3.Tools.Ozone.Report.QueryActivities.route", expected: 3) { Benchmark.consume(BlueskyContracts3.Tools.Ozone.Report.QueryActivities.route) }
             Self.record("BlueskyContracts3.Tools.Ozone.Report.QueryModeratorActivity.route", expected: 3) { Benchmark.consume(BlueskyContracts3.Tools.Ozone.Report.QueryModeratorActivity.route) }

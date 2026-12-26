@@ -122,7 +122,7 @@ extension BlueskyContracts2.Chat.Bsky.Group.GetJoinLinkPreviews: HTTP.Operation 
     public static var route: HTTP.Route<Input> {
         .get
         "xrpc/chat.bsky.group.getJoinLinkPreviews"
-        HTTP.Query.form(BlueskyContracts2.Chat.Bsky.Group.Request.GetJoinLinkPreviewsQuery.self)
+        HTTP.Query.form(BlueskyContracts2.Chat.Bsky.Group.Request.GetJoinLinkPreviewsQuery.self).atLeast(1, "codes") { $0.codes.count }
     }
 }
 

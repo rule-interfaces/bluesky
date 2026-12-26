@@ -171,7 +171,7 @@ extension BlueskyContracts3.Tools.Ozone.Moderation.GetSubjects: HTTP.Operation {
     public static var route: HTTP.Route<Input> {
         .get
         "xrpc/tools.ozone.moderation.getSubjects"
-        HTTP.Query.form(BlueskyContracts3.Tools.Ozone.Moderation.Request.GetSubjectsQuery.self)
+        HTTP.Query.form(BlueskyContracts3.Tools.Ozone.Moderation.Request.GetSubjectsQuery.self).atLeast(1, "subjects") { $0.subjects.count }
     }
 }
 

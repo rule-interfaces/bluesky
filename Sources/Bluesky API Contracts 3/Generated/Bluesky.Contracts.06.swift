@@ -134,7 +134,7 @@ extension BlueskyContracts3.Tools.Ozone.Report.GetStatGroupDetails: HTTP.Operati
     public static var route: HTTP.Route<Input> {
         .get
         "xrpc/tools.ozone.report.getStatGroupDetails"
-        HTTP.Query.form(BlueskyContracts3.Tools.Ozone.Report.Request.GetStatGroupDetailsQuery.self)
+        HTTP.Query.form(BlueskyContracts3.Tools.Ozone.Report.Request.GetStatGroupDetailsQuery.self).atLeast(1, "reportTypes") { $0.reportTypes?.count }
     }
 }
 

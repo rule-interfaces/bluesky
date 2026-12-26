@@ -94,7 +94,7 @@ extension BlueskyContracts2.Chat.Bsky.Convo.GetConvoAvailability: HTTP.Operation
     public static var route: HTTP.Route<Input> {
         .get
         "xrpc/chat.bsky.convo.getConvoAvailability"
-        HTTP.Query.form(BlueskyContracts2.Chat.Bsky.Convo.Request.GetConvoAvailabilityQuery.self)
+        HTTP.Query.form(BlueskyContracts2.Chat.Bsky.Convo.Request.GetConvoAvailabilityQuery.self).atLeast(1, "members") { $0.members.count }
     }
 }
 
@@ -103,7 +103,7 @@ extension BlueskyContracts2.Chat.Bsky.Convo.GetConvoForMembers: HTTP.Operation {
     public static var route: HTTP.Route<Input> {
         .get
         "xrpc/chat.bsky.convo.getConvoForMembers"
-        HTTP.Query.form(BlueskyContracts2.Chat.Bsky.Convo.Request.GetConvoForMembersQuery.self)
+        HTTP.Query.form(BlueskyContracts2.Chat.Bsky.Convo.Request.GetConvoForMembersQuery.self).atLeast(1, "members") { $0.members.count }
     }
 }
 

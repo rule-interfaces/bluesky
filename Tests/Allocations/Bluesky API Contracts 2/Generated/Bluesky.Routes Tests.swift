@@ -13,8 +13,8 @@
             Self.record("BlueskyContracts2.Chat.Bsky.Convo.AddReaction.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Convo.AddReaction.route) }
             Self.record("BlueskyContracts2.Chat.Bsky.Convo.DeleteMessageForSelf.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Convo.DeleteMessageForSelf.route) }
             Self.record("BlueskyContracts2.Chat.Bsky.Convo.GetConvo.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Convo.GetConvo.route) }
-            Self.record("BlueskyContracts2.Chat.Bsky.Convo.GetConvoAvailability.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Convo.GetConvoAvailability.route) }
-            Self.record("BlueskyContracts2.Chat.Bsky.Convo.GetConvoForMembers.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Convo.GetConvoForMembers.route) }
+            Self.record("BlueskyContracts2.Chat.Bsky.Convo.GetConvoAvailability.route", expected: 5) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Convo.GetConvoAvailability.route) }
+            Self.record("BlueskyContracts2.Chat.Bsky.Convo.GetConvoForMembers.route", expected: 5) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Convo.GetConvoForMembers.route) }
             Self.record("BlueskyContracts2.Chat.Bsky.Convo.GetConvoMembers.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Convo.GetConvoMembers.route) }
             Self.record("BlueskyContracts2.Chat.Bsky.Convo.GetLog.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Convo.GetLog.route) }
             Self.record("BlueskyContracts2.Chat.Bsky.Convo.GetMessages.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Convo.GetMessages.route) }
@@ -39,7 +39,7 @@
             Self.record("BlueskyContracts2.Chat.Bsky.Group.EditGroup.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Group.EditGroup.route) }
             Self.record("BlueskyContracts2.Chat.Bsky.Group.EditJoinLink.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Group.EditJoinLink.route) }
             Self.record("BlueskyContracts2.Chat.Bsky.Group.EnableJoinLink.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Group.EnableJoinLink.route) }
-            Self.record("BlueskyContracts2.Chat.Bsky.Group.GetJoinLinkPreviews.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Group.GetJoinLinkPreviews.route) }
+            Self.record("BlueskyContracts2.Chat.Bsky.Group.GetJoinLinkPreviews.route", expected: 5) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Group.GetJoinLinkPreviews.route) }
             Self.record("BlueskyContracts2.Chat.Bsky.Group.ListJoinRequests.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Group.ListJoinRequests.route) }
             Self.record("BlueskyContracts2.Chat.Bsky.Group.ListMutualGroups.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Group.ListMutualGroups.route) }
             Self.record("BlueskyContracts2.Chat.Bsky.Group.RejectJoinRequest.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Group.RejectJoinRequest.route) }
@@ -50,7 +50,7 @@
             Self.record("BlueskyContracts2.Chat.Bsky.Moderation.GetActorMetadata.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Moderation.GetActorMetadata.route) }
             Self.record("BlueskyContracts2.Chat.Bsky.Moderation.GetConvo.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Moderation.GetConvo.route) }
             Self.record("BlueskyContracts2.Chat.Bsky.Moderation.GetConvoMembers.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Moderation.GetConvoMembers.route) }
-            Self.record("BlueskyContracts2.Chat.Bsky.Moderation.GetConvos.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Moderation.GetConvos.route) }
+            Self.record("BlueskyContracts2.Chat.Bsky.Moderation.GetConvos.route", expected: 5) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Moderation.GetConvos.route) }
             Self.record("BlueskyContracts2.Chat.Bsky.Moderation.GetMessageContext.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Moderation.GetMessageContext.route) }
             Self.record("BlueskyContracts2.Chat.Bsky.Moderation.UpdateActorAccess.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Moderation.UpdateActorAccess.route) }
             Self.record("BlueskyContracts2.Chat.Bsky.Notification.GetPreferences.route", expected: 3) { Benchmark.consume(BlueskyContracts2.Chat.Bsky.Notification.GetPreferences.route) }

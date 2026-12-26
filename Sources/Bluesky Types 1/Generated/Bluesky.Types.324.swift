@@ -7,24 +7,24 @@ extension Bluesky {
     @Coded(keys: .snake, nulls: .omitted)
     public struct AppBskyEmbedExternalViewExternalSourceTheme: Hashable, Sendable, JSON.Coded {
         @Named("backgroundRGB")
-        public var backgroundRGB: Bluesky.AppBskyEmbedExternalColorRGB?
+        public var backgroundRgb: Bluesky.AppBskyEmbedExternalColorRGB?
         @Named("foregroundRGB")
-        public var foregroundRGB: Bluesky.AppBskyEmbedExternalColorRGB?
+        public var foregroundRgb: Bluesky.AppBskyEmbedExternalColorRGB?
         @Named("accentRGB")
-        public var accentRGB: Bluesky.AppBskyEmbedExternalColorRGB?
+        public var accentRgb: Bluesky.AppBskyEmbedExternalColorRGB?
         @Named("accentForegroundRGB")
-        public var accentForegroundRGB: Bluesky.AppBskyEmbedExternalColorRGB?
+        public var accentForegroundRgb: Bluesky.AppBskyEmbedExternalColorRGB?
 
         public init(
-            backgroundRGB: Bluesky.AppBskyEmbedExternalColorRGB? = nil,
-            foregroundRGB: Bluesky.AppBskyEmbedExternalColorRGB? = nil,
-            accentRGB: Bluesky.AppBskyEmbedExternalColorRGB? = nil,
-            accentForegroundRGB: Bluesky.AppBskyEmbedExternalColorRGB? = nil
+            backgroundRgb: Bluesky.AppBskyEmbedExternalColorRGB? = nil,
+            foregroundRgb: Bluesky.AppBskyEmbedExternalColorRGB? = nil,
+            accentRgb: Bluesky.AppBskyEmbedExternalColorRGB? = nil,
+            accentForegroundRgb: Bluesky.AppBskyEmbedExternalColorRGB? = nil
         ) {
-            self.backgroundRGB = backgroundRGB
-            self.foregroundRGB = foregroundRGB
-            self.accentRGB = accentRGB
-            self.accentForegroundRGB = accentForegroundRGB
+            self.backgroundRgb = backgroundRgb
+            self.foregroundRgb = foregroundRgb
+            self.accentRgb = accentRgb
+            self.accentForegroundRgb = accentForegroundRgb
         }
     }
 }
