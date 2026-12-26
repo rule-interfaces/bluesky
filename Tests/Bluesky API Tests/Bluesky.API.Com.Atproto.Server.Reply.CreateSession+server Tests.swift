@@ -11,8 +11,6 @@ extension Bluesky.API.Com.Atproto.Server.Reply.CreateSession {
 }
 
 extension Bluesky.API.Com.Atproto.Server.Reply.CreateSession.Test.Unit {
-    typealias Session = Bluesky.API.Com.Atproto.Server.Reply.CreateSession
-
     @Test
     func `a session reads the account's own server from its DID document, whatever else the document holds`() throws {
         let reply = #"""
@@ -21,7 +19,7 @@ extension Bluesky.API.Com.Atproto.Server.Reply.CreateSession.Test.Unit {
              "service":[{"id":"#other","type":"X","serviceEndpoint":{"uri":"https://other.example"}},1,
              {"id":"#atproto_pds","type":"AtprotoPersonalDataServer","serviceEndpoint":"https://pds.example/"}]},"active":true}
             """#
-        let session = try Session.coder.parse(reply)
+        let session = try Bluesky.API.Com.Atproto.Server.Reply.CreateSession.coder.parse(reply)
 
         #expect(session.server == "https://pds.example/")
         #expect(session.origin.value == "https://pds.example")
@@ -31,13 +29,13 @@ extension Bluesky.API.Com.Atproto.Server.Reply.CreateSession.Test.Unit {
 
     @Test
     func `a session without a document goes to the entry`() throws {
-        let bare = try Session.coder.parse(#"{"accessJwt":"a","refreshJwt":"r","handle":"h.example","did":"did:plc:invented"}"#)
+        let bare = try Bluesky.API.Com.Atproto.Server.Reply.CreateSession.coder.parse(#"{"accessJwt":"a","refreshJwt":"r","handle":"h.example","did":"did:plc:invented"}"#)
 
         #expect(bare.server == nil && bare.emailConfirmed == nil)
         #expect(bare.origin == Bluesky.API.entry)
         #expect(bare.audience == "did:web:bsky.social")
         #expect(throws: JSON.Error.self) {
-            try Session.coder.parse(#"{"refreshJwt":"r","handle":"h","did":"did:plc:x"}"#)
+            try Bluesky.API.Com.Atproto.Server.Reply.CreateSession.coder.parse(#"{"refreshJwt":"r","handle":"h","did":"did:plc:x"}"#)
         }
     }
 }
