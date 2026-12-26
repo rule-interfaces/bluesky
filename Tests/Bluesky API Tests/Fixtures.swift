@@ -13,7 +13,11 @@ func bytes(_ text: String) -> [Byte] {
 
 let moment = Coder::Coder.Text("2026-12-09T17:56:40Z") { text throws(IETF.RFC.`3339`.DateTime.Error) in try IETF.RFC.`3339`.DateTime(text) }
 
-let blob = Bluesky.Blob(link: "bafkreiinvented", mimeType: "video/mp4", size: 4)
+let blob = Bluesky.Blob(
+    ref: .init(link: Coder::Coder.Text("bafkreiinvented", read: Bluesky.ATProtocol.CID.init)),
+    mimeType: "video/mp4",
+    size: 4
+)
 
 let key = Bluesky.ATProtocol.TID(microseconds: 1_796_838_700_000_000, clock: 5)
 

@@ -13,6 +13,6 @@ extension `Bluesky.Blob Tests` {
 
         #expect(String(decoding: bytes, as: UTF8.self) == written)
         #expect(try Bluesky.Blob.coder.parse(written) == blob)
-        #expect(blob.link == "bafkreiinvented")
+        #expect(blob.ref.link.text == "bafkreiinvented")
     }
 }
