@@ -278,6 +278,10 @@ let package = Package(
                 .product(name: "HTTP Client Interface", package: "http-client"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "Byte", package: "byte"),
+                .product(name: "Coder", package: "coder"),
+                .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
+                .product(name: "IETF RFC 3986", package: "ietf-rfc-3986"),
+                .product(name: "IETF RFC 5646", package: "ietf-rfc-5646"),
                 .product(name: "IETF RFC 9110", package: "ietf-rfc-9110"),
             ]
         ),
