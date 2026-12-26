@@ -269,8 +269,6 @@ let package = Package(
                 .target(name: "Bluesky API"),
                 .target(name: "Bluesky API HTTP Client"),
                 .target(name: "Bluesky API Test Support"),
-                .product(name: "Interface", package: "interface"),
-                .product(name: "Interface Test Support", package: "interface"),
                 .product(name: "HTTP", package: "http"),
                 .product(name: "HTTP Router", package: "http-router"),
                 .product(name: "HTTP Router Interface", package: "http-router"),
