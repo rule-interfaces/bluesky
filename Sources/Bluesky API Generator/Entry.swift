@@ -1,6 +1,9 @@
 #if Generator
     import Bluesky_Lexicon_Command
+    import Command
     import OpenAPI_Interface_Command
+    import Process
+    import Process_Current
 #endif
 
 @main enum Entry {
@@ -14,7 +17,8 @@ extension Entry {
                 do throws(Bluesky.Lexicon.Command.Error) {
                     try await lexicon.run()
                 } catch {
-                    fatalError("\(error)")
+                    Command.write(error: "Error: \(error)")
+                    Process.Exit.normal(1)
                 }
             }
             await OpenAPI.Generator.Command.main()

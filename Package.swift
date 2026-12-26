@@ -33,6 +33,8 @@ let package = Package(
             branch: "main",
             traits: [.trait(name: "Command", condition: .when(traits: ["Generator"]))]
         ),
+        .package(url: "https://github.com/rule-codes/command", branch: "main"),
+        .package(url: "https://github.com/rule-codes/process", branch: "main"),
         .package(url: "https://github.com/rule-codes/http", branch: "main"),
         .package(url: "https://github.com/rule-codes/http-router", branch: "main", traits: ["Interface", "Form", "JSON"]),
         .package(
@@ -96,6 +98,9 @@ let package = Package(
             dependencies: [
                 .product(name: "Bluesky Lexicon Command", package: "bluesky-lexicon", condition: .when(traits: ["Generator"])),
                 .product(name: "OpenAPI Interface Command", package: "openapi", condition: .when(traits: ["Generator"])),
+                .product(name: "Command", package: "command", condition: .when(traits: ["Generator"])),
+                .product(name: "Process", package: "process", condition: .when(traits: ["Generator"])),
+                .product(name: "Process Current", package: "process", condition: .when(traits: ["Generator"])),
             ]
         ),
         .testTarget(
