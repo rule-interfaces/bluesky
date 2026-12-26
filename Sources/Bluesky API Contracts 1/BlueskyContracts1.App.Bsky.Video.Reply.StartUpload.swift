@@ -1,4 +1,4 @@
-extension Bluesky.API.App.Bsky.Video.Reply.StartUpload {
+extension BlueskyContracts1.App.Bsky.Video.Reply.StartUpload {
     public func offset(of number: Int64) -> Int64 {
         Swift.max(number - 1, 0) * partSizeBytes
     }
