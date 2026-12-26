@@ -10,7 +10,7 @@ import Testing
 extension Bluesky.API {
     @Suite
     struct Test {
-        @Suite
+        @Suite(.timeLimit(.minutes(1)))
         struct Unit {}
     }
 }
