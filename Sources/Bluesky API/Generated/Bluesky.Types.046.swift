@@ -120,10 +120,13 @@ extension Bluesky.AppBskyNotificationGetGroupedNotificationsGroup {
                     case .appBskyNotificationGetGroupedNotificationsLikeGroup(let value): try Bluesky.AppBskyNotificationGetGroupedNotificationsLikeGroup.coder.json(value)
                     case .appBskyNotificationGetGroupedNotificationsMultiPostLikeGroup(let value): try Bluesky.AppBskyNotificationGetGroupedNotificationsMultiPostLikeGroup.coder.json(value)
                     case .appBskyNotificationGetGroupedNotificationsMultiPostRepostGroup(let value): try Bluesky.AppBskyNotificationGetGroupedNotificationsMultiPostRepostGroup.coder.json(value)
+
                     case .appBskyNotificationGetGroupedNotificationsMultiPostLikeViaRepostGroup(let value):
                         try Bluesky.AppBskyNotificationGetGroupedNotificationsMultiPostLikeViaRepostGroup.coder.json(value)
+
                     case .appBskyNotificationGetGroupedNotificationsMultiPostRepostViaRepostGroup(let value):
                         try Bluesky.AppBskyNotificationGetGroupedNotificationsMultiPostRepostViaRepostGroup.coder.json(value)
+
                     case .appBskyNotificationGetGroupedNotificationsRepostGroup(let value): try Bluesky.AppBskyNotificationGetGroupedNotificationsRepostGroup.coder.json(value)
                     case .appBskyNotificationGetGroupedNotificationsLikeViaRepostGroup(let value): try Bluesky.AppBskyNotificationGetGroupedNotificationsLikeViaRepostGroup.coder.json(value)
                     case .appBskyNotificationGetGroupedNotificationsRepostViaRepostGroup(let value): try Bluesky.AppBskyNotificationGetGroupedNotificationsRepostViaRepostGroup.coder.json(value)
@@ -136,10 +139,13 @@ extension Bluesky.AppBskyNotificationGetGroupedNotificationsGroup {
                     case .appBskyNotificationGetGroupedNotificationsFollowBackNotification(let value): try Bluesky.AppBskyNotificationGetGroupedNotificationsFollowBackNotification.coder.json(value)
                     case .appBskyNotificationGetGroupedNotificationsVerifiedNotification(let value): try Bluesky.AppBskyNotificationGetGroupedNotificationsVerifiedNotification.coder.json(value)
                     case .appBskyNotificationGetGroupedNotificationsUnverifiedNotification(let value): try Bluesky.AppBskyNotificationGetGroupedNotificationsUnverifiedNotification.coder.json(value)
+
                     case .appBskyNotificationGetGroupedNotificationsStarterPackJoinedNotification(let value):
                         try Bluesky.AppBskyNotificationGetGroupedNotificationsStarterPackJoinedNotification.coder.json(value)
+
                     case .appBskyNotificationGetGroupedNotificationsContactMatchNotification(let value):
                         try Bluesky.AppBskyNotificationGetGroupedNotificationsContactMatchNotification.coder.json(value)
+
                     case .other(let value): value
                     }
                 }
