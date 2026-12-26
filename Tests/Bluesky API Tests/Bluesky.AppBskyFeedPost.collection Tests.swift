@@ -4,15 +4,10 @@ import IETF_RFC_5646
 import JSON
 import Testing
 
-extension Bluesky.AppBskyFeedPost {
-    @Suite
-    struct Test {
-        @Suite
-        struct Unit {}
-    }
-}
+@Suite
+struct `Bluesky.AppBskyFeedPost.collection Tests` {}
 
-extension Bluesky.AppBskyFeedPost.Test.Unit {
+extension `Bluesky.AppBskyFeedPost.collection Tests` {
     @Test
     func `a post with a link and a video carries the facet over the link's bytes and the video embed`() throws {
         let text = "Café: https://lantern.example/a"

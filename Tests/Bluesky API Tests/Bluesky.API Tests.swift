@@ -5,18 +5,14 @@ import HTTP
 import HTTP_Router
 import HTTP_Router_Interface
 import IETF_RFC_9110
+import Standard_Library_Extensions_Test_Support
 import Synchronization
 import Testing
 
-extension Bluesky.API {
-    @Suite
-    struct Test {
-        @Suite(.timeLimit(.minutes(1)))
-        struct Unit {}
-    }
-}
+@Suite(.hang)
+struct `Bluesky.API Tests` {}
 
-extension Bluesky.API.Test {
+extension `Bluesky.API Tests` {
     final class Wire: Sendable {
         // SAFETY: a Mutex, not an actor: it guards only short appends and reads of this record, none across an await; no atomic holds a collection.
         let asked = Mutex<[HTTP.Router.Request]>([])
@@ -45,9 +41,7 @@ extension Bluesky.API.Test {
     static let status = #"{"jobId":"j1","did":"did:plc:invented","state":"JOB_STATE_CREATED"}"#
 }
 
-extension Bluesky.API.Test.Unit {
-    typealias Wire = Bluesky.API.Test.Wire
-
+extension `Bluesky.API Tests` {
     @Test
     func `a session is opened with the identifier and the password as JSON`() async throws {
         let wire = Wire(#"{"accessJwt":"access","refreshJwt":"refresh","handle":"lantern.example","did":"did:plc:invented"}"#)
@@ -107,7 +101,7 @@ extension Bluesky.API.Test.Unit {
 
     @Test
     func `a whole video goes as mp4 with the account and its name in the query`() async throws {
-        let wire = Wire(#"{"jobStatus":\#(Bluesky.API.Test.status)}"#)
+        let wire = Wire(#"{"jobStatus":\#(Self.status)}"#)
         _ = try await wire.api.app.bsky.video.uploadVideo(.init(did: invented, name: "film.mp4"), [1, 2, 3].map(Byte.init(bitPattern:)))
 
         #expect(wire.request?.method == .post)
@@ -134,7 +128,7 @@ extension Bluesky.API.Test.Unit {
 
     @Test
     func `an upload is finished and aborted by its id, and a job is asked by its id`() async throws {
-        let finished = Wire(#"{"completedJobId":"j1","jobStatus":\#(Bluesky.API.Test.status)}"#)
+        let finished = Wire(#"{"completedJobId":"j1","jobStatus":\#(Self.status)}"#)
         _ = try await finished.api.app.bsky.video.finishUpload(.init(jobId: "u1"))
         #expect(finished.request?.target.reference == "/xrpc/app.bsky.video.finishUpload")
         #expect(text(finished.request?.content) == #"{"jobId":"u1"}"#)

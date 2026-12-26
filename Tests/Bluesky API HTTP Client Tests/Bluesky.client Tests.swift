@@ -1,25 +1,22 @@
 #if HTTPClient
     import Bluesky_API
     import Bluesky_API_HTTP_Client
+    import Byte
     import HTTP
     import HTTP_Client
     import HTTP_Client_Interface
     import HTTP_Router
     import HTTP_Router_Interface
     import IETF_RFC_9110
+    import Standard_Library_Extensions_Test_Support
     import Synchronization
     import Testing
 
-    extension Bluesky.API.Com.Atproto.Server.Reply.CreateSession {
-        @Suite
-        struct Client {
-            @Suite
-            struct Integration {}
-        }
-    }
+    @Suite
+    struct `Bluesky.client Tests` {}
 
-    extension Bluesky.API.Com.Atproto.Server.Reply.CreateSession.Client.Integration {
-        @Test(.timeLimit(.minutes(1)))
+    extension `Bluesky.client Tests` {
+        @Test(.hang)
         func `a session opens at the entry, the account's calls go to its own server with the access token, and the video's to the service with its token`() async throws {
             // SAFETY: a Mutex, not an actor: it guards only short appends and reads of this record, none across an await; no atomic holds a collection.
             let asked = Mutex<[HTTP.Router.Request]>([])
@@ -37,7 +34,7 @@
                 return HTTP.Router.Response(
                     status: .ok,
                     headers: [HTTP.Field(name: .contentType, value: .init(unchecked: "application/json"))],
-                    content: bytes(reply)
+                    content: reply.utf8.map { Byte(bitPattern: $0) }
                 )
             }
             let session = try await Bluesky.API(over: Bluesky.client(over: network))

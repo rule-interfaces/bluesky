@@ -2,15 +2,10 @@ import Bluesky_API
 import JSON
 import Testing
 
-extension Bluesky.API.Com.Atproto.Server.Reply.CreateSession {
-    @Suite
-    struct Test {
-        @Suite
-        struct Unit {}
-    }
-}
+@Suite
+struct `Bluesky.API.Com.Atproto.Server.Reply.CreateSession Tests` {}
 
-extension Bluesky.API.Com.Atproto.Server.Reply.CreateSession.Test.Unit {
+extension `Bluesky.API.Com.Atproto.Server.Reply.CreateSession Tests` {
     @Test
     func `a session reads the account's own server from its DID document, whatever else the document holds`() throws {
         let reply = #"""

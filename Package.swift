@@ -54,6 +54,7 @@ let package = Package(
         .package(url: "https://github.com/rule-codes/ietf-rfc-5646", branch: "main"),
         .package(url: "https://github.com/rule-codes/ietf-rfc-6750", branch: "main"),
         .package(url: "https://github.com/rule-codes/ietf-rfc-9110", branch: "main"),
+        .package(url: "https://github.com/rule-codes/standard-library-extensions", branch: "main"),
     ],
     targets: [
         .target(
@@ -264,16 +265,36 @@ let package = Package(
             ]
         ),
         .testTarget(
-            name: "Bluesky API Tests",
+            name: "Bluesky API HTTP Client Tests",
             dependencies: [
                 .target(name: "Bluesky API"),
                 .target(name: "Bluesky API HTTP Client"),
-                .target(name: "Bluesky API Test Support"),
                 .product(name: "HTTP", package: "http"),
                 .product(name: "HTTP Router", package: "http-router"),
                 .product(name: "HTTP Router Interface", package: "http-router"),
                 .product(name: "HTTP Client", package: "http-client"),
                 .product(name: "HTTP Client Interface", package: "http-client"),
+                .product(name: "Byte", package: "byte"),
+                .product(name: "IETF RFC 9110", package: "ietf-rfc-9110"),
+                .product(name: "Standard Library Extensions Test Support", package: "standard-library-extensions"),
+            ]
+        ),
+        .testTarget(
+            name: "Bluesky API Contracts 1 Tests",
+            dependencies: [
+                .target(name: "Bluesky API"),
+                .target(name: "Bluesky API Contracts 1"),
+                .product(name: "Coder", package: "coder"),
+                .product(name: "IETF RFC 3339", package: "ietf-rfc-3339"),
+            ]
+        ),
+        .testTarget(
+            name: "Bluesky API Tests",
+            dependencies: [
+                .target(name: "Bluesky API"),
+                .product(name: "HTTP", package: "http"),
+                .product(name: "HTTP Router", package: "http-router"),
+                .product(name: "HTTP Router Interface", package: "http-router"),
                 .product(name: "JSON", package: "json"),
                 .product(name: "Byte", package: "byte"),
                 .product(name: "Coder", package: "coder"),
@@ -281,6 +302,7 @@ let package = Package(
                 .product(name: "IETF RFC 3986", package: "ietf-rfc-3986"),
                 .product(name: "IETF RFC 5646", package: "ietf-rfc-5646"),
                 .product(name: "IETF RFC 9110", package: "ietf-rfc-9110"),
+                .product(name: "Standard Library Extensions Test Support", package: "standard-library-extensions"),
             ]
         ),
     ],

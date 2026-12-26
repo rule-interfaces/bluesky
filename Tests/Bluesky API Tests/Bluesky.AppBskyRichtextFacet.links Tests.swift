@@ -3,15 +3,10 @@ import Coder
 import IETF_RFC_3986
 import Testing
 
-extension Bluesky.AppBskyRichtextFacet {
-    @Suite
-    struct Test {
-        @Suite
-        struct Unit {}
-    }
-}
+@Suite
+struct `Bluesky.AppBskyRichtextFacet.links Tests` {}
 
-extension Bluesky.AppBskyRichtextFacet.Test.Unit {
+extension `Bluesky.AppBskyRichtextFacet.links Tests` {
     @Test
     func `every address in a text gets a link facet over its own bytes, without the marks that close a sentence`() {
         func links(_ text: String) -> [String] {
