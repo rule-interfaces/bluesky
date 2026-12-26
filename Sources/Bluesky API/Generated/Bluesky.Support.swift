@@ -9,7 +9,11 @@ extension Bluesky {
     }
     public static func read<C: Form.Coding>(_ coder: C, _ node: Form.Node) -> C.Output? {
         var node = node
-        return try? coder.parse(&node)
+        do throws(C.Failure) {
+            return try coder.parse(&node)
+        } catch {
+            return nil
+        }
     }
     // TRACKING: rule-codes/toolchain-issues#148. Swift 6.4.x crashes on a generic enum with an indirect case in a consumed input.
     public struct Indirect<Value: Hashable & Sendable & JSON.Coded>: Hashable, Sendable, JSON.Coded {
