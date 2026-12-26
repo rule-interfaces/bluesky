@@ -36,7 +36,7 @@ let package = Package(
         .package(url: "https://github.com/rule-codes/command", branch: "main"),
         .package(url: "https://github.com/rule-codes/process", branch: "main"),
         .package(url: "https://github.com/rule-codes/http", branch: "main"),
-        .package(url: "https://github.com/rule-codes/http-router", branch: "main", traits: ["Interface", "Form", "JSON"]),
+        .package(url: "https://github.com/rule-codes/http-router", branch: "main", traits: ["Either", "Interface", "Form", "JSON"]),
         .package(
             url: "https://github.com/rule-codes/http-client",
             branch: "main",
